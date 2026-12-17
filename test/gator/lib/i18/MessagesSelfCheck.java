@@ -133,9 +133,16 @@ public final class MessagesSelfCheck {
 		assert "Status".equals(english.getString("estado"));
 		assert "Verify access rights".equals(english.getString("Verify access rights"));
         assert "CONFIRMED".equals(english.getString("CONFIRMADO"));
-        assert "Pools".equals(spanish.getString("detail navigation\u0004Pools"));
+        assert "Listados".equals(spanish.getString("detail navigation\u0004Pools"));
         assert "Pools".equals(english.getString("detail navigation\u0004Pools"));
         assert "Listados".equals(spanish.getString("Pools"));
+        assert "Referencias".equals(spanish.getString("References"));
+        assert "Observaciones".equals(spanish.getString("Remarks"));
+        assert "Correo".equals(spanish.getString("EMAIL"));
+        assert "RFC del depositante".equals(spanish.getString("Tax Id Number Deposito"));
+        assert "Confirmar arrastre".equals(spanish.getString("Confirm Arrastre"));
+        assert "Transmitir".equals(spanish.getString("Transmit"));
+        assert "Andén".equals(((String[]) ((Messages_es) spanish).lookup("Platform"))[0]);
         assert "Datos".equals(spanish.getString("Data"));
         assert "Data".equals(english.getString("Data"));
         assert "Buscar secciones".equals(spanish.getString("Search sections"));

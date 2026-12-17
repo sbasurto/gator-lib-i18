@@ -330,6 +330,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[839] = "Por favor describa el problema lo m\u00e1s completo posible";
     t[842] = "Print label";
     t[843] = "Imprimir etiqueta";
+    t[844] = "Transmit";
+    t[845] = "Transmitir";
     t[854] = "The counting SKU and SKU confirmation must be equals";
     t[855] = "El SKU a contar y el confirmado deben de ser iguales";
     t[860] = "Allows the purchase department to send the purchase orders with once click to any provider within the order";
@@ -993,7 +995,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2650] = "Group Kinds";
     t[2651] = "Tipos de Grupo";
     t[2654] = "Choose Platform";
-    t[2655] = "Seleccione Anden";
+    t[2655] = "Seleccione un and\u00e9n";
     t[2656] = "Counts";
     t[2657] = "Conteos";
     t[2660] = "Exchange in/out information with other systems with a few clicks, as WebServices, plain text files, and more.";
@@ -1198,6 +1200,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[3157] = "Listo para revisar. Se comprobar\u00e1n nuevamente los saldos.";
     t[3158] = "Cancel";
     t[3159] = "Cancelar";
+    t[3164] = "Confirm Arrastre";
+    t[3165] = "Confirmar arrastre";
     t[3182] = "All Sections";
     t[3183] = "Todas las secciones";
     t[3190] = "may store and use certain impersonal details to improve our services to you";
@@ -1831,7 +1835,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4770] = "SAT's Customs catalog management.";
     t[4771] = "Administraci\u00f3n del cat\u00e1logo de aduanas del SAT.";
     t[4774] = "Enter trailer box";
-    t[4775] = "Ingrese no de caja trailer";
+    t[4775] = "Ingrese el n\u00famero de la caja del tr\u00e1iler";
     t[4776] = "Go Back";
     t[4777] = "Regresar";
     t[4784] = "Importing Address Files";
@@ -1998,12 +2002,12 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5219] = "Plan de Marcaci\u00f3n";
     t[5228] = "Password is too weak";
     t[5229] = "La contrase\u00f1a es muy d\u00e9bil";
+  }
+  static void clinit_part_1 (java.lang.Object[] t) {
     t[5230] = "Vendor Id";
     t[5231] = "Id del Vendedor";
     t[5232] = "Your session has ended";
     t[5233] = "Tu sesi\u00f3n ha finalizado";
-  }
-  static void clinit_part_1 (java.lang.Object[] t) {
     t[5234] = "You must select at least one file";
     t[5235] = "Debe seleccionar por lo menos un archivo";
     t[5236] = "Printers management, add, update or delete.";
@@ -2072,6 +2076,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5451] = "Cantidad Auditada";
     t[5452] = "You can follow multiple devices at a time, and see how it moves on the map";
     t[5453] = "Puede seguir varios dispositivos a la vez";
+    t[5454] = "Tax Id Number Deposito";
+    t[5455] = "RFC del depositante";
     t[5456] = "Outbound";
     t[5457] = new java.lang.String[] { "Salida", "Salidas" };
     t[5458] = "Sales Currency";
@@ -2092,6 +2098,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5491] = "PARA ENVIAR";
     t[5492] = "Height";
     t[5493] = "Altura";
+    t[5500] = "References";
+    t[5501] = "Referencias";
     t[5502] = "For the amount of";
     t[5503] = "Por la cantidad de";
     t[5514] = "How many values want to add?";
@@ -3511,7 +3519,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9182] = "Identify what is received or recorded.";
     t[9183] = "Identifica lo que se recibe o registra.";
     t[9190] = "Enter trailer box seal";
-    t[9191] = "Ingrese sello de caja trailer";
+    t[9191] = "Ingrese el sello de la caja del tr\u00e1iler";
     t[9192] = "The requisition description cannot be empty";
     t[9193] = "La descripci\u00f3n del pedimento debe contener informaci\u00f3n";
     t[9206] = "Create Keys";
@@ -3723,7 +3731,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9898] = "RF Receipt";
     t[9899] = "Recibo";
     t[9900] = "You must submit valid information for @0";
-    t[9901] = "Debe de ingresar informaci\u00f3n v\u00e1lida para @0";
+    t[9901] = "Ingrese informaci\u00f3n v\u00e1lida para @0";
     t[9906] = "Check which product is not replicated between warehouses and customers.";
     t[9907] = "Verificar que producto no ha sido replicado.";
     t[9914] = "You cannot assign the same user that is already the responsible of the ticket, please verify!";
@@ -3901,7 +3909,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10302] = "Allow to manage finance.";
     t[10303] = "Permite administrar finanzas.";
     t[10304] = "Trailer Box";
-    t[10305] = "Caja Tr\u00e1iler";
+    t[10305] = "Caja del tr\u00e1iler";
     t[10306] = "Shrinkage";
     t[10307] = "Merma";
     t[10308] = "Begins";
@@ -3910,6 +3918,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10311] = "GNU/Linux B\u00e1sico";
     t[10312] = "Monitoring Operation";
     t[10313] = "Supervisi\u00f3n de Operaci\u00f3n";
+    t[10316] = "Remarks";
+    t[10317] = "Observaciones";
     t[10320] = "Check stock by location with details.";
     t[10321] = "Verificar el inventario por ubicaci\u00f3n.";
     t[10324] = "The picking sid must be sent if the quantity does not cover the total pallet's quantity, verify!";
@@ -3994,6 +4004,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10497] = "Pasillo Surtido";
     t[10502] = "Your Session Timeout";
     t[10503] = "Su sesi\u00f3n ha expirado";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[10504] = "The picking SKU and SKU confirmation must be equals";
     t[10505] = "El sku y el sku confirmado deben de ser iguales";
     t[10508] = "Cyclic";
@@ -4004,8 +4016,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10531] = "Proveedor n\u00famero uno";
     t[10532] = "Unit measure of wide.";
     t[10533] = "Unidad de medida de anchura.";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[10540] = "Compact order capture\u0004Records";
     t[10541] = "registros";
     t[10542] = "Deactivate";
@@ -5477,7 +5487,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14404] = "Net weight (kg)";
     t[14405] = "Peso neto (kg)";
     t[14406] = "detail navigation\u0004Pools";
-    t[14407] = "Pools";
+    t[14407] = "Listados";
     t[14408] = "Every few days?";
     t[14409] = "\u00bfCada cuando?";
     t[14416] = "Billing and Deliver Information";
@@ -5781,9 +5791,9 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15122] = "Thu";
     t[15123] = "Jue";
     t[15126] = "Trailer Box Seal";
-    t[15127] = "Sello Caja Tr\u00e1iler";
+    t[15127] = "Sello de la caja del tr\u00e1iler";
     t[15130] = "You must submit valid information";
-    t[15131] = "Debe de ingresar informaci\u00f3n v\u00e1lida";
+    t[15131] = "Ingrese informaci\u00f3n v\u00e1lida";
     t[15136] = "Identify the operator by his name.";
     t[15137] = "Identifica al operador por su nombre.";
     t[15144] = "Choose County";
@@ -5996,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15599] = "Cambiar Componente";
     t[15602] = "January";
     t[15603] = "Enero";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[15608] = "Finished Goods Receipt";
     t[15609] = "Recepci\u00f3n de PT";
     t[15614] = "The product does not exist, please verify!";
@@ -6006,8 +6018,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15623] = "\u00a1Una funci\u00f3n que est\u00e1 siendo utilizada no existe, por favor verifique!";
     t[15624] = "See the stock by location with details.";
     t[15625] = "Ver el inventario por ubicaci\u00f3n con detalles.";
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[15626] = "Allow to set accept solutions even if is not the ticket owner.";
     t[15627] = "Permitir aceptar soluciones aunque no sea propietario del ticket.";
     t[15630] = "Review and apply";
@@ -6453,7 +6463,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[16802] = "Conversion Code";
     t[16803] = new java.lang.String[] { "C\u00f3digo Conversi\u00f3n", "C\u00f3digos Conversi\u00f3n" };
     t[16816] = "Staying Location";
-    t[16817] = "Bah\u00eda Entrada/Salida";
+    t[16817] = "Bah\u00eda de entrada/salida";
     t[16822] = "Masculino\u0004Confirmed";
     t[16823] = new java.lang.String[] { "Confirmado", "Confirmados" };
     t[16826] = "Validate which is the maximum Finish Good's production.";
@@ -6548,6 +6558,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17055] = "El precio no puede estar vac\u00edo, \u00a1por favor verifique! - l\u00ednea(@0)";
     t[17060] = "Staying Ok";
     t[17061] = "Permanencia correcta";
+    t[17074] = "EMAIL";
+    t[17075] = "Correo";
     t[17080] = "Password Recover";
     t[17081] = "Recuperar Contrase\u00f1a";
     t[17086] = "Quotations";
@@ -7017,7 +7029,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18248] = "Picking by RFId";
     t[18249] = "Surtido por RFId";
     t[18250] = "Platform";
-    t[18251] = new java.lang.String[] { "Anden", "Andenes" };
+    t[18251] = new java.lang.String[] { "And\u00e9n", "Andenes" };
     t[18254] = "Kind of deduction SAT";
     t[18255] = "Tipo de decucci\u00f3n SAT";
     t[18262] = "The SID already exist and is not in picking state, please verify!";

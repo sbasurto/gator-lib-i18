@@ -983,7 +983,7 @@ msgid "You must select a value from the list"
 msgstr "Debe seleccionar un valor de la lista"
 
 msgid "You must submit valid information"
-msgstr "Debe de ingresar información válida"
+msgstr "Ingrese información válida"
 
 msgid "Passwords are not equal"
 msgstr "Las contraseñas no coinciden"
@@ -1531,7 +1531,7 @@ msgstr "Tipo de Surtido"
 
 msgid "Platform"
 msgid_plural "Platforms"
-msgstr[0] "Anden"
+msgstr[0] "Andén"
 msgstr[1] "Andenes"
 
 msgid "Quantity"
@@ -2268,10 +2268,10 @@ msgid "Driver License"
 msgstr "Licencia Conductor"
 
 msgid "Trailer Box"
-msgstr "Caja Tráiler"
+msgstr "Caja del tráiler"
 
 msgid "Trailer Box Seal"
-msgstr "Sello Caja Tráiler"
+msgstr "Sello de la caja del tráiler"
 
 msgid "Location Id"
 msgstr "Ubicación Id"
@@ -2726,10 +2726,10 @@ msgid "Specify number of SIDs to create"
 msgstr "Especifique número de SIDs a crear"
 
 msgid "Choose Platform"
-msgstr "Seleccione Anden"
+msgstr "Seleccione un andén"
 
 msgid "Enter trailer box"
-msgstr "Ingrese no de caja trailer"
+msgstr "Ingrese el número de la caja del tráiler"
 
 msgid "National"
 msgstr "Nacional"
@@ -3631,7 +3631,7 @@ msgid "Picking by Return"
 msgstr "Surtido por Devolución"
 
 msgid "Staying Location"
-msgstr "Bahía Entrada/Salida"
+msgstr "Bahía de entrada/salida"
 
 msgid "Shipping Date"
 msgstr "Fecha de Embarque"
@@ -4624,7 +4624,7 @@ msgid "Please specify a provider"
 msgstr "Por favor especifique un proveedor"
 
 msgid "Enter trailer box seal"
-msgstr "Ingrese sello de caja trailer"
+msgstr "Ingrese el sello de la caja del tráiler"
 
 msgid "Enter unpaid taxes"
 msgstr "Ingrese impuestos pendientes de pago"
@@ -6966,7 +6966,7 @@ msgid "You must select a value from the list @0"
 msgstr "Debe seleccionar un valor de la lista @0"
 
 msgid "You must submit valid information for @0"
-msgstr "Debe de ingresar información válida para @0"
+msgstr "Ingrese información válida para @0"
 
 msgid "In order to delivery your package accurately the street address is required."
 msgstr "Con el fin de entregar su paquete de forma precisa el nombre de la calle es indispensable."
@@ -10777,7 +10777,7 @@ msgstr "Todas las secciones"
 
 msgctxt "detail navigation"
 msgid "Pools"
-msgstr "Pools"
+msgstr "Listados"
 
 msgid "Hide Index"
 msgstr "Ocultar índice"
@@ -11909,3 +11909,22 @@ msgstr "Sin datos completos"
 #: gator-proyectos/views
 msgid "Keep current roles"
 msgstr "Conservar roles actuales"
+
+
+msgid "References"
+msgstr "Referencias"
+
+msgid "Remarks"
+msgstr "Observaciones"
+
+msgid "EMAIL"
+msgstr "Correo"
+
+msgid "Tax Id Number Deposito"
+msgstr "RFC del depositante"
+
+msgid "Confirm Arrastre"
+msgstr "Confirmar arrastre"
+
+msgid "Transmit"
+msgstr "Transmitir"
