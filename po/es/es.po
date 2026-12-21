@@ -11928,3 +11928,231 @@ msgstr "Confirmar arrastre"
 
 msgid "Transmit"
 msgstr "Transmitir"
+
+#: app/screenEditorV02
+msgid "Compare with canonical"
+msgstr "Comparar con canónico"
+
+#: app/screenEditorV02
+msgid "Restore canonical"
+msgstr "Restaurar canónico"
+
+#: app/screenEditorV02
+msgid "Update canonical"
+msgstr "Actualizar canónico"
+
+#: app/screenEditorV02
+msgid "Property"
+msgstr "Propiedad"
+
+#: app/screenEditorV02
+msgid "Canonical"
+msgstr "Canónico"
+
+#: app/screenEditorV02
+msgid "Saved in this application"
+msgstr "Guardado en esta aplicación"
+
+#: app/screenEditorV02
+msgid "Save or discard your changes before comparing."
+msgstr "Guarda o descarta los cambios antes de comparar."
+
+#: app/screenEditorV02
+msgid "Waiting for mobile approval"
+msgstr "Solicitud pendiente de autorización móvil"
+
+#: app/screenEditorV02
+msgid "Request expired"
+msgstr "Solicitud vencida"
+
+#: app/screenEditorV02
+msgid "Request rejected"
+msgstr "Solicitud rechazada"
+
+#: app/screenEditorV02
+msgid "Request cancelled"
+msgstr "Solicitud cancelada"
+
+#: app/screenEditorV02
+msgid "The saved definition matches the canonical version."
+msgstr "La definición guardada coincide con el canónico."
+
+#: app/screenEditorV02
+msgid "No unique canonical version is available for this screen."
+msgstr "No hay un canónico único publicado para esta pantalla."
+
+#: app/screenEditorV02
+msgid "A request is already pending approval."
+msgstr "Ya hay una solicitud pendiente de autorización."
+
+#: app/screenEditorV02
+msgid "Local changes are pending in this file. Your work has been preserved."
+msgstr "El archivo tiene cambios pendientes en Local. Se conservó el trabajo existente."
+
+#: app/screenEditorV02
+msgid "The version changed. Compare again."
+msgstr "La versión cambió. Vuelve a comparar."
+
+#: app/screenEditorV02
+msgid "Update failed. Check the canonical file and authorization on Local."
+msgstr "No se pudo actualizar. Revisa el canónico y la autorización en Local."
+
+#: app/screenEditorV02
+msgid "Local commit pending publication. Check Git on Local."
+msgstr "Commit local pendiente de publicación. Revisa Git en Local."
+
+#: app/screenEditorV02
+msgid "Load the canonical version into the editor? Check the preview and save to replace the version in this application."
+msgstr "¿Cargar el canónico en el editor? Revisa la vista previa y pulsa Guardar para reemplazar la versión de esta aplicación."
+
+#: app/screenEditorV02
+msgid "Canonical version loaded. Check the preview before saving."
+msgstr "Canónico cargado. Revisa la vista previa antes de guardar."
+
+#: app/screenEditorV02
+msgid "Request Gator Mobile approval to update {file}? The change will be pushed to Git for future releases."
+msgstr "¿Solicitar aprobación en Gator Mobile para actualizar {file}? El cambio se publicará en Git y afectará a futuras liberaciones."
+
+#: app/screenEditorV02
+msgid "Request {id} registered for local review. Check its status under Compare with canonical."
+msgstr "Solicitud {id} registrada para revisión en Local. Consulta su estado en Comparar con canónico."
+
+#: app/screenEditorV03
+msgid "Screen sections"
+msgstr "Secciones"
+
+#: app/screenEditorV03
+msgid "Screen lists"
+msgstr "Listados"
+
+#: app/screenEditorV03
+msgid "Screen index"
+msgstr "Índice de la pantalla"
+
+#: app/screenEditorV03
+msgid "Search the index"
+msgstr "Buscar en el índice"
+
+#: app/screenEditorV03
+msgid "Move list up"
+msgstr "Subir listado"
+
+#: app/screenEditorV03
+msgid "Move section up"
+msgstr "Subir sección"
+
+#: app/screenEditorV03
+msgid "Move list down"
+msgstr "Bajar listado"
+
+#: app/screenEditorV03
+msgid "Move section down"
+msgstr "Bajar sección"
+
+#: app/screenEditorV03
+msgid "Edit link"
+msgstr "Editar vínculo"
+
+#: app/screenEditorV03
+msgid "Edit section"
+msgstr "Editar sección"
+
+#: app/screenEditorV03
+msgid "Unlink list"
+msgstr "Desvincular listado"
+
+#: app/screenEditorV03
+msgid "Delete section"
+msgstr "Eliminar sección"
+
+#: app/screenEditorV03
+msgid "The list definition will be preserved."
+msgstr "La definición del listado se conservará."
+
+#: app/screenEditorV03
+msgid "Its field groups, fields, buttons and rules will also be removed from the draft."
+msgstr "También se quitarán sus agrupadores, campos, botones y reglas del borrador."
+
+#: app/screenEditorV03
+msgid "Remove {name} from this screen?"
+msgstr "¿Quitar {name} de esta pantalla?"
+
+#: app/screenEditorV03
+msgid "Add section"
+msgstr "Agregar sección"
+
+#: app/screenEditorV03
+msgid "Title or translation key"
+msgstr "Título o clave de traducción"
+
+#: app/screenEditorV03
+msgid "Enter a title."
+msgstr "Escribe un título."
+
+#: app/screenEditorV03
+msgid "This identifier already exists."
+msgstr "Ese identificador ya existe."
+
+#: app/screenEditorV03
+msgid "Link list"
+msgstr "Vincular listado"
+
+#: app/screenEditorV03
+msgid "Search in"
+msgstr "Buscar en"
+
+#: app/screenEditorV03
+msgid "Title or report"
+msgstr "Título o reporte"
+
+#: app/screenEditorV03
+msgid "Screen list"
+msgstr "Listado"
+
+#: app/screenEditorV03
+msgid "List position"
+msgstr "Posición"
+
+#: app/screenEditorV03
+msgid "Only the link to this screen changes. Verify that the report matches the parent record."
+msgstr "Solo se modifica el vínculo con esta pantalla. Verifica que el reporte corresponda al registro principal."
+
+#: app/screenEditorV03
+msgid "Select an available list."
+msgstr "Selecciona un listado disponible."
+
+#: app/screenEditorV03
+msgid "Linked lists"
+msgstr "Listados vinculados"
+
+#: app/screenEditorV03
+msgid "This screen has no linked lists yet."
+msgstr "Esta pantalla aún no tiene listados vinculados."
+
+#: app/screenEditorV03
+msgid "Data sections"
+msgstr "Secciones de datos"
+
+#: app/screenEditorV03
+msgid "Main section"
+msgstr "Principal"
+
+#: app/screenEditorV03
+msgid "Field groups"
+msgstr "Agrupadores"
+
+#: app/screenEditorV03
+msgid "Fields"
+msgstr "Campos"
+
+#: app/screenEditorV03
+msgid "No sample records"
+msgstr "Sin registros de ejemplo"
+
+#: app/screenEditorV03
+msgid "This section has no visible fields."
+msgstr "Esta sección no tiene campos visibles."
+
+#: app/screenEditorV03
+msgid "Missing or duplicate section identifier."
+msgstr "Identificador de sección vacío o repetido."
