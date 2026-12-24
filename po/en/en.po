@@ -3298,3 +3298,59 @@ msgstr "This section has no visible fields."
 #: app/screenEditorV03
 msgid "Missing or duplicate section identifier."
 msgstr "Missing or duplicate section identifier."
+
+#: app/configuracion
+msgid "Pending changes"
+msgstr "Pending changes"
+
+#: app/configuracion
+msgid "Primary email for central identity"
+msgstr "Primary email for central identity"
+
+#: app/configuracion
+msgid "Reset password explicitly"
+msgstr "Reset password explicitly"
+
+#: app/configuracion
+msgid "Grant access to this application"
+msgstr "Grant access to this application"
+
+#: app/configuracion
+msgid "Mobile authorizations"
+msgstr "Mobile authorizations"
+
+#: app/configuracion
+msgid "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects."
+msgstr "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects."
+
+#: app/configuracion
+msgid "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests."
+msgstr "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests."
+
+#: app/configuracion
+msgid "The central profile is unavailable. You can still save local preferences."
+msgstr "The central profile is unavailable. You can still save local preferences."
+
+#: app/configuracion
+msgid "Block central access"
+msgstr "Block central access"
+
+#: app/configuracion
+msgid "Changes pending in the central profile"
+msgstr "Changes pending in the central profile"
+
+#: app/configuracion
+msgid "Unsaved local changes"
+msgstr "Unsaved local changes"
+
+#: app/configuracion
+msgid "Central profile"
+msgstr "Central profile"
+
+#: app/configuracion
+msgid "Send changes to the central profile"
+msgstr "Send changes to the central profile"
+
+#: app/configuracion
+msgid "Save local preferences"
+msgstr "Save local preferences"

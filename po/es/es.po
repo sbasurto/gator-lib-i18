@@ -12156,3 +12156,59 @@ msgstr "Esta sección no tiene campos visibles."
 #: app/screenEditorV03
 msgid "Missing or duplicate section identifier."
 msgstr "Identificador de sección vacío o repetido."
+
+#: app/configuracion
+msgid "Pending changes"
+msgstr "Cambios pendientes"
+
+#: app/configuracion
+msgid "Primary email for central identity"
+msgstr "Correo principal central"
+
+#: app/configuracion
+msgid "Reset password explicitly"
+msgstr "Restablecer contraseña explícitamente"
+
+#: app/configuracion
+msgid "Grant access to this application"
+msgstr "Conceder acceso a esta aplicación"
+
+#: app/configuracion
+msgid "Mobile authorizations"
+msgstr "Autorizaciones móviles"
+
+#: app/configuracion
+msgid "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects."
+msgstr "Abre Gator Mobile en tu iPhone o teléfono Android e inicia sesión con la misma cuenta que usas aquí. El teléfono se registra automáticamente al conectarse."
+
+#: app/configuracion
+msgid "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests."
+msgstr "Permite las notificaciones para recibir avisos. En Gator Mobile puedes revisar, aprobar o rechazar las solicitudes."
+
+#: app/configuracion
+msgid "The central profile is unavailable. You can still save local preferences."
+msgstr "El perfil central no está disponible. Puedes guardar tus preferencias locales."
+
+#: app/configuracion
+msgid "Block central access"
+msgstr "Bloquear acceso central"
+
+#: app/configuracion
+msgid "Changes pending in the central profile"
+msgstr "Cambios pendientes de enviar al perfil central"
+
+#: app/configuracion
+msgid "Unsaved local changes"
+msgstr "Cambios locales sin guardar"
+
+#: app/configuracion
+msgid "Central profile"
+msgstr "Perfil central"
+
+#: app/configuracion
+msgid "Send changes to the central profile"
+msgstr "Enviar cambios al perfil central"
+
+#: app/configuracion
+msgid "Save local preferences"
+msgstr "Guardar preferencias locales"

@@ -714,6 +714,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1811] = "Can\u00f3nico cargado. Revisa la vista previa antes de guardar.";
     t[1812] = "Automated processes.";
     t[1813] = "Procesos automatizados.";
+    t[1822] = "Mobile authorizations";
+    t[1823] = "Autorizaciones m\u00f3viles";
     t[1824] = "The accounts receivable balance could not be updated, please try again!";
     t[1825] = "El saldo de cuentas por cobrar no puedo ser actualizado, \u00a1por favor verifique!";
     t[1838] = "All configurations you need.";
@@ -752,6 +754,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1917] = "Lectores de c\u00f3digos de barras";
     t[1922] = "Discount Percentage";
     t[1923] = "% Descuento";
+    t[1928] = "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests.";
+    t[1929] = "Permite las notificaciones para recibir avisos. En Gator Mobile puedes revisar, aprobar o rechazar las solicitudes.";
     t[1934] = "Rescheduled";
     t[1935] = "Reprogramado";
     t[1938] = "The authorization service is not available";
@@ -1100,6 +1104,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2853] = "Abrir Caja Registradora";
     t[2858] = "Email";
     t[2859] = new java.lang.String[] { "Correo electr\u00f3nico", "Correos electr\u00f3nicos" };
+    t[2862] = "The central profile is unavailable. You can still save local preferences.";
+    t[2863] = "El perfil central no est\u00e1 disponible. Puedes guardar tus preferencias locales.";
     t[2866] = "Taxable Related Document";
     t[2867] = "Documento Relacionado Gravable";
     t[2870] = "One of the picking documents does not have outbound location, please verify!";
@@ -1986,6 +1992,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5097] = "Agregar cuadro informativo";
     t[5110] = "Picking Order";
     t[5111] = "Orden de Surtido";
+    t[5116] = "Save local preferences";
+    t[5117] = "Guardar preferencias locales";
     t[5124] = "CSV by Block";
     t[5125] = "CSV por Bloques";
     t[5126] = "Location Ok";
@@ -1994,6 +2002,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5129] = "Tarifas y Cargos";
     t[5130] = "Justification";
     t[5131] = "Justificaci\u00f3n";
+  }
+  static void clinit_part_1 (java.lang.Object[] t) {
     t[5134] = "Rows per page";
     t[5135] = "Renglones por p\u00e1gina";
     t[5136] = "Among other things we are specialists in structured wiring installation emphasizing the good performance of your network";
@@ -2002,8 +2012,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5145] = "Seleccionar Cliente";
     t[5150] = "Last page";
     t[5151] = "\u00daltima p\u00e1gina";
-  }
-  static void clinit_part_1 (java.lang.Object[] t) {
     t[5154] = "Scan fabric";
     t[5155] = "Escanee la tela";
     t[5160] = "Q&A";
@@ -2516,6 +2524,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6537] = "Informaci\u00f3n de Producci\u00f3n";
     t[6540] = "Order total";
     t[6541] = "Total de orden";
+    t[6546] = "Primary email for central identity";
+    t[6547] = "Correo principal central";
     t[6548] = "Add or Modify Products";
     t[6549] = "Agregar o Modificar Productos";
     t[6550] = "Operational reports show the current state";
@@ -3172,6 +3182,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[8097] = "Dividir Orden";
     t[8098] = "Contact Email";
     t[8099] = "Correo Electr\u00f3nico de Contacto";
+    t[8104] = "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects.";
+    t[8105] = "Abre Gator Mobile en tu iPhone o tel\u00e9fono Android e inicia sesi\u00f3n con la misma cuenta que usas aqu\u00ed. El tel\u00e9fono se registra autom\u00e1ticamente al conectarse.";
     t[8108] = "Jurisdiction Customs";
     t[8109] = "Aduana de circunscripci\u00f3n";
     t[8112] = "Virtual PBX's";
@@ -3490,6 +3502,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[8983] = "Actual (100 %)";
     t[8988] = "Cancel Movement";
     t[8989] = "Cancelar Movimiento";
+    t[8990] = "Reset password explicitly";
+    t[8991] = "Restablecer contrase\u00f1a expl\u00edcitamente";
     t[8994] = "Show Index";
     t[8995] = "Mostrar \u00edndice";
     t[8996] = "The quantity is wrong, please verify!";
@@ -3990,6 +4004,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10353] = "!Este documento est\u00e1 en una factura y no pudo ser borrar, por favor verifique!";
     t[10356] = "An email must be specified";
     t[10357] = "Un correo electr\u00f3nico debe ser especificado";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[10360] = "Verbo\u0004Change";
     t[10361] = "Cambiar";
     t[10362] = "The movement audit could not be registered; the operation was not applied. Please try again.";
@@ -4004,8 +4020,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10381] = "Enviar a Surtido";
     t[10382] = "Skip 2";
     t[10383] = "Omitir 2";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[10388] = "Location Consolidates";
     t[10389] = "Ubicaci\u00f3n Consolida";
     t[10392] = "Required information not found, please verify!";
@@ -4534,6 +4548,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[11759] = "mensual";
     t[11764] = "Employee's catalog management.";
     t[11765] = "Administraci\u00f3n de cat\u00e1logo de empleados.";
+    t[11770] = "Send changes to the central profile";
+    t[11771] = "Enviar cambios al perfil central";
     t[11774] = "Statement";
     t[11775] = new java.lang.String[] { "Estado de Cuenta", "Estados de Cuenta" };
     t[11786] = "Administra los documentos de surtido (crear, importar y entrar a un detalle).";
@@ -4600,6 +4616,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[11981] = "Devoluciones para rf.";
     t[11984] = "Banks management.";
     t[11985] = "Gesti\u00f3n de bancos";
+    t[11988] = "Central profile";
+    t[11989] = "Perfil central";
     t[11996] = "Femenino\u0004Partially Paid";
     t[11997] = "Pagada Parcialmente";
     t[11998] = "All Locations";
@@ -5066,6 +5084,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[13189] = "Con nuestras soluciones TI usted tomar\u00e1 el control de sus computadoras, filtrando conexiones a Internet y asegurando su red con las mejores herramientas.";
     t[13198] = "Invoices/Credit Notes";
     t[13199] = "Facturas/N. de Cr\u00e9dito";
+    t[13200] = "Unsaved local changes";
+    t[13201] = "Cambios locales sin guardar";
     t[13208] = "Is Substitute";
     t[13209] = "Es Substituto";
     t[13212] = "Inbound Stock in Transit";
@@ -5598,6 +5618,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14467] = new java.lang.String[] { "Art\u00edculo", "Art\u00edculos" };
     t[14476] = "Do you want to authorize the inventory?";
     t[14477] = "\u00bfDesea autorizar la c\u00e9dula de inventario?";
+    t[14486] = "Pending changes";
+    t[14487] = "Cambios pendientes";
     t[14488] = "Accumulated Month";
     t[14489] = "Acumulado Mes";
     t[14490] = "Add Package";
@@ -5780,6 +5802,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14899] = "Hacer una pregunta";
     t[14900] = "Inbound";
     t[14901] = new java.lang.String[] { "Entrada", "Entradas" };
+    t[14902] = "Grant access to this application";
+    t[14903] = "Conceder acceso a esta aplicaci\u00f3n";
     t[14904] = "Quotations management.";
     t[14905] = "Gesti\u00f3n de cotizaciones.";
     t[14910] = "Cash received";
@@ -5946,6 +5970,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15273] = "Peso del retazo 6 (kg)";
     t[15274] = "Message";
     t[15275] = "Mensaje";
+    t[15276] = "Block central access";
+    t[15277] = "Bloquear acceso central";
     t[15280] = "Selected invoices";
     t[15281] = "Facturas seleccionadas";
     t[15282] = "Menus management, add, update or delete.";
@@ -5980,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15345] = "La longitud de la contrase\u00f1a debe ser entre 8 y 100 caracteres.";
     t[15354] = "Process Kinds";
     t[15355] = "Tipos de Proceso";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[15370] = "Transportation Provider";
     t[15371] = "Proveedor de Transporte";
     t[15372] = "RFId Tag";
@@ -6006,8 +6034,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15407] = "Aprenda a utilizar esta excelente herramienta, GIMP es un editor de im\u00e1genes multiplataforma para GNU/Linux, OS X, Windows y m\u00e1s sistemas operativos. Es software libre, usted puede cambiar su c\u00f3digo fuente y distribuir los cambios, manipulaci\u00f3n de gr\u00e1ficos de alta calidad";
     t[15410] = "public";
     t[15411] = "p\u00fablico";
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[15416] = "Access";
     t[15417] = "Acceso";
     t[15420] = "Please specify an email to send data";
@@ -6786,6 +6812,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17415] = "Los saldos de la orden de venta no pudieron actualizarse, \u00a1por favor verifique!";
     t[17416] = "Total Inbounds";
     t[17417] = "Entradas Totales";
+    t[17422] = "Changes pending in the central profile";
+    t[17423] = "Cambios pendientes de enviar al perfil central";
     t[17430] = "Registered";
     t[17431] = "Registrado";
     t[17432] = "You must specify an inbound document!";

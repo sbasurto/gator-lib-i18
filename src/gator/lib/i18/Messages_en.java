@@ -23,6 +23,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[29] = "Save, print and receive another roll";
     t[30] = "Production Outbounds";
     t[31] = "Production Outbounds";
+    t[34] = "Reset password explicitly";
+    t[35] = "Reset password explicitly";
     t[38] = "All customers / suppliers";
     t[39] = "All customers / suppliers";
     t[42] = "Program physical and cyclic stocks.";
@@ -105,6 +107,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[259] = "Medium text (110%)";
     t[262] = "Link list";
     t[263] = "Link list";
+    t[264] = "The central profile is unavailable. You can still save local preferences.";
+    t[265] = "The central profile is unavailable. You can still save local preferences.";
     t[266] = "Order total";
     t[267] = "Order total";
     t[268] = "Allow to see all articles";
@@ -287,6 +291,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[647] = "Use suggestion";
     t[654] = "Save changes";
     t[655] = "Save changes";
+    t[656] = "Block central access";
+    t[657] = "Block central access";
     t[660] = "SAT's Countries catalog management.";
     t[661] = "SAT's Countries catalog management.";
     t[664] = "Report of invoiced sales orders.";
@@ -307,6 +313,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[695] = "{count} files linked to this document";
     t[702] = "Serial Numbers";
     t[703] = "Serial Numbers";
+    t[704] = "Save local preferences";
+    t[705] = "Save local preferences";
     t[706] = "No family";
     t[707] = "No family";
     t[708] = "Copy Link";
@@ -385,6 +393,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[861] = "Add section";
     t[862] = "Code, description or family";
     t[863] = "Code, description or family";
+    t[864] = "Primary email for central identity";
+    t[865] = "Primary email for central identity";
     t[870] = "record chooser\u0004Choose Customer";
     t[871] = "Choose Customer";
     t[872] = "Search and select the account and warehouse you want to use";
@@ -427,6 +437,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[953] = "Within date";
     t[958] = "Graphite and silver";
     t[959] = "Graphite and silver";
+    t[960] = "Mobile authorizations";
+    t[961] = "Mobile authorizations";
     t[966] = "Fabric Roll";
     t[967] = "Fabric Roll";
     t[972] = "This section has no visible fields.";
@@ -481,12 +493,16 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1115] = "The server confirmed that this operation does not exist. You can start another review.";
     t[1122] = "Invoice total";
     t[1123] = "Invoice total";
+    t[1124] = "Pending changes";
+    t[1125] = "Pending changes";
     t[1126] = "Allow to see all requisitions of the same areas that user belongs.";
     t[1127] = "Allow to see all requisitions of the same areas that user belongs.";
     t[1136] = "Review the details before applying the payment.";
     t[1137] = "Review the details before applying the payment.";
     t[1140] = "Your information, appearance and working devices";
     t[1141] = "Your information, appearance and working devices";
+    t[1146] = "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects.";
+    t[1147] = "On your iPhone or Android phone, open Gator Mobile and sign in with the account you use here. The phone registers automatically when it connects.";
     t[1152] = "For your security, sign in again to continue.";
     t[1153] = "For your security, sign in again to continue.";
     t[1156] = "Close cut and print";
@@ -595,6 +611,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1419] = "Receive roll";
     t[1426] = "Editorials";
     t[1427] = "Editorials";
+    t[1432] = "Send changes to the central profile";
+    t[1433] = "Send changes to the central profile";
     t[1436] = "Account Movements";
     t[1437] = "Account Movements";
     t[1440] = "SAT's Months catalog management.";
@@ -693,6 +711,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1629] = "Original Gator";
     t[1632] = "Enter a positive amount with up to six decimal places.";
     t[1633] = "Enter a positive amount with up to six decimal places.";
+    t[1634] = "Grant access to this application";
+    t[1635] = "Grant access to this application";
     t[1640] = "Unable to confirm the result. Check operation status before continuing.";
     t[1641] = "Unable to confirm the result. Check operation status before continuing.";
     t[1642] = "Add dependency";
@@ -1135,6 +1155,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2625] = "Supplier emails sent";
     t[2626] = "Member";
     t[2627] = "Member";
+    t[2628] = "Central profile";
+    t[2629] = "Central profile";
     t[2630] = "Next page";
     t[2631] = "Next page";
     t[2640] = "Work type";
@@ -1323,6 +1345,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3053] = "Allow to authorize anything";
     t[3054] = "Dummy 1";
     t[3055] = "Dummy 1";
+    t[3064] = "Unsaved local changes";
+    t[3065] = "Unsaved local changes";
     t[3074] = "producto";
     t[3075] = "Product";
     t[3078] = "Overview";
@@ -1403,6 +1427,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3251] = "Fabric color";
     t[3254] = "Move list down";
     t[3255] = "Move list down";
+    t[3260] = "Changes pending in the central profile";
+    t[3261] = "Changes pending in the central profile";
     t[3264] = "Use physical scanner";
     t[3265] = "Use physical scanner";
     t[3268] = "SAT's Coins catalog management.";
@@ -1655,6 +1681,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3859] = "Load the canonical version into the editor? Check the preview and save to replace the version in this application.";
     t[3860] = "\u00daltimo env\u00edo al proveedor";
     t[3861] = "Last supplier email";
+    t[3862] = "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests.";
+    t[3863] = "Allow notifications to receive alerts. Open Gator Mobile to review and approve or reject requests.";
     t[3868] = "Needs attention";
     t[3869] = "Needs attention";
     t[3870] = "Customer / supplier";
