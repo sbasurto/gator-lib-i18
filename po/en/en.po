@@ -3354,3 +3354,193 @@ msgstr "Send changes to the central profile"
 #: app/configuracion
 msgid "Save local preferences"
 msgstr "Save local preferences"
+
+# Detail sections
+msgid "Account and warehouse"
+msgstr "Account and warehouse"
+
+msgid "Amount and credit"
+msgstr "Amount and credit"
+
+msgid "Amounts and taxes"
+msgstr "Amounts and taxes"
+
+msgid "Amounts and withholdings"
+msgstr "Amounts and withholdings"
+
+msgid "Arrival"
+msgstr "Arrival"
+
+msgid "Assignment"
+msgstr "Assignment"
+
+msgid "Attention and remarks"
+msgstr "Attention and remarks"
+
+msgid "Barcodes"
+msgstr "Barcodes"
+
+msgid "Capacity and dimensions"
+msgstr "Capacity and dimensions"
+
+msgid "Carta Porte 3.1"
+msgstr "Carta Porte 3.1"
+
+msgid "Codes and sales limits"
+msgstr "Codes and sales limits"
+
+msgid "Confirmation"
+msgstr "Confirmation"
+
+msgid "Connection"
+msgstr "Connection"
+
+msgid "Contact profile"
+msgstr "Contact profile"
+
+msgid "Coordinates"
+msgstr "Coordinates"
+
+msgid "Count results"
+msgstr "Count results"
+
+msgid "Count results and custom fields"
+msgstr "Count results and custom fields"
+
+msgid "Custom fields"
+msgstr "Custom fields"
+
+msgid "Customer and destination"
+msgstr "Customer and destination"
+
+msgid "Customs agent"
+msgstr "Customs agent"
+
+msgid "Customs clearance"
+msgstr "Customs clearance"
+
+msgid "Cutting"
+msgstr "Cutting"
+
+msgid "Dates"
+msgstr "Dates"
+
+msgid "Destination and traceability"
+msgstr "Destination and traceability"
+
+msgid "Employment"
+msgstr "Employment"
+
+msgid "Equipment"
+msgstr "Equipment"
+
+msgid "Event details"
+msgstr "Event details"
+
+msgid "Follow-up"
+msgstr "Follow-up"
+
+msgid "Justification and remarks"
+msgstr "Justification and remarks"
+
+msgid "License"
+msgstr "License"
+
+msgid "Manual charges"
+msgstr "Manual charges"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Parameters"
+msgstr "Parameters"
+
+msgid "Periodicity and export"
+msgstr "Periodicity and export"
+
+msgid "Permissions"
+msgstr "Permissions"
+
+msgid "Picking and delivery"
+msgstr "Picking and delivery"
+
+msgid "Pickup and service"
+msgstr "Pickup and service"
+
+msgid "Price calculation"
+msgstr "Price calculation"
+
+msgid "Prices and differences"
+msgstr "Prices and differences"
+
+msgid "Print settings"
+msgstr "Print settings"
+
+msgid "Product attributes"
+msgstr "Product attributes"
+
+msgid "Provider and references"
+msgstr "Provider and references"
+
+msgid "Purchase request"
+msgstr "Purchase request"
+
+msgid "Receipt and export"
+msgstr "Receipt and export"
+
+msgid "Receipt and payment"
+msgstr "Receipt and payment"
+
+msgid "Recurrence"
+msgstr "Recurrence"
+
+msgid "References and export"
+msgstr "References and export"
+
+msgid "References and receipt"
+msgstr "References and receipt"
+
+msgid "Remarks and custom fields"
+msgstr "Remarks and custom fields"
+
+msgid "Remnants"
+msgstr "Remnants"
+
+msgid "Replenishment"
+msgstr "Replenishment"
+
+msgid "Requester and project"
+msgstr "Requester and project"
+
+msgid "Sales and shipping"
+msgstr "Sales and shipping"
+
+msgid "Sales limits"
+msgstr "Sales limits"
+
+msgid "Scope"
+msgstr "Scope"
+
+msgid "Security and passwords"
+msgstr "Security and passwords"
+
+msgid "Session"
+msgstr "Session"
+
+msgid "Stock levels"
+msgstr "Stock levels"
+
+msgid "Testing and remarks"
+msgstr "Testing and remarks"
+
+msgid "Trading terms"
+msgstr "Trading terms"
+
+msgid "Transport and seals"
+msgstr "Transport and seals"
+
+msgid "Validity"
+msgstr "Validity"
+
+msgid "Weight and volume"
+msgstr "Weight and volume"

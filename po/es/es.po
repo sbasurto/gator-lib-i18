@@ -12212,3 +12212,193 @@ msgstr "Enviar cambios al perfil central"
 #: app/configuracion
 msgid "Save local preferences"
 msgstr "Guardar preferencias locales"
+
+# Detail sections
+msgid "Account and warehouse"
+msgstr "Cuenta y bodega"
+
+msgid "Amount and credit"
+msgstr "Importe y crédito"
+
+msgid "Amounts and taxes"
+msgstr "Importes e impuestos"
+
+msgid "Amounts and withholdings"
+msgstr "Importes y retenciones"
+
+msgid "Arrival"
+msgstr "Llegada"
+
+msgid "Assignment"
+msgstr "Asignación"
+
+msgid "Attention and remarks"
+msgstr "Atención y observaciones"
+
+msgid "Barcodes"
+msgstr "Códigos de barras"
+
+msgid "Capacity and dimensions"
+msgstr "Capacidad y dimensiones"
+
+msgid "Carta Porte 3.1"
+msgstr "Carta Porte 3.1"
+
+msgid "Codes and sales limits"
+msgstr "Códigos y límites de venta"
+
+msgid "Confirmation"
+msgstr "Confirmación"
+
+msgid "Connection"
+msgstr "Conexión"
+
+msgid "Contact profile"
+msgstr "Perfil del contacto"
+
+msgid "Coordinates"
+msgstr "Coordenadas"
+
+msgid "Count results"
+msgstr "Resultados del conteo"
+
+msgid "Count results and custom fields"
+msgstr "Conteo y campos personalizados"
+
+msgid "Custom fields"
+msgstr "Campos personalizados"
+
+msgid "Customer and destination"
+msgstr "Cliente y destino"
+
+msgid "Customs agent"
+msgstr "Agente aduanal"
+
+msgid "Customs clearance"
+msgstr "Despacho aduanero"
+
+msgid "Cutting"
+msgstr "Corte"
+
+msgid "Dates"
+msgstr "Fechas"
+
+msgid "Destination and traceability"
+msgstr "Destino y trazabilidad"
+
+msgid "Employment"
+msgstr "Datos laborales"
+
+msgid "Equipment"
+msgstr "Equipo"
+
+msgid "Event details"
+msgstr "Detalles del evento"
+
+msgid "Follow-up"
+msgstr "Seguimiento"
+
+msgid "Justification and remarks"
+msgstr "Justificación y observaciones"
+
+msgid "License"
+msgstr "Licencia"
+
+msgid "Manual charges"
+msgstr "Cargos manuales"
+
+msgid "Navigation"
+msgstr "Navegación"
+
+msgid "Parameters"
+msgstr "Parámetros"
+
+msgid "Periodicity and export"
+msgstr "Periodicidad y exportación"
+
+msgid "Permissions"
+msgstr "Permisos"
+
+msgid "Picking and delivery"
+msgstr "Surtido y entrega"
+
+msgid "Pickup and service"
+msgstr "Recolección y servicio"
+
+msgid "Price calculation"
+msgstr "Cálculo de precios"
+
+msgid "Prices and differences"
+msgstr "Precios y diferencias"
+
+msgid "Print settings"
+msgstr "Configuración de impresión"
+
+msgid "Product attributes"
+msgstr "Atributos del producto"
+
+msgid "Provider and references"
+msgstr "Proveedor y referencias"
+
+msgid "Purchase request"
+msgstr "Requisición"
+
+msgid "Receipt and export"
+msgstr "Comprobante y exportación"
+
+msgid "Receipt and payment"
+msgstr "Comprobante y pago"
+
+msgid "Recurrence"
+msgstr "Recurrencia"
+
+msgid "References and export"
+msgstr "Referencias y exportación"
+
+msgid "References and receipt"
+msgstr "Referencias y recepción"
+
+msgid "Remarks and custom fields"
+msgstr "Observaciones y campos personalizados"
+
+msgid "Remnants"
+msgstr "Retazos"
+
+msgid "Replenishment"
+msgstr "Reabasto"
+
+msgid "Requester and project"
+msgstr "Solicitante y proyecto"
+
+msgid "Sales and shipping"
+msgstr "Venta y envío"
+
+msgid "Sales limits"
+msgstr "Límites de venta"
+
+msgid "Scope"
+msgstr "Alcance"
+
+msgid "Security and passwords"
+msgstr "Seguridad y contraseñas"
+
+msgid "Session"
+msgstr "Sesión"
+
+msgid "Stock levels"
+msgstr "Niveles de inventario"
+
+msgid "Testing and remarks"
+msgstr "Pruebas y observaciones"
+
+msgid "Trading terms"
+msgstr "Condiciones comerciales"
+
+msgid "Transport and seals"
+msgstr "Transporte y sellos"
+
+msgid "Validity"
+msgstr "Vigencia"
+
+msgid "Weight and volume"
+msgstr "Peso y volumen"
