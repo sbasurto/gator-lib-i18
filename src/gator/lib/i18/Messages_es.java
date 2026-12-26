@@ -92,6 +92,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[227] = "El archivo no pudo ser procesado, \u00a1por favor verifique! - archivo(@0)";
     t[228] = "Remove";
     t[229] = "Quitar";
+    t[230] = "equivalencia_base";
+    t[231] = "Equivalencia base";
     t[232] = "Add or Modify Days";
     t[233] = "Agregar o Modificar D\u00edas";
     t[236] = "This combination of SID and SKU has been already audited, please verify!";
@@ -250,6 +252,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[579] = "Terminar de Contar";
     t[588] = "File Submenu";
     t[589] = "Archivo Submen\u00fa";
+    t[592] = "unidad_presentacion";
+    t[593] = "Unidad de presentaci\u00f3n";
     t[594] = "Session Timeout";
     t[595] = "Expiraci\u00f3n de Sesi\u00f3n";
     t[604] = "Delete manual charge";
@@ -952,6 +956,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2407] = "Existencia de Producto";
     t[2410] = "Screen";
     t[2411] = new java.lang.String[] { "Pantalla", "Pantallas" };
+    t[2414] = "Copy data";
+    t[2415] = "Copiar datos";
     t[2416] = "The inbound document must exist, please verify!";
     t[2417] = "El documento de entrada debe existir, \u00a1por favor verifique!";
     t[2418] = "Short Password";
@@ -1146,6 +1152,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2885] = "Cobrado";
     t[2886] = "Pronombre\u0004Count";
     t[2887] = new java.lang.String[] { "Conteo", "Conteos" };
+    t[2888] = "referencia";
+    t[2889] = "Referencia";
     t[2896] = "The Product (@1) must exist if is only update, please verify! - line(@0)";
     t[2897] = "El producto (@1) debe existir si es solo actualizacion, \u00a1por favor verifique! - l\u00ednea(@0)";
     t[2906] = "Please proceed to pay difference of @0";
@@ -1922,6 +1930,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4791] = "Conteo C\u00edclico por Ubicaci\u00f3n";
     t[4794] = "Print Quote";
     t[4795] = "Imprimir Cotizaci\u00f3n";
+    t[4802] = "Copy";
+    t[4803] = "Copiar";
     t[4806] = "Remission";
     t[4807] = "Remisi\u00f3n";
     t[4814] = "Quantity Difference";
@@ -1974,6 +1984,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4955] = "Octubre";
     t[4956] = "Choose Quality";
     t[4957] = "Seleccionar Calidad";
+    t[4958] = "Unable to copy";
+    t[4959] = "No se pudo copiar";
     t[4960] = "Approve";
     t[4961] = "Aprobar";
     t[4962] = "Este bot\u00f3n te permite volver a estado surtiendose.";
@@ -1990,6 +2002,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4989] = "Entradas";
     t[4994] = "Add payment method";
     t[4995] = "Agregar forma de pago";
+  }
+  static void clinit_part_1 (java.lang.Object[] t) {
     t[4998] = "Expiration Date";
     t[4999] = "Fecha de Expiraci\u00f3n";
     t[5006] = "All priorities";
@@ -2002,8 +2016,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5015] = "Contar";
     t[5018] = "Please provide a valid email address.";
     t[5019] = "Por favor ingrese una direcci\u00f3n de correo electr\u00f3nico v\u00e1lida.";
-  }
-  static void clinit_part_1 (java.lang.Object[] t) {
     t[5026] = "Code sent to your mobile phone";
     t[5027] = "C\u00f3digo enviado a su tel\u00e9fono celular";
     t[5032] = "The server could not verify that you are authorized to access the document requested.";
@@ -2014,6 +2026,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5055] = "Detalle de Orden de Venta";
     t[5056] = "The total quantity to confirm cannot be grater than the one picked, please verify";
     t[5057] = "La cantidad a confirmar no puede ser mayor a la que se surti\u00f3";
+    t[5058] = "No";
+    t[5059] = "No";
     t[5060] = "Period End";
     t[5061] = "Fin del Periodo";
     t[5064] = "OS";
@@ -2036,6 +2050,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5097] = "Agregar cuadro informativo";
     t[5110] = "Picking Order";
     t[5111] = "Orden de Surtido";
+    t[5112] = "cajas_por_tarima";
+    t[5113] = "Cajas por tarima";
     t[5116] = "Save local preferences";
     t[5117] = "Guardar preferencias locales";
     t[5124] = "CSV by Block";
@@ -2132,6 +2148,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5369] = "Control de rollos de tela";
     t[5370] = "Location validation fails, please verify!";
     t[5371] = "Fall\u00f3 la validaci\u00f3n de la ubicaci\u00f3n, \u00a1por favor verifique!";
+    t[5374] = "predeterminada_compra";
+    t[5375] = "Predeterminada para compra";
     t[5382] = "record chooser\u0004Close";
     t[5383] = "Cerrar selector";
     t[5392] = "Allow to add users to a group or groups to a user.";
@@ -2338,6 +2356,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5895] = "Ingrese su nombre como aparece en sus documentos oficiales, iniciando con nombre(s) y luego apellidos";
     t[5900] = "Choose Counting Kind";
     t[5901] = "Seleccionar Tipo de Conteo";
+    t[5902] = "cant_rec";
+    t[5903] = "Cantidad recibida";
     t[5904] = "New Quote";
     t[5905] = "Nueva Cotizaci\u00f3n";
     t[5906] = "SAT's Kind of factor catalog management.";
@@ -2646,6 +2666,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6747] = "Producci\u00f3n M\u00e1xima";
     t[6748] = "Payment Method";
     t[6749] = "M\u00e9todo de Pago";
+    t[6750] = "Edit";
+    t[6751] = "Editar";
     t[6754] = "This document has difference in quantities, it must be closed by a supervisor!";
     t[6755] = "\u00a1Este documento tiene diferencia en cantidades, debe ser finalizado por un supervisor!";
     t[6758] = "Bind 9 DNS Server";
@@ -2978,6 +3000,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[7465] = "Seleccionar Grupo";
     t[7468] = "Configuration saved";
     t[7469] = "Configuraci\u00f3n guardada";
+    t[7472] = "um";
+    t[7473] = "Unidad de medida";
     t[7476] = "The SID is already confirmed or in staying state, please verify!";
     t[7477] = "!El SID ya est\u00e1 confirmado o en estado de acomodo, por favor verifique!";
     t[7478] = "At least one column must remain visible";
@@ -3176,6 +3200,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[7945] = "Buscar partida";
     t[7946] = "No indicators selected";
     t[7947] = "No tienes indicadores visibles";
+    t[7948] = "Sort";
+    t[7949] = "Ordenar";
     t[7954] = "Project administrator";
     t[7955] = "Administrador de proyecto";
     t[7958] = "Check receipt quantity";
@@ -3772,6 +3798,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9527] = "Nombre de Submen\u00fa";
     t[9532] = "The password must contains at least 2 uppercase letters.";
     t[9533] = "La contrase\u00f1a debe contener al menos 2 letras may\u00fasculas.";
+    t[9538] = "documento_id";
+    t[9539] = "Id. del documento";
     t[9542] = "Communication";
     t[9543] = "Comunicaci\u00f3n";
     t[9548] = "Appointments";
@@ -3854,12 +3882,16 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9833] = "Ingreso al Sistema";
     t[9834] = "Final Price";
     t[9835] = "Precio Final";
+    t[9836] = "tarimas";
+    t[9837] = "Tarimas";
     t[9844] = "The counting kind could not be found, please verify!";
     t[9845] = "No se encontr\u00f3 el tipo de conteo, \u00a1por favor verifique!";
     t[9848] = "Specialized Training";
     t[9849] = "Entrenamiento Especializado";
     t[9850] = "Estado de env\u00edo al proveedor";
     t[9851] = "Estado de env\u00edo al proveedor";
+    t[9852] = "piezas_por_caja";
+    t[9853] = "Piezas por caja";
     t[9854] = "Extra 7";
     t[9855] = "Extra 7";
     t[9858] = "File already exists";
@@ -3880,6 +3912,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9901] = "Ingrese informaci\u00f3n v\u00e1lida para @0";
     t[9906] = "Check which product is not replicated between warehouses and customers.";
     t[9907] = "Verificar que producto no ha sido replicado.";
+    t[9912] = "presentacion";
+    t[9913] = "Presentaci\u00f3n";
     t[9914] = "You cannot assign the same user that is already the responsible of the ticket, please verify!";
     t[9915] = "No puede asignar al mismo usuario que ya es responsable del ticket, \u00a1por favor verifique!";
     t[9916] = "Authorize operation";
@@ -3970,6 +4004,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10085] = "Habilitado";
     t[10092] = "In order to delivery your package accurately the street address is required.";
     t[10093] = "Con el fin de entregar su paquete de forma precisa el nombre de la calle es indispensable.";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[10094] = "User Administration";
     t[10095] = "Administraci\u00f3n de Usuario";
     t[10096] = "Manual charges";
@@ -4004,8 +4040,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10179] = "Reactivar";
     t[10182] = "All our solutions have a guarantee of excellence in performance and functionality so you will not have to worry about the technology, we put in your hands the key that opens the entire range of possibilities and make this range at your fingertips";
     t[10183] = "Todas nuestras soluciones tienen garant\u00eda de excelencia en funcionalidad y desempe\u00f1o para que no tenga que preocuparse por la tecnolog\u00eda, nosotros ponemos en sus manos la llave que pone toda una gama de posibilidades a su disposici\u00f3n";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[10184] = "Distribution Location";
     t[10185] = "Ubicaci\u00f3n de Reparto";
     t[10190] = "Consolidate Purchases";
@@ -4380,6 +4414,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[11047] = "Estados de Calidad";
     t[11054] = "Effectiveness";
     t[11055] = "Efectividad";
+    t[11058] = "Select a row to update the detail";
+    t[11059] = "Selecciona una fila para actualizar el detalle";
     t[11070] = "One product or all the products in the SID cannot be located at this position, please verify!";
     t[11071] = "\u00a1Un producto o todos los productos in el SID no pueden ser ubicados en esta posici\u00f3n, por favor verifique!";
     t[11072] = "Warehouse Name";
@@ -5170,6 +5206,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[13157] = "El cr\u00e9dito requiere una factura autorizada y entre 0 y 3650 d\u00edas.";
     t[13158] = "Rate Id";
     t[13159] = "Id de Tarifa";
+    t[13160] = "Record details";
+    t[13161] = "Detalle del registro";
     t[13164] = "proveedor_id";
     t[13165] = "ID de proveedor";
     t[13172] = "View the kardex movements.";
@@ -5498,6 +5536,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[13915] = "Captura una referencia de hasta 200 caracteres.";
     t[13918] = "Close Operations";
     t[13919] = "Cerrar Operaciones";
+    t[13922] = "contenido_neto";
+    t[13923] = "Contenido neto";
     t[13944] = "Default";
     t[13945] = "Por Defecto";
     t[13948] = "A request is already pending approval.";
@@ -5966,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15017] = "No puede enviar presentaci\u00f3n cuando la ubicaci\u00f3n consolida, \u00a1por favor verifique!";
     t[15020] = "Petrol and aqua";
     t[15021] = "Petr\u00f3leo y aqua";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[15024] = "Picking Tag";
     t[15025] = "SID de Surtido";
     t[15030] = "Project portfolio";
@@ -6006,8 +6048,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15115] = "Por favor introduzca el nombre de la direcci\u00f3n - l\u00ednea(@0)";
     t[15118] = "Board";
     t[15119] = new java.lang.String[] { "Tablero", "Tableros" };
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[15120] = "Add Users";
     t[15121] = "Agregar Usuarios";
     t[15122] = "Thu";
@@ -6214,6 +6254,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15553] = "\u00c1reas";
     t[15560] = "The payment could not be applied, please try again!";
     t[15561] = "El pago no pudo ser aplicado, \u00a1por favor intente nuevamente!";
+    t[15562] = "predeterminada_surtido";
+    t[15563] = "Predeterminada para surtido";
     t[15564] = "Authorize All";
     t[15565] = "Autorizar Todo";
     t[15572] = "The password must contains at least 2 special characters like #, %, &, /, etc.";
@@ -7418,6 +7460,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18611] = "Cargando\u2026";
     t[18618] = "One serial number per line";
     t[18619] = "Una serie por rengl\u00f3n";
+    t[18626] = "cant_ped";
+    t[18627] = "Cantidad solicitada";
     t[18628] = "First page";
     t[18629] = "Primera p\u00e1gina";
     t[18632] = "Criteria Active";

@@ -3544,3 +3544,69 @@ msgstr "Validity"
 
 msgid "Weight and volume"
 msgstr "Weight and volume"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Copy data"
+msgstr "Copy data"
+
+msgid "Copy"
+msgstr "Copy"
+
+msgid "Sort"
+msgstr "Sort"
+
+msgid "Record details"
+msgstr "Record details"
+
+msgid "No"
+msgstr "No"
+
+msgid "Select a row to update the detail"
+msgstr "Select a row to update the detail"
+
+msgid "presentacion"
+msgstr "Presentation"
+
+msgid "equivalencia_base"
+msgstr "Base equivalence"
+
+msgid "unidad_presentacion"
+msgstr "Presentation unit"
+
+msgid "predeterminada_compra"
+msgstr "Default for purchasing"
+
+msgid "predeterminada_surtido"
+msgstr "Default for picking"
+
+msgid "contenido_neto"
+msgstr "Net content"
+
+msgid "um"
+msgstr "Unit of measure"
+
+msgid "piezas_por_caja"
+msgstr "Pieces per box"
+
+msgid "cajas_por_tarima"
+msgstr "Boxes per pallet"
+
+msgid "documento_id"
+msgstr "Document ID"
+
+msgid "referencia"
+msgstr "Reference"
+
+msgid "cant_ped"
+msgstr "Ordered quantity"
+
+msgid "cant_rec"
+msgstr "Received quantity"
+
+msgid "tarimas"
+msgstr "Pallets"
+
+msgid "Unable to copy"
+msgstr "Unable to copy"

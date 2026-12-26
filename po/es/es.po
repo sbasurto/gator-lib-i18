@@ -12402,3 +12402,69 @@ msgstr "Vigencia"
 
 msgid "Weight and volume"
 msgstr "Peso y volumen"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Copy data"
+msgstr "Copiar datos"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Sort"
+msgstr "Ordenar"
+
+msgid "Record details"
+msgstr "Detalle del registro"
+
+msgid "No"
+msgstr "No"
+
+msgid "Select a row to update the detail"
+msgstr "Selecciona una fila para actualizar el detalle"
+
+msgid "presentacion"
+msgstr "Presentación"
+
+msgid "equivalencia_base"
+msgstr "Equivalencia base"
+
+msgid "unidad_presentacion"
+msgstr "Unidad de presentación"
+
+msgid "predeterminada_compra"
+msgstr "Predeterminada para compra"
+
+msgid "predeterminada_surtido"
+msgstr "Predeterminada para surtido"
+
+msgid "contenido_neto"
+msgstr "Contenido neto"
+
+msgid "um"
+msgstr "Unidad de medida"
+
+msgid "piezas_por_caja"
+msgstr "Piezas por caja"
+
+msgid "cajas_por_tarima"
+msgstr "Cajas por tarima"
+
+msgid "documento_id"
+msgstr "Id. del documento"
+
+msgid "referencia"
+msgstr "Referencia"
+
+msgid "cant_ped"
+msgstr "Cantidad solicitada"
+
+msgid "cant_rec"
+msgstr "Cantidad recibida"
+
+msgid "tarimas"
+msgstr "Tarimas"
+
+msgid "Unable to copy"
+msgstr "No se pudo copiar"

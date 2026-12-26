@@ -5,6 +5,8 @@ import java.util.ResourceBundle;
 public final class MessagesSelfCheck {
     public static void main(String[] args) {
         ResourceBundle spanish = ResourceBundle.getBundle("gator.lib.i18.Messages_es");
+        assert "Editar".equals(spanish.getString("Edit"));
+        assert "Copiar datos".equals(spanish.getString("Copy data"));
         assert "Campos personalizados".equals(spanish.getString("Custom fields"));
         assert "Surtido y entrega".equals(spanish.getString("Picking and delivery"));
         assert "Security and passwords".equals(ResourceBundle.getBundle("gator.lib.i18.Messages_en").getString("Security and passwords"));
