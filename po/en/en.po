@@ -3646,3 +3646,3729 @@ msgstr "Drag a field to another group or to a section in the index."
 
 msgid "Unknown destination group"
 msgstr "Unknown destination group"
+
+msgid "* Concepto"
+msgstr "* Item"
+
+msgid "* Evento"
+msgstr "* Event"
+
+msgid "* Moneda"
+msgstr "* Currency"
+
+msgid "* Tarifa o porcentaje"
+msgstr "* Rate or percentage"
+
+msgid "Acciones"
+msgstr "Actions"
+
+msgid "Activa"
+msgstr "Active"
+
+msgid "Adjuntar evidencia"
+msgstr "Attach evidence"
+
+msgid "Aduana"
+msgstr "Customs office"
+
+msgid "Aduana / sección SAT"
+msgstr "SAT customs office / section"
+
+msgid "Aduanas SAT Id"
+msgstr "SAT customs office ID"
+
+msgid "Agente seleccionado"
+msgstr "Selected agent"
+
+msgid "Agregar Empleados"
+msgstr "Add employees"
+
+msgid "Agregar Horario"
+msgstr "Add schedule"
+
+msgid "Agregar correo"
+msgstr "Add email"
+
+msgid "Agregar permiso"
+msgstr "Add permission"
+
+msgid "Agregar rollos y enviar a corte"
+msgstr "Add rolls and send for cutting"
+
+msgid "Almacén"
+msgstr "Warehouse"
+
+msgid "Almacén autorizado"
+msgstr "Authorized warehouse"
+
+msgid "Apellido Materno"
+msgstr "Maternal surname"
+
+msgid "Apellido Paterno"
+msgstr "Paternal surname"
+
+msgid "Aqui"
+msgstr "Here"
+
+msgid "Archivo de evidencia"
+msgstr "Evidence file"
+
+msgid "Arribos"
+msgstr "Arrivals"
+
+msgid "Asignar"
+msgstr "Assign"
+
+msgid "Auditoría"
+msgstr "Audit"
+
+msgid "Automático"
+msgstr "Automatic"
+
+msgid "Autorizar"
+msgstr "Authorize"
+
+msgid "Autorizar extracción"
+msgstr "Authorize withdrawal"
+
+msgid "Autorizar movimiento"
+msgstr "Authorize transaction"
+
+msgid "Banco SAT Id"
+msgstr "SAT bank ID"
+
+msgid "Base IEPS"
+msgstr "IEPS base"
+
+msgid "Bodega destino"
+msgstr "Destination warehouse"
+
+msgid "CADUCIDAD"
+msgstr "Expiration date"
+
+msgid "CANTIDAD"
+msgstr "Quantity"
+
+msgid "CONCEPTO"
+msgstr "Concept"
+
+msgid "CURP del agente"
+msgstr "Agent CURP"
+
+msgid "Cancelar y liberar reserva"
+msgstr "Cancel and release reservation"
+
+msgid "Cantidad"
+msgstr "Quantity"
+
+msgid "Cerrar"
+msgstr "Close"
+
+msgid "Cerrar incidencia"
+msgstr "Close incident"
+
+msgid "Cerró"
+msgstr "Closed by"
+
+msgid "Certificado por Defecto"
+msgstr "Default certificate"
+
+msgid "Clabe"
+msgstr "CLABE"
+
+msgid "Clave del pedimento"
+msgstr "Customs entry code"
+
+msgid "Clave del pedimento de salida"
+msgstr "Outbound customs entry code"
+
+msgid "Clave local"
+msgstr "Local key"
+
+msgid "Cliente"
+msgstr "Customer"
+
+msgid "Cliente importador seleccionado"
+msgstr "Selected importing customer"
+
+msgid "Clonar"
+msgstr "Clone"
+
+msgid "Conciliación"
+msgstr "Reconciliation"
+
+msgid "Conciliar A4"
+msgstr "Reconcile A4"
+
+msgid "Conciliar diferencias"
+msgstr "Reconcile differences"
+
+msgid "Conciliar físico y fiscal"
+msgstr "Reconcile physical and bonded inventory"
+
+msgid "Configurar etapas"
+msgstr "Configure stages"
+
+msgid "Confirmar arribo"
+msgstr "Confirm arrival"
+
+msgid "Confirmar liberación para WMS"
+msgstr "Confirm release to WMS"
+
+msgid "Consultar documento guardado"
+msgstr "View saved document"
+
+msgid "Consultar movimientos"
+msgstr "View transactions"
+
+msgid "Consultar saldo histórico"
+msgstr "View historical balance"
+
+msgid "Contacto"
+msgstr "Contact"
+
+msgid "Conteo Det Det Id"
+msgstr "Count subdetail ID"
+
+msgid "Conteo Det Id"
+msgstr "Count detail ID"
+
+msgid "Contexto del documento · Elija antes de capturar"
+msgstr "Document context · Select before entering data"
+
+msgid "Contribuciones"
+msgstr "Duties and taxes"
+
+msgid "Correlación"
+msgstr "Correlation"
+
+msgid "Correo"
+msgstr "Email"
+
+msgid "Costo"
+msgstr "Cost"
+
+msgid "Costo de ejemplo"
+msgstr "Sample cost"
+
+msgid "Crear borrador"
+msgstr "Create draft"
+
+msgid "Crear extracción"
+msgstr "Create withdrawal"
+
+msgid "Crear movimiento"
+msgstr "Create transaction"
+
+msgid "Criterio Id"
+msgstr "Criterion ID"
+
+msgid "Cuenta Id"
+msgstr "Account ID"
+
+msgid "Cuenta destino"
+msgstr "Destination account"
+
+msgid "Cédula Fiscal PDF"
+msgstr "Tax certificate PDF"
+
+msgid "DESCRIPCION_1"
+msgstr "Description 1"
+
+msgid "DESCRIPCION_2"
+msgstr "Description 2"
+
+msgid "DESCRIPCION_3"
+msgstr "Description 3"
+
+msgid "DESCRIPCION_4"
+msgstr "Description 4"
+
+msgid "DESCRIPCION_5"
+msgstr "Description 5"
+
+msgid "DESCRIPCION_6"
+msgstr "Description 6"
+
+msgid "DOCUMENTO"
+msgstr "Document"
+
+msgid "Datos del documento"
+msgstr "Document details"
+
+msgid "Descripcion"
+msgstr "Description"
+
+msgid "Determinación de contribuciones origen"
+msgstr "Original duty and tax assessment"
+
+msgid "Documento"
+msgstr "Document"
+
+msgid "Documento de evidencia"
+msgstr "Evidence document"
+
+msgid "Documento de soporte de la extracción"
+msgstr "Withdrawal supporting document"
+
+msgid "Días Vencidos"
+msgstr "Days overdue"
+
+msgid "EAN13"
+msgstr "EAN-13"
+
+msgid "EDO_CALIDAD"
+msgstr "Quality status"
+
+msgid "ESTADO"
+msgstr "Status"
+
+msgid "Ejecutar movimiento"
+msgstr "Execute transaction"
+
+msgid "Elegir"
+msgstr "Choose"
+
+msgid "Elegir entrada WMS"
+msgstr "Select WMS receipt"
+
+msgid "Eliminar"
+msgstr "Delete"
+
+msgid "Embarcar"
+msgstr "Ship"
+
+msgid "Empleado Id"
+msgstr "Employee ID"
+
+msgid "Encolar transmisión"
+msgstr "Queue transmission"
+
+msgid "Entrada WMS recibida"
+msgstr "WMS receipt received"
+
+msgid "Entradas"
+msgstr "Receipts"
+
+msgid "Enviada"
+msgstr "Sent"
+
+msgid "Equivalente de inventario"
+msgstr "Inventory equivalent"
+
+msgid "Escenario de simulación"
+msgstr "Simulation scenario"
+
+msgid "Estado"
+msgstr "Status"
+
+msgid "Estado anterior"
+msgstr "Previous status"
+
+msgid "Estado de envío"
+msgstr "Delivery status"
+
+msgid "Estado fiscal"
+msgstr "Customs status"
+
+msgid "Estado funcional"
+msgstr "Functional status"
+
+msgid "Estado nuevo"
+msgstr "New status"
+
+msgid "Estado técnico"
+msgstr "Technical status"
+
+msgid "Estado y seguimiento"
+msgstr "Status and tracking"
+
+msgid "Estatus"
+msgstr "Status"
+
+msgid "Etapa"
+msgstr "Stage"
+
+msgid "Etapa existente o nueva"
+msgstr "Existing or new stage"
+
+msgid "Evidencia registrada"
+msgstr "Evidence recorded"
+
+msgid "Evidencia y trazabilidad"
+msgstr "Evidence and traceability"
+
+msgid "Expediente destino"
+msgstr "Destination file"
+
+msgid "Expediente fiscal"
+msgstr "Customs file"
+
+msgid "Extra 1"
+msgstr "Additional field 1"
+
+msgid "Extracciones"
+msgstr "Withdrawals"
+
+msgid "Extracción origen"
+msgstr "Original withdrawal"
+
+msgid "FECHA"
+msgstr "Date"
+
+msgid "Fecha"
+msgstr "Date"
+
+msgid "Fecha Fin"
+msgstr "End date"
+
+msgid "Fecha de Entrega"
+msgstr "Delivery date"
+
+msgid "Fecha de Ingreso"
+msgstr "Entry date"
+
+msgid "Fecha del evento"
+msgstr "Event date"
+
+msgid "Fecha programada de llegada"
+msgstr "Scheduled arrival date"
+
+msgid "Fin"
+msgstr "End"
+
+msgid "Fin de Vigencia"
+msgstr "Valid until"
+
+msgid "Folio"
+msgstr "Reference number"
+
+msgid "Fondo"
+msgstr "Fund"
+
+msgid "Forma de Pago SAT Id"
+msgstr "SAT payment form ID"
+
+msgid "Fórmula personalizada"
+msgstr "Custom formula"
+
+msgid "Grupo"
+msgstr "Group"
+
+msgid "Guardar"
+msgstr "Save"
+
+msgid "Guardar agente"
+msgstr "Save agent"
+
+msgid "Guardar cambios"
+msgstr "Save changes"
+
+msgid "Guardar en ruta"
+msgstr "Save to route"
+
+msgid "Guardar etapa"
+msgstr "Save stage"
+
+msgid "Guardar fracción"
+msgstr "Save tariff code"
+
+msgid "Historico Cedula Id"
+msgstr "Certificate history ID"
+
+msgid "Hora de Ingreso"
+msgstr "Clock-in time"
+
+msgid "Hora de Salida"
+msgstr "Clock-out time"
+
+msgid "Hora de fin"
+msgstr "End time"
+
+msgid "Hora de inicio"
+msgstr "Start time"
+
+msgid "Hora de inicio de Comida"
+msgstr "Lunch start time"
+
+msgid "Hora de regreso de Comida"
+msgstr "Lunch end time"
+
+msgid "Horario Id"
+msgstr "Schedule ID"
+
+msgid "Horas Extras"
+msgstr "Overtime"
+
+msgid "Horas Totales"
+msgstr "Total hours"
+
+msgid "Horas extras"
+msgstr "Overtime"
+
+msgid "Huella de integridad"
+msgstr "Integrity fingerprint"
+
+msgid "Huella del mensaje enviado"
+msgstr "Sent message fingerprint"
+
+msgid "ID de orden de corte"
+msgstr "Cutting order ID"
+
+msgid "Id"
+msgstr "ID"
+
+msgid "Id SAT"
+msgstr "SAT ID"
+
+msgid "Id de cargo a borrar"
+msgstr "Charge ID to delete"
+
+msgid "Importe"
+msgstr "Amount"
+
+msgid "Importe DTA"
+msgstr "DTA amount"
+
+msgid "Importe IEPS"
+msgstr "IEPS amount"
+
+msgid "Importe IGI"
+msgstr "IGI amount"
+
+msgid "Importe IVA"
+msgstr "VAT amount"
+
+msgid "Importe de cuotas compensatorias"
+msgstr "Countervailing duties"
+
+msgid "Importe de la base gravable"
+msgstr "Taxable base"
+
+msgid "Importe de otros conceptos"
+msgstr "Other charges"
+
+msgid "Importe del valor en aduana"
+msgstr "Customs value"
+
+msgid "Importe pagado"
+msgstr "Amount paid"
+
+msgid "Impresión Acta Fiscal"
+msgstr "Print customs record"
+
+msgid "Impresión Actas Nacional"
+msgstr "Print domestic records"
+
+msgid "Impresión de etiqueta"
+msgstr "Label printing"
+
+msgid "Impuesto"
+msgstr "Tax"
+
+msgid "Impuesto %"
+msgstr "Tax %"
+
+msgid "Impuesto SAT Id"
+msgstr "SAT tax ID"
+
+msgid "Incidencias"
+msgstr "Incidents"
+
+msgid "Iniciar"
+msgstr "Start"
+
+msgid "Inicio"
+msgstr "Start"
+
+msgid "Inicio de Vigencia"
+msgstr "Valid from"
+
+msgid "Inicio del periodo"
+msgstr "Period start"
+
+msgid "Inició"
+msgstr "Start"
+
+msgid "Intentos registrados"
+msgstr "Recorded attempts"
+
+msgid "Inventario Final"
+msgstr "Closing inventory"
+
+msgid "Inventario Sistema"
+msgstr "System inventory"
+
+msgid "Inventario fiscal"
+msgstr "Bonded inventory"
+
+msgid "LOTE"
+msgstr "Lot"
+
+msgid "Liberar Pago"
+msgstr "Release payment"
+
+msgid "Mail"
+msgstr "Email"
+
+msgid "Mail Id"
+msgstr "Email ID"
+
+msgid "Mes SAT Id"
+msgstr "SAT month ID"
+
+msgid "Metodo de pago Id"
+msgstr "Payment method ID"
+
+msgid "Moneda"
+msgstr "Currency"
+
+msgid "Moneda ISO 4217"
+msgstr "ISO 4217 currency"
+
+msgid "Motivo y fundamento de la resolución"
+msgstr "Reason and grounds for the decision"
+
+msgid "Movimientos especiales"
+msgstr "Special transactions"
+
+msgid "Método de cálculo del precio"
+msgstr "Price calculation method"
+
+msgid "Método de determinación"
+msgstr "Assessment method"
+
+msgid "NSS"
+msgstr "Social security number"
+
+msgid "Nombre"
+msgstr "Name"
+
+msgid "Nombre Corto"
+msgstr "Short name"
+
+msgid "Nombre Real"
+msgstr "Real name"
+
+msgid "Nombre de Jornada"
+msgstr "Shift name"
+
+msgid "Nombre del Empleado"
+msgstr "Employee name"
+
+msgid "Nombre del Proceso"
+msgstr "Process name"
+
+msgid "Nombre del Vendedor"
+msgstr "Salesperson name"
+
+msgid "Nombre del agente"
+msgstr "Agent name"
+
+msgid "Nombre del importador"
+msgstr "Importer name"
+
+msgid "Nueva Carta Cupo"
+msgstr "New warehouse capacity certificate"
+
+msgid "Número de Carta Cupo"
+msgstr "Warehouse capacity certificate number"
+
+msgid "Número de pedimento"
+msgstr "Customs entry number"
+
+msgid "Observaciones"
+msgstr "Notes"
+
+msgid "Operación"
+msgstr "Operation"
+
+msgid "Operar producción"
+msgstr "Run in production"
+
+msgid "Orden de compra"
+msgstr "Purchase order"
+
+msgid "Ordena por"
+msgstr "Sort by"
+
+msgid "Origen"
+msgstr "Origin"
+
+msgid "Origen Recurso SAT Id"
+msgstr "SAT source of funds ID"
+
+msgid "Otros Pagos SAT Id"
+msgstr "SAT other payments ID"
+
+msgid "Pagos"
+msgstr "Payments"
+
+msgid "Parcialidad"
+msgstr "Installment"
+
+msgid "Partida fiscal"
+msgstr "Customs line item"
+
+msgid "Patente"
+msgstr "License number"
+
+msgid "País SAT Id"
+msgstr "SAT country ID"
+
+msgid "Pedimento A4"
+msgstr "A4 customs entry"
+
+msgid "Pedimento A4 origen"
+msgstr "Original A4 customs entry"
+
+msgid "Pedimento de salida"
+msgstr "Outbound customs entry"
+
+msgid "Pedimentos A4"
+msgstr "A4 customs entries"
+
+msgid "Perfil"
+msgstr "Profile"
+
+msgid "Periodicidad de Pago SAT Id"
+msgstr "SAT payment frequency ID"
+
+msgid "Periodicidad de SAT Id"
+msgstr "SAT frequency ID"
+
+msgid "Permiso"
+msgstr "Permission"
+
+msgid "Permitir órdenes de corte"
+msgstr "Allow cutting orders"
+
+msgid "Peso"
+msgstr "Weight"
+
+msgid "Piezas"
+msgstr "Pieces"
+
+msgid "Pool Id"
+msgstr "Listing ID"
+
+msgid "Precio de venta por presentación"
+msgstr "Selling price per package"
+
+msgid "Precio por presentación"
+msgstr "Price per package"
+
+msgid "Predeterminada de compra"
+msgstr "Default for purchases"
+
+msgid "Predeterminada de surtido"
+msgstr "Default for picking"
+
+msgid "Predeterminada heredada"
+msgstr "Inherited default"
+
+msgid "Presentación"
+msgstr "Packaging"
+
+msgid "Presentación de entrega"
+msgstr "Delivery packaging"
+
+msgid "Presentación de venta"
+msgstr "Sales packaging"
+
+msgid "Prioridad"
+msgstr "Priority"
+
+msgid "Prioridad en la ruta"
+msgstr "Route priority"
+
+msgid "Probar cálculo"
+msgstr "Test calculation"
+
+msgid "Procesar / reintentar simulación"
+msgstr "Run / retry simulation"
+
+msgid "Proceso Id"
+msgstr "Process ID"
+
+msgid "Proceso Producto Id"
+msgstr "Product process ID"
+
+msgid "Procesos Id"
+msgstr "Process ID"
+
+msgid "Producto SAT SKU"
+msgstr "SAT product SKU"
+
+msgid "Producto terminado"
+msgstr "Finished product"
+
+msgid "Productos"
+msgstr "Products"
+
+msgid "Quitar de ruta"
+msgstr "Remove from route"
+
+msgid "REFERENCIA"
+msgstr "Reference"
+
+msgid "RFC"
+msgstr "Tax ID (RFC)"
+
+msgid "RFC del agente"
+msgstr "Agent RFC"
+
+msgid "RFC del importador"
+msgstr "Importer RFC"
+
+msgid "RFC importador"
+msgstr "Importer RFC"
+
+msgid "Razón Social"
+msgstr "Legal name"
+
+msgid "Recepción automática"
+msgstr "Automatic receiving"
+
+msgid "Rechazar factura"
+msgstr "Reject invoice"
+
+msgid "Rechazar pago"
+msgstr "Reject payment"
+
+msgid "Recibir otro rollo"
+msgstr "Receive another roll"
+
+msgid "Recibir rollos de corte"
+msgstr "Receive cut rolls"
+
+msgid "Recibo"
+msgstr "Receipt"
+
+msgid "Reconstruir hasta fecha"
+msgstr "Rebuild through date"
+
+msgid "Rectificar con evidencia"
+msgstr "Correct with evidence"
+
+msgid "Referencia"
+msgstr "Reference"
+
+msgid "Referencia de extracción"
+msgstr "Withdrawal reference"
+
+msgid "Referencia de pago"
+msgstr "Payment reference"
+
+msgid "Regimen"
+msgstr "Regime"
+
+msgid "Registrar A4"
+msgstr "Record A4"
+
+msgid "Registrar arribo"
+msgstr "Record arrival"
+
+msgid "Registrar borrador de arribo"
+msgstr "Save arrival draft"
+
+msgid "Registrar comprobante"
+msgstr "Record voucher"
+
+msgid "Registrar contribuciones"
+msgstr "Record duties and taxes"
+
+msgid "Registrar determinación"
+msgstr "Record assessment"
+
+msgid "Registrar pago"
+msgstr "Record payment"
+
+msgid "Registrar resolución"
+msgstr "Record decision"
+
+msgid "Reingresada"
+msgstr "Re-entered"
+
+msgid "Relacionado"
+msgstr "Related"
+
+msgid "Relación SAT Id"
+msgstr "SAT relationship ID"
+
+msgid "Reportar diferencia"
+msgstr "Report discrepancy"
+
+msgid "Reporte Id"
+msgstr "Report ID"
+
+msgid "Resultado"
+msgstr "Result"
+
+msgid "Resultado de prueba"
+msgstr "Test result"
+
+msgid "Retirar"
+msgstr "Withdraw"
+
+msgid "Riesgo Puesto SAT Id"
+msgstr "SAT job risk ID"
+
+msgid "SIMULADO · PENDIENTE_DE_VALIDACION_EXTERNA"
+msgstr "SIMULATED · PENDING EXTERNAL VALIDATION"
+
+msgid "SKU Referenciado"
+msgstr "Referenced SKU"
+
+msgid "SKU SAT"
+msgstr "SAT product code"
+
+msgid "SKU_DESCRIPCION"
+msgstr "SKU description"
+
+msgid "STATUS"
+msgstr "Status"
+
+msgid "Salario Base"
+msgstr "Base salary"
+
+msgid "Salario Diario"
+msgstr "Daily salary"
+
+msgid "Saldo / resultado de consulta"
+msgstr "Balance / query result"
+
+msgid "Salidas"
+msgstr "Shipments"
+
+msgid "Sector Nombre"
+msgstr "Sector name"
+
+msgid "Seguimiento"
+msgstr "Tracking"
+
+msgid "Seleccione un rollo de la orden para registrar su entrega. La orden permanece abierta hasta completar todos los rollos."
+msgstr "Select a roll from the order to record delivery. The order stays open until all rolls have been delivered."
+
+msgid "Serie"
+msgstr "Series"
+
+msgid "Serie Id"
+msgstr "Series ID"
+
+msgid "Siguiente paso"
+msgstr "Next step"
+
+msgid "Sin correos configurados: la factura timbrada no podrá enviarse automáticamente."
+msgstr "No email addresses configured. The certified invoice cannot be sent automatically."
+
+msgid "Sin correos configurados: las facturas timbradas no podrán enviarse automáticamente."
+msgstr "No email addresses configured. Certified invoices cannot be sent automatically."
+
+msgid "Sobreescribir Cuenta"
+msgstr "Override account"
+
+msgid "Solicitar cancelación"
+msgstr "Request cancellation"
+
+msgid "Solo OC · Importe máximo"
+msgstr "PO only · Maximum amount"
+
+msgid "TIPO_TRANSACCION"
+msgstr "Transaction type"
+
+msgid "TRANSACCION"
+msgstr "Transaction"
+
+msgid "Tarifa"
+msgstr "Rate"
+
+msgid "Telefono"
+msgstr "Phone"
+
+msgid "Teléfono "
+msgstr "Phone"
+
+msgid "Terminar reparto"
+msgstr "Finish distribution"
+
+msgid "Tiempo"
+msgstr "Time"
+
+msgid "Tipo Comprobante SAT Id"
+msgstr "SAT voucher type ID"
+
+msgid "Tipo Contrato SAT Id"
+msgstr "SAT contract type ID"
+
+msgid "Tipo Deduccion SAT Id"
+msgstr "SAT deduction type ID"
+
+msgid "Tipo Factor SAT Id"
+msgstr "SAT factor type ID"
+
+msgid "Tipo Grupo Id"
+msgstr "Group type ID"
+
+msgid "Tipo Horas SAT Id"
+msgstr "SAT hours type ID"
+
+msgid "Tipo Incapacidad SAT Id"
+msgstr "SAT disability type ID"
+
+msgid "Tipo Jornada SAT Id"
+msgstr "SAT shift type ID"
+
+msgid "Tipo Nomina SAT Id"
+msgstr "SAT payroll type ID"
+
+msgid "Tipo Percepcion SAT Id"
+msgstr "SAT earnings type ID"
+
+msgid "Tipo Proceso Id"
+msgstr "Process type ID"
+
+msgid "Tipo Régimen SAT Id"
+msgstr "SAT regime type ID"
+
+msgid "Tipo de arribo"
+msgstr "Arrival type"
+
+msgid "Tipo de movimiento"
+msgstr "Transaction type"
+
+msgid "Tipo de resolución"
+msgstr "Decision type"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "UBICACION_ID"
+msgstr "Location ID"
+
+msgid "UBICACION_NOMBRE"
+msgstr "Location name"
+
+msgid "UM"
+msgstr "Unit of measure"
+
+msgid "UM SAT"
+msgstr "SAT unit code"
+
+msgid "UM SAT Id"
+msgstr "SAT unit of measure ID"
+
+msgid "UPC128"
+msgstr "UPC-128"
+
+msgid "USUARIO"
+msgstr "User"
+
+msgid "Unidad autorizada"
+msgstr "Authorized unit"
+
+msgid "Unidad de captura"
+msgstr "Entry unit"
+
+msgid "Unidad de presentación"
+msgstr "Packaging unit"
+
+msgid "Unidades base por presentación"
+msgstr "Base units per package"
+
+msgid "Usuario responsable"
+msgstr "Responsible user"
+
+msgid "Validación externa pendiente"
+msgstr "External validation pending"
+
+msgid "Validar extracción"
+msgstr "Validate withdrawal"
+
+msgid "Validar localmente"
+msgstr "Validate locally"
+
+msgid "Versión"
+msgstr "Version"
+
+msgid "Vigencia fin"
+msgstr "Valid until"
+
+msgid "Vigencia inicio"
+msgstr "Valid from"
+
+msgid "Vigente desde"
+msgstr "Valid from"
+
+msgid "Volver"
+msgstr "Back"
+
+msgid "abc"
+msgstr "ABC classification"
+
+msgid "activa"
+msgstr "Active"
+
+msgid "acuse"
+msgstr "Acknowledgment"
+
+msgid "aduanas_desc"
+msgstr "Customs offices"
+
+msgid "aduanas_id"
+msgstr "Customs office ID"
+
+msgid "ajuste"
+msgstr "Adjustment"
+
+msgid "ajuste_id"
+msgstr "Adjustment ID"
+
+msgid "ajustes"
+msgstr "Adjustments"
+
+msgid "alias"
+msgstr "Alias"
+
+msgid "alineacion"
+msgstr "Alignment"
+
+msgid "alto"
+msgstr "Height"
+
+msgid "ancho"
+msgstr "Width"
+
+msgid "anden"
+msgstr "Dock"
+
+msgid "apellido_materno"
+msgstr "Maternal surname"
+
+msgid "apellido_paterno"
+msgstr "Paternal surname"
+
+msgid "aprod.producto_costo"
+msgstr "Product cost"
+
+msgid "archivo_id"
+msgstr "File ID"
+
+msgid "archivo_ruta"
+msgstr "File path"
+
+msgid "area"
+msgstr "Area"
+
+msgid "articulo_id"
+msgstr "Item ID"
+
+msgid "asignada,"
+msgstr "Allocated"
+
+msgid "asignado_a"
+msgstr "Assigned to"
+
+msgid "asignado_total"
+msgstr "Total allocated"
+
+msgid "asunto"
+msgstr "Subject"
+
+msgid "auditado"
+msgstr "Audited"
+
+msgid "auditor"
+msgstr "Auditor"
+
+msgid "autor"
+msgstr "Author"
+
+msgid "autorización"
+msgstr "Authorization"
+
+msgid "banco"
+msgstr "Bank"
+
+msgid "banco_sat_id"
+msgstr "SAT bank ID"
+
+msgid "banco_sat_nombre"
+msgstr "SAT bank name"
+
+msgid "base"
+msgstr "Base"
+
+msgid "bodega"
+msgstr "Warehouse"
+
+msgid "bodega_id"
+msgstr "Warehouse ID"
+
+msgid "bodega_nombre"
+msgstr "Warehouse name"
+
+msgid "bruto_kg"
+msgstr "Gross weight (kg)"
+
+msgid "caducidad"
+msgstr "Expiration date"
+
+msgid "caducidad_calc"
+msgstr "Calculated expiration date"
+
+msgid "caja"
+msgstr "Box"
+
+msgid "cajas_embarcadas"
+msgstr "Boxes shipped"
+
+msgid "cajas_entregadas"
+msgstr "Boxes delivered"
+
+msgid "cajas_id"
+msgstr "Box ID"
+
+msgid "cajero_id"
+msgstr "Cashier ID"
+
+msgid "cajero_nombre"
+msgstr "Cashier name"
+
+msgid "calidad"
+msgstr "Quality"
+
+msgid "calidad_id"
+msgstr "Quality ID"
+
+msgid "calidad_nombre"
+msgstr "Quality name"
+
+msgid "camara"
+msgstr "Camera"
+
+msgid "cancelado"
+msgstr "Canceled"
+
+msgid "cant_asignada"
+msgstr "Allocated quantity"
+
+msgid "cant_auditada"
+msgstr "Audited quantity"
+
+msgid "cant_contada"
+msgstr "Counted quantity"
+
+msgid "cant_empacada"
+msgstr "Packed quantity"
+
+msgid "cant_pedida"
+msgstr "Ordered quantity"
+
+msgid "cant_pedida_venta"
+msgstr "Sales order quantity"
+
+msgid "cant_surt"
+msgstr "Picked quantity"
+
+msgid "cant_surtida"
+msgstr "Picked quantity"
+
+msgid "cantidad"
+msgstr "Quantity"
+
+msgid "cantidad_asignada"
+msgstr "Allocated quantity"
+
+msgid "cantidad_asignada_neta"
+msgstr "Net allocated quantity"
+
+msgid "cantidad_cargada"
+msgstr "Loaded quantity"
+
+msgid "cantidad_devuelta"
+msgstr "Returned quantity"
+
+msgid "cantidad_empacada"
+msgstr "Packed quantity"
+
+msgid "cantidad_entregada"
+msgstr "Delivered quantity"
+
+msgid "cantidad_ini"
+msgstr "Initial quantity"
+
+msgid "cantidad_pedida"
+msgstr "Ordered quantity"
+
+msgid "cantidad_presentacion"
+msgstr "Pack quantity"
+
+msgid "cantidad_producible"
+msgstr "Producible quantity"
+
+msgid "cantidad_producida"
+msgstr "Produced quantity"
+
+msgid "cantidad_reabasto"
+msgstr "Replenishment quantity"
+
+msgid "cantidad_recibida"
+msgstr "Received quantity"
+
+msgid "cantidad_reingresada"
+msgstr "Restocked quantity"
+
+msgid "cantidad_rep"
+msgstr "Distributed quantity"
+
+msgid "cantidad_requerida"
+msgstr "Required quantity"
+
+msgid "cantidad_surtida"
+msgstr "Picked quantity"
+
+msgid "capacidad"
+msgstr "Capacity"
+
+msgid "captura_master"
+msgstr "Main entry"
+
+msgid "caracteristica"
+msgstr "Feature"
+
+msgid "cargada,"
+msgstr "Loaded"
+
+msgid "cargo"
+msgstr "Charge"
+
+msgid "cargos"
+msgstr "Charges"
+
+msgid "carrito"
+msgstr "Cart"
+
+msgid "categoría"
+msgstr "Category"
+
+msgid "causa"
+msgstr "Cause"
+
+msgid "cedula_id"
+msgstr "Certificate ID"
+
+msgid "cerró"
+msgstr "Closed by"
+
+msgid "certificado_por_defecto"
+msgstr "Default certificate"
+
+msgid "cfdi_uso_desc"
+msgstr "CFDI use"
+
+msgid "cfdi_uso_id"
+msgstr "CFDI use ID"
+
+msgid "cita_id"
+msgstr "Appointment ID"
+
+msgid "clasificacion"
+msgstr "Classification"
+
+msgid "clave_g1"
+msgstr "G1 code"
+
+msgid "clente_email"
+msgstr "Customer email"
+
+msgid "cliente_alias"
+msgstr "Customer alias"
+
+msgid "cliente_bodega_id"
+msgstr "Customer warehouse ID"
+
+msgid "cliente_clasificacion"
+msgstr "Customer classification"
+
+msgid "cliente_clasificacion_n"
+msgstr "Classification level"
+
+msgid "cliente_contacto"
+msgstr "Customer contact"
+
+msgid "cliente_cuenta_id"
+msgstr "Customer account ID"
+
+msgid "cliente_dias_credito"
+msgstr "Customer credit days"
+
+msgid "cliente_email"
+msgstr "Customer email"
+
+msgid "cliente_estado"
+msgstr "Customer status"
+
+msgid "cliente_fecha_creacion"
+msgstr "Customer creation date"
+
+msgid "cliente_id"
+msgstr "Customer ID"
+
+msgid "cliente_id2"
+msgstr "Alternate customer ID"
+
+msgid "cliente_limite_credito"
+msgstr "Credit limit"
+
+msgid "cliente_nombre"
+msgstr "Customer name"
+
+msgid "cliente_numero_cuenta"
+msgstr "Account number"
+
+msgid "cliente_observaciones"
+msgstr "Customer notes"
+
+msgid "cliente_prioridad"
+msgstr "Customer priority"
+
+msgid "cliente_rfc"
+msgstr "Customer tax ID"
+
+msgid "cliente_rowid"
+msgstr "Customer record"
+
+msgid "cliente_saldo"
+msgstr "Customer balance"
+
+msgid "cliente_sat_forma_pago_desc"
+msgstr "Customer SAT payment form"
+
+msgid "cliente_sat_forma_pago_id"
+msgstr "Customer SAT payment form ID"
+
+msgid "cliente_sat_metodo_pago_desc"
+msgstr "Customer SAT payment method"
+
+msgid "cliente_sat_metodo_pago_id"
+msgstr "Customer SAT payment method ID"
+
+msgid "cliente_sistema"
+msgstr "Customer system"
+
+msgid "cliente_tel1"
+msgstr "Phone 1"
+
+msgid "cliente_tel2"
+msgstr "Phone 2"
+
+msgid "cliente_tel3"
+msgstr "Phone 3"
+
+msgid "cliente_tipo"
+msgstr "Customer type"
+
+msgid "cliente_uso_cfdi_desc"
+msgstr "Customer CFDI use"
+
+msgid "cliente_uso_cfdi_id"
+msgstr "Customer CFDI use ID"
+
+msgid "codigo"
+msgstr "Code"
+
+msgid "codigo_postal"
+msgstr "Postal code"
+
+msgid "codigo_sat"
+msgstr "SAT code"
+
+msgid "colonia"
+msgstr "Neighborhood"
+
+msgid "colonia_id"
+msgstr "Neighborhood ID"
+
+msgid "colonia_nombre"
+msgstr "Neighborhood name"
+
+msgid "color"
+msgstr "Color"
+
+msgid "columna"
+msgstr "Column"
+
+msgid "columna_archivo"
+msgstr "File column"
+
+msgid "columna_id"
+msgstr "Column ID"
+
+msgid "columna_nombre"
+msgstr "Column name"
+
+msgid "columnas_base_de_datos"
+msgstr "Database columns"
+
+msgid "comentario"
+msgstr "Comment"
+
+msgid "componente_cantidad"
+msgstr "Component quantity"
+
+msgid "componente_descripcion"
+msgstr "Component"
+
+msgid "componente_sku"
+msgstr "Component SKU"
+
+msgid "componente_um"
+msgstr "Component unit"
+
+msgid "componentes"
+msgstr "Components"
+
+msgid "comprador"
+msgstr "Buyer"
+
+msgid "concepto"
+msgstr "Concept"
+
+msgid "condicion_id"
+msgstr "Condition ID"
+
+msgid "condicion_nombre"
+msgstr "Condition name"
+
+msgid "confirmada,"
+msgstr "Confirmed"
+
+msgid "consolida"
+msgstr "Consolidate"
+
+msgid "consolidado"
+msgstr "Consolidated"
+
+msgid "constante_extra"
+msgstr "Additional constant"
+
+msgid "constante_id"
+msgstr "Constant ID"
+
+msgid "constante_valor"
+msgstr "Constant value"
+
+msgid "contacto_apellido_p"
+msgstr "Contact surname"
+
+msgid "contacto_id"
+msgstr "Contact ID"
+
+msgid "contacto_nombre"
+msgstr "Contact name"
+
+msgid "contactos"
+msgstr "Contacts"
+
+msgid "contenedor"
+msgstr "Container"
+
+msgid "contenido"
+msgstr "Content"
+
+msgid "contenido_neto_asignado"
+msgstr "Allocated net content"
+
+msgid "contenido_neto_disponible"
+msgstr "Available net content"
+
+msgid "contenido_neto_um"
+msgstr "Net content unit"
+
+msgid "conteo"
+msgstr "Count"
+
+msgid "conteo_enc_id"
+msgstr "Count ID"
+
+msgid "conteo_final"
+msgstr "Final count"
+
+msgid "conversion_cantidad"
+msgstr "Conversion quantity"
+
+msgid "conversion_codigo"
+msgstr "Conversion code"
+
+msgid "conversion_costo"
+msgstr "Conversion cost"
+
+msgid "conversion_id"
+msgstr "Conversion ID"
+
+msgid "conversion_precio"
+msgstr "Conversion price"
+
+msgid "conversion_um"
+msgstr "Conversion unit"
+
+msgid "conversion_um_venta"
+msgstr "Conversion sales unit"
+
+msgid "cookie_id"
+msgstr "Cookie ID"
+
+msgid "correo_principal"
+msgstr "Primary email"
+
+msgid "costo_total"
+msgstr "Total cost"
+
+msgid "costo_unitario"
+msgstr "Unit cost"
+
+msgid "cotiza_det_caducidad"
+msgstr "Expiration date"
+
+msgid "cotiza_det_cant_asignada"
+msgstr "Allocated quantity"
+
+msgid "cotiza_det_cant_cargada"
+msgstr "Loaded quantity"
+
+msgid "cotiza_det_cant_conf"
+msgstr "Confirmed quantity"
+
+msgid "cotiza_det_cant_dev"
+msgstr "Returned quantity"
+
+msgid "cotiza_det_cant_ped"
+msgstr "Ordered quantity"
+
+msgid "cotiza_det_cant_surt"
+msgstr "Picked quantity"
+
+msgid "cotiza_det_codigo_producto"
+msgstr "Product code"
+
+msgid "cotiza_det_comision"
+msgstr "Commission"
+
+msgid "cotiza_det_costo"
+msgstr "Cost"
+
+msgid "cotiza_det_costo_componente"
+msgstr "Component cost"
+
+msgid "cotiza_det_costo_envio"
+msgstr "Shipping cost"
+
+msgid "cotiza_det_desc_producto"
+msgstr "Product description"
+
+msgid "cotiza_det_descuento_monto"
+msgstr "Discount amount"
+
+msgid "cotiza_det_descuento_porcentaje"
+msgstr "Discount percentage"
+
+msgid "cotiza_det_es_componente"
+msgstr "Is component"
+
+msgid "cotiza_det_es_componente_symbol"
+msgstr "Component indicator"
+
+msgid "cotiza_det_estado"
+msgstr "Status"
+
+msgid "cotiza_det_id"
+msgstr "Quote line ID"
+
+msgid "cotiza_det_identificador"
+msgstr "Identifier"
+
+msgid "cotiza_det_iva"
+msgstr "VAT"
+
+msgid "cotiza_det_iva_factor"
+msgstr "VAT factor"
+
+msgid "cotiza_det_linea"
+msgstr "Line"
+
+msgid "cotiza_det_lote"
+msgstr "Lot"
+
+msgid "cotiza_det_obs"
+msgstr "Notes"
+
+msgid "cotiza_det_precio"
+msgstr "Price"
+
+msgid "cotiza_det_precio_componente"
+msgstr "Component price"
+
+msgid "cotiza_det_tipo_producto"
+msgstr "Product type"
+
+msgid "cotiza_det_um"
+msgstr "Unit of measure"
+
+msgid "cotiza_det_x100_asignada"
+msgstr "Allocated percentage"
+
+msgid "cotiza_enc_id"
+msgstr "Quote ID"
+
+msgid "cotizacion"
+msgstr "Quote"
+
+msgid "cotizacion_id"
+msgstr "Quote ID"
+
+msgid "cp"
+msgstr "Postal code"
+
+msgid "creado"
+msgstr "Created"
+
+msgid "criterio_abc_estado"
+msgstr "ABC criterion status"
+
+msgid "criterio_abc_id"
+msgstr "ABC criterion ID"
+
+msgid "criterio_abc_nombre"
+msgstr "ABC criterion name"
+
+msgid "css_id"
+msgstr "CSS ID"
+
+msgid "css_src"
+msgstr "CSS path"
+
+msgid "cuenta"
+msgstr "Account"
+
+msgid "cuenta_bancaria"
+msgstr "Bank account"
+
+msgid "cuenta_bancaria_clabe"
+msgstr "Interbank CLABE"
+
+msgid "cuenta_bancaria_id"
+msgstr "Bank account ID"
+
+msgid "cuenta_bancaria_nombre"
+msgstr "Bank account name"
+
+msgid "cuenta_bancaria_saldo"
+msgstr "Bank balance"
+
+msgid "cuenta_bodega_id"
+msgstr "Account warehouse ID"
+
+msgid "cuenta_clabe"
+msgstr "Account CLABE"
+
+msgid "cuenta_id"
+msgstr "Account ID"
+
+msgid "cuenta_nombre"
+msgstr "Account name"
+
+msgid "cuenta_rfc"
+msgstr "Account tax ID"
+
+msgid "curp"
+msgstr "CURP"
+
+msgid "cxc_id"
+msgstr "Account receivable ID"
+
+msgid "cxp_id"
+msgstr "Account payable ID"
+
+msgid "código_coversion"
+msgstr "Conversion code"
+
+msgid "db_id"
+msgstr "Database ID"
+
+msgid "db_nombre"
+msgstr "Database name"
+
+msgid "de"
+msgstr "From"
+
+msgid "delegacion"
+msgstr "Borough"
+
+msgid "deposito"
+msgstr "Deposit"
+
+msgid "desc"
+msgstr "Description"
+
+msgid "descripcion_detalle"
+msgstr "Description e"
+
+msgid "descripcion_sat"
+msgstr "Description t"
+
+msgid "descripción"
+msgstr "Description"
+
+msgid "descuento"
+msgstr "Discount"
+
+msgid "descuento_id"
+msgstr "Discount ID"
+
+msgid "descuento_por_orden"
+msgstr "Order discount"
+
+msgid "descuento_por_producto"
+msgstr "Product discount"
+
+msgid "destinatario"
+msgstr "Recipient"
+
+msgid "destino"
+msgstr "Destination"
+
+msgid "destino_calle"
+msgstr "Street"
+
+msgid "destino_ciudad"
+msgstr "City"
+
+msgid "destino_colonia"
+msgstr "Neighborhood"
+
+msgid "destino_contacto"
+msgstr "Contact"
+
+msgid "destino_cp"
+msgstr "Postal code"
+
+msgid "destino_delegacion"
+msgstr "Borough"
+
+msgid "destino_descripcion"
+msgstr "Destination"
+
+msgid "destino_email"
+msgstr "Email"
+
+msgid "destino_estado"
+msgstr "Status"
+
+msgid "destino_extra_0"
+msgstr "Additional field 0"
+
+msgid "destino_extra_1"
+msgstr "Additional field 1"
+
+msgid "destino_extra_2"
+msgstr "Additional field 2"
+
+msgid "destino_extra_3"
+msgstr "Additional field 3"
+
+msgid "destino_extra_4"
+msgstr "Additional field 4"
+
+msgid "destino_extra_5"
+msgstr "Additional field 5"
+
+msgid "destino_extra_6"
+msgstr "Additional field 6"
+
+msgid "destino_extra_7"
+msgstr "Additional field 7"
+
+msgid "destino_fax"
+msgstr "Fax"
+
+msgid "destino_fecha_actualizacion"
+msgstr "Update date"
+
+msgid "destino_fecha_creacion"
+msgstr "Creation date"
+
+msgid "destino_id"
+msgstr "Destination ID"
+
+msgid "destino_id_fiscal"
+msgstr "Tax ID"
+
+msgid "destino_no_ext"
+msgstr "Street number"
+
+msgid "destino_no_int"
+msgstr "Unit number"
+
+msgid "destino_nombre"
+msgstr "Destination name"
+
+msgid "destino_nombre_fiscal"
+msgstr "Legal name"
+
+msgid "destino_pais"
+msgstr "Country"
+
+msgid "destino_predeterminado"
+msgstr "Default destination"
+
+msgid "destino_sistema"
+msgstr "System"
+
+msgid "destino_tel1"
+msgstr "Phone 1"
+
+msgid "destino_tel2"
+msgstr "Phone 2"
+
+msgid "destino_tel3"
+msgstr "Phone 3"
+
+msgid "destino_telefono"
+msgstr "Phone"
+
+msgid "destino_tipo"
+msgstr "Type"
+
+msgid "destino_zona"
+msgstr "Zone"
+
+msgid "detalle"
+msgstr "Detail"
+
+msgid "dia_id"
+msgstr "Day ID"
+
+msgid "dia_nombre"
+msgstr "Day name"
+
+msgid "dias_credito"
+msgstr "Credit days"
+
+msgid "dias_vencidos"
+msgstr "Days overdue"
+
+msgid "dif_cant"
+msgstr "Quantity difference"
+
+msgid "dif_cantidad"
+msgstr "Quantity difference"
+
+msgid "dif_precio"
+msgstr "Price difference"
+
+msgid "diferencia"
+msgstr "Difference"
+
+msgid "diferencia_cantidad"
+msgstr "Quantity difference"
+
+msgid "diferencia_precio"
+msgstr "Price difference"
+
+msgid "direccion"
+msgstr "Address"
+
+msgid "disparador_desc"
+msgstr "Trigger"
+
+msgid "disparador_id"
+msgstr "Trigger ID"
+
+msgid "disponible"
+msgstr "Available"
+
+msgid "disponible_um"
+msgstr "Available units"
+
+msgid "docto_id"
+msgstr "Document ID"
+
+msgid "documento"
+msgstr "Document"
+
+msgid "documento_salida"
+msgstr "Outbound document"
+
+msgid "documentos"
+msgstr "Documents"
+
+msgid "duracion"
+msgstr "Duration"
+
+msgid "días_vencidos"
+msgstr "Days overdue"
+
+msgid "ean13"
+msgstr "EAN-13"
+
+msgid "edo_cal"
+msgstr "Quality status"
+
+msgid "edo_cal_id"
+msgstr "Quality status ID"
+
+msgid "edo_calidad"
+msgstr "Quality status"
+
+msgid "edo_calidad_destino"
+msgstr "Destination quality"
+
+msgid "edo_calidad_origen"
+msgstr "Source quality"
+
+msgid "ejecucion"
+msgstr "Execution"
+
+msgid "ejecutor"
+msgstr "Executed by"
+
+msgid "email"
+msgstr "Email"
+
+msgid "embalaje_descripcion"
+msgstr "Packing"
+
+msgid "embarque_id"
+msgstr "Shipment ID"
+
+msgid "empaque"
+msgstr "Packaging"
+
+msgid "empaque_cantidad"
+msgstr "Quantity per package"
+
+msgid "empaque_id"
+msgstr "Packaging ID"
+
+msgid "empleado_apellido_paterno"
+msgstr "Employee surname"
+
+msgid "empleado_id"
+msgstr "Employee ID"
+
+msgid "empleado_nombre"
+msgstr "Employee name"
+
+msgid "empleado_rfc"
+msgstr "Employee tax ID"
+
+msgid "entidad_federativa"
+msgstr "State"
+
+msgid "entrada"
+msgstr "Receipt"
+
+msgid "entrada_enc_extra0"
+msgstr "Additional field 0"
+
+msgid "entrada_enc_extra3"
+msgstr "Additional field 3"
+
+msgid "entradas"
+msgstr "Receipts"
+
+msgid "entrega_confirmada"
+msgstr "Confirmed delivery"
+
+msgid "entregas_confirmadas"
+msgstr "Confirmed deliveries"
+
+msgid "equipo_id"
+msgstr "Equipment ID"
+
+msgid "equivalente_base"
+msgstr "Base equivalent"
+
+msgid "equivalente_entrega"
+msgstr "Delivery equivalent"
+
+msgid "equivalente_inventario"
+msgstr "Inventory equivalent"
+
+msgid "es_substituto"
+msgstr "Is substitute"
+
+msgid "estado_desc"
+msgstr "Status"
+
+msgid "estado_descripcion"
+msgstr "Status"
+
+msgid "estado_id_d2"
+msgstr "D2 status"
+
+msgid "estado_id_d3"
+msgstr "D3 status"
+
+msgid "estado_id_var"
+msgstr "Variable status"
+
+msgid "estado_nombre"
+msgstr "Status name"
+
+msgid "estatus"
+msgstr "Status"
+
+msgid "et_arrastre"
+msgstr "Transfer label"
+
+msgid "et_surt"
+msgstr "Picking label"
+
+msgid "etapa"
+msgstr "Stage"
+
+msgid "etiqueta"
+msgstr "Label"
+
+msgid "etiqueta_id"
+msgstr "Label ID"
+
+msgid "etiqueta_tipo"
+msgstr "Label type"
+
+msgid "evento"
+msgstr "Event"
+
+msgid "existencia"
+msgstr "Stock on hand"
+
+msgid "expiracion"
+msgstr "Expiration"
+
+msgid "exportacion_desc"
+msgstr "Export"
+
+msgid "exportacion_id"
+msgstr "Export ID"
+
+msgid "extra5"
+msgstr "Additional field 5"
+
+msgid "extra6"
+msgstr "Additional field 6"
+
+msgid "extra7"
+msgstr "Additional field 7"
+
+msgid "extra_0"
+msgstr "Additional field 0"
+
+msgid "extra_1"
+msgstr "Additional field 1"
+
+msgid "extra_2"
+msgstr "Additional field 2"
+
+msgid "extra_3"
+msgstr "Additional field 3"
+
+msgid "extra_4"
+msgstr "Additional field 4"
+
+msgid "extra_5"
+msgstr "Additional field 5"
+
+msgid "extra_6"
+msgstr "Additional field 6"
+
+msgid "extra_7"
+msgstr "Additional field 7"
+
+msgid "factor_desc"
+msgstr "Factor"
+
+msgid "factor_id"
+msgstr "Factor ID"
+
+msgid "factura"
+msgstr "Invoice"
+
+msgid "factura_det_id"
+msgstr "Invoice line ID"
+
+msgid "factura_det_iva_factor"
+msgstr "VAT factor"
+
+msgid "factura_det_linea"
+msgstr "Line"
+
+msgid "factura_det_um"
+msgstr "Unit of measure"
+
+msgid "factura_enc_descuentop"
+msgstr "Discount (%)"
+
+msgid "factura_enc_id"
+msgstr "Invoice ID"
+
+msgid "factura_fecha"
+msgstr "Invoice date"
+
+msgid "factura_no"
+msgstr "Invoice number"
+
+msgid "falla"
+msgstr "Failure"
+
+msgid "falla_id"
+msgstr "Failure ID"
+
+msgid "fecha_aceptacion"
+msgstr "Acceptance date"
+
+msgid "fecha_asignado"
+msgstr "Assignment date"
+
+msgid "fecha_auto"
+msgstr "Authorization date"
+
+msgid "fecha_captura"
+msgstr "Entry date"
+
+msgid "fecha_cierre"
+msgstr "Closing date"
+
+msgid "fecha_entrada"
+msgstr "Receipt date"
+
+msgid "fecha_entrega"
+msgstr "Delivery date"
+
+msgid "fecha_envio"
+msgstr "Shipping date"
+
+msgid "fecha_expedicion"
+msgstr "Issue date"
+
+msgid "fecha_expiración"
+msgstr "Expiration date"
+
+msgid "fecha_factura"
+msgstr "Invoice date"
+
+msgid "fecha_historica"
+msgstr "Historical date"
+
+msgid "fecha_ingreso"
+msgstr "Admission date"
+
+msgid "fecha_liberacion"
+msgstr "Release date"
+
+msgid "fecha_op"
+msgstr "Transaction date"
+
+msgid "fecha_pago"
+msgstr "Payment date"
+
+msgid "fecha_salida"
+msgstr "Shipment date"
+
+msgid "fecha_solucionado"
+msgstr "Resolution date"
+
+msgid "fecha_vencimiento"
+msgstr "Due date"
+
+msgid "fin"
+msgstr "End"
+
+msgid "fin_semana"
+msgstr "End of week"
+
+msgid "final"
+msgstr "Final"
+
+msgid "fisico_wms"
+msgstr "WMS physical stock"
+
+msgid "folio"
+msgstr "Reference number"
+
+msgid "forma_pago"
+msgstr "Payment form"
+
+msgid "forma_pago_desc"
+msgstr "Payment form"
+
+msgid "forma_pago_id"
+msgstr "Payment form ID"
+
+msgid "formato"
+msgstr "Format"
+
+msgid "fraccion"
+msgstr "Fraction"
+
+msgid "fraccion_arancelaria"
+msgstr "Tariff code"
+
+msgid "generador"
+msgstr "Generator"
+
+msgid "giro_id"
+msgstr "Business activity ID"
+
+msgid "grupo_color"
+msgstr "Group color"
+
+msgid "grupo_dia_tipo"
+msgstr "Day type"
+
+msgid "grupo_edo"
+msgstr "Group status"
+
+msgid "grupo_id"
+msgstr "Group ID"
+
+msgid "grupo_iva"
+msgstr "Group VAT"
+
+msgid "grupo_muestra_tienda"
+msgstr "Show group in store"
+
+msgid "grupo_nombre"
+msgstr "Group name"
+
+msgid "grupo_padre"
+msgstr "Parent group"
+
+msgid "grupo_tipo"
+msgstr "Group type"
+
+msgid "guia_embarque"
+msgstr "Waybill"
+
+msgid "historico_id"
+msgstr "History ID"
+
+msgid "hora_ingreso"
+msgstr "Check-in time"
+
+msgid "hora_salida"
+msgstr "Check-out time"
+
+msgid "horario_hora_ingreso"
+msgstr "Check-in time"
+
+msgid "horario_hora_salida"
+msgstr "Check-out time"
+
+msgid "horario_id"
+msgstr "Schedule ID"
+
+msgid "icono"
+msgstr "Icon"
+
+msgid "id"
+msgstr "ID"
+
+msgid "id_inventario"
+msgstr "Inventory ID"
+
+msgid "id_produccion"
+msgstr "Production ID"
+
+msgid "idctrl"
+msgstr "Control ID"
+
+msgid "ieps"
+msgstr "IEPS"
+
+msgid "imagen_id"
+msgstr "Image ID"
+
+msgid "imp_id"
+msgstr "Printer ID"
+
+msgid "imp_nombre"
+msgstr "Printer name"
+
+msgid "imp_port_server"
+msgstr "Print server port"
+
+msgid "imp_type"
+msgstr "Printer type"
+
+msgid "importador_exportador"
+msgstr "Importer or exporter"
+
+msgid "importe"
+msgstr "Amount"
+
+msgid "importe_costo"
+msgstr "Cost amount"
+
+msgid "importe_final"
+msgstr "Final amount"
+
+msgid "importe_inicial"
+msgstr "Initial amount"
+
+msgid "importe_precio"
+msgstr "Sales amount"
+
+msgid "impresion"
+msgstr "Printing"
+
+msgid "impuesto"
+msgstr "Tax"
+
+msgid "impuesto_desc"
+msgstr "Tax"
+
+msgid "impuesto_id"
+msgstr "Tax ID"
+
+msgid "impuestos"
+msgstr "Taxes"
+
+msgid "inicio"
+msgstr "Start"
+
+msgid "inicio_semana"
+msgstr "Start of week"
+
+msgid "inició"
+msgstr "Started by"
+
+msgid "inv_fin"
+msgstr "Closing inventory"
+
+msgid "inv_final"
+msgstr "Closing inventory"
+
+msgid "inv_inicial"
+msgstr "Opening inventory"
+
+msgid "inventario"
+msgstr "Inventory"
+
+msgid "inventario_asignado"
+msgstr "Allocated inventory"
+
+msgid "inventario_disponible"
+msgstr "Available inventory"
+
+msgid "inventario_en_proceso_sal"
+msgstr "Inventory being shipped"
+
+msgid "inventario_sis"
+msgstr "System inventory"
+
+msgid "inventario_total"
+msgstr "Total inventory"
+
+msgid "inventario_wms"
+msgstr "WMS inventory"
+
+msgid "iva"
+msgstr "VAT"
+
+msgid "java_script_id"
+msgstr "JavaScript ID"
+
+msgid "java_script_src"
+msgstr "Script path"
+
+msgid "justificacion"
+msgstr "Justification"
+
+msgid "largo"
+msgstr "Length"
+
+msgid "liberada_wms"
+msgstr "Released in WMS"
+
+msgid "licencia"
+msgstr "License"
+
+msgid "licencia_estado"
+msgstr "License status"
+
+msgid "licencia_fecha_vencimiento"
+msgstr "License expiration"
+
+msgid "licencia_id"
+msgstr "License ID"
+
+msgid "licencia_numero"
+msgstr "License number"
+
+msgid "licencia_tipo"
+msgstr "License type"
+
+msgid "linea"
+msgstr "Line"
+
+msgid "llave"
+msgstr "Key"
+
+msgid "lote"
+msgstr "Lot"
+
+msgid "lote2"
+msgstr "Lot 2"
+
+msgid "línea"
+msgstr "Line"
+
+msgid "mail_host"
+msgstr "Mail server"
+
+msgid "mail_id"
+msgstr "Email ID"
+
+msgid "marca"
+msgstr "Brand"
+
+msgid "marca_id"
+msgstr "Brand ID"
+
+msgid "materia_prima_sku"
+msgstr "Raw material SKU"
+
+msgid "max_caducidad"
+msgstr "Maximum expiration date"
+
+msgid "max_cantidad"
+msgstr "Maximum quantity"
+
+msgid "max_lote"
+msgstr "Maximum lots"
+
+msgid "max_ppeso"
+msgstr "Maximum weight"
+
+msgid "max_sku"
+msgstr "Maximum SKUs"
+
+msgid "mensaje"
+msgstr "Message"
+
+msgid "menu"
+msgstr "Menu"
+
+msgid "menu_id"
+msgstr "Menu ID"
+
+msgid "menu_nombre"
+msgstr "Menu name"
+
+msgid "menu_tipo"
+msgstr "Menu type"
+
+msgid "mes_desc"
+msgstr "Month"
+
+msgid "mes_id"
+msgstr "Month ID"
+
+msgid "metodo_pago_desc"
+msgstr "Payment method"
+
+msgid "metodo_pago_id"
+msgstr "Payment method ID"
+
+msgid "minutos_por_lote"
+msgstr "Minutes per lot"
+
+msgid "modelo"
+msgstr "Model"
+
+msgid "modificado"
+msgstr "Modified"
+
+msgid "moneda_desc"
+msgstr "Currency"
+
+msgid "moneda_descripcion"
+msgstr "Currency"
+
+msgid "moneda_id"
+msgstr "Currency ID"
+
+msgid "moneda_iso_4217"
+msgstr "ISO 4217 currency"
+
+msgid "monto"
+msgstr "Amount"
+
+msgid "monto_aplicado"
+msgstr "Applied amount"
+
+msgid "motivo"
+msgstr "Reason"
+
+msgid "mov_bancario_monto"
+msgstr "Bank transaction amount"
+
+msgid "mov_bancario_no"
+msgstr "Bank transaction number"
+
+msgid "movimiento"
+msgstr "Transaction"
+
+msgid "movimiento_no"
+msgstr "Transaction number"
+
+msgid "muestra_tienda"
+msgstr "Show in store"
+
+msgid "municipio / delegacion"
+msgstr "Municipality or borough"
+
+msgid "municipio_delegacion"
+msgstr "Municipality or borough"
+
+msgid "municipio_id"
+msgstr "Municipality ID"
+
+msgid "neto_kg"
+msgstr "Net weight (kg)"
+
+msgid "neto_um"
+msgstr "Net content unit"
+
+msgid "nivel"
+msgstr "Level"
+
+msgid "no_componentes"
+msgstr "Number of components"
+
+msgid "no_factura"
+msgstr "Invoice number"
+
+msgid "no_pedimento"
+msgstr "Customs declaration number"
+
+msgid "no_ticket"
+msgstr "Ticket number"
+
+msgid "nombre"
+msgstr "Name"
+
+msgid "nombre(s)"
+msgstr "First name(s)"
+
+msgid "nombre_corto"
+msgstr "Short name"
+
+msgid "nombre_cuenta"
+msgstr "Account name"
+
+msgid "nombre_operador"
+msgstr "Operator name"
+
+msgid "nombre_real"
+msgstr "Real name"
+
+msgid "nombre_tabla"
+msgstr "Table name"
+
+msgid "nombre_transporte"
+msgstr "Transport name"
+
+msgid "nss"
+msgstr "Social security number"
+
+msgid "numero"
+msgstr "Number"
+
+msgid "numero_factura"
+msgstr "Invoice number"
+
+msgid "número"
+msgstr "Number"
+
+msgid "objeto_impuesto_desc"
+msgstr "Tax applicability"
+
+msgid "objeto_impuesto_id"
+msgstr "Tax applicability ID"
+
+msgid "observaciones"
+msgstr "Notes"
+
+msgid "operacion"
+msgstr "Operation"
+
+msgid "operador"
+msgstr "Operator"
+
+msgid "operador_ap_paterno"
+msgstr "Operator surname"
+
+msgid "operador_id"
+msgstr "Operator ID"
+
+msgid "operador_nombre"
+msgstr "Operator name"
+
+msgid "orden"
+msgstr "Order"
+
+msgid "orden_corte_id"
+msgstr "Cutting order ID"
+
+msgid "orden_enc_id"
+msgstr "Order ID"
+
+msgid "orden_produccion"
+msgstr "Production order"
+
+msgid "orden_venta"
+msgstr "Sales order"
+
+msgid "ordenes"
+msgstr "Orders"
+
+msgid "origen"
+msgstr "Origin"
+
+msgid "origen_recurso_descripcion"
+msgstr "Source of funds"
+
+msgid "origen_recurso_id"
+msgstr "Source of funds ID"
+
+msgid "otros_estados"
+msgstr "Other statuses"
+
+msgid "ov_det_iva_factor"
+msgstr "VAT factor"
+
+msgid "ov_det_linea"
+msgstr "Line"
+
+msgid "ov_enc_descuentop"
+msgstr "Discount (%)"
+
+msgid "ov_enc_fecha"
+msgstr "Order date"
+
+msgid "ov_enc_id"
+msgstr "Sales order ID"
+
+msgid "ov_enc_tot_detalles"
+msgstr "Total line items"
+
+msgid "ov_enc_tot_precio"
+msgstr "Total price"
+
+msgid "padre_id"
+msgstr "Parent ID"
+
+msgid "pagada"
+msgstr "Paid"
+
+msgid "pagado"
+msgstr "Paid"
+
+msgid "pago_fecha"
+msgstr "Payment date"
+
+msgid "pago_folio"
+msgstr "Payment reference"
+
+msgid "pago_forma_pago"
+msgstr "Payment form"
+
+msgid "pago_monto"
+msgstr "Payment amount"
+
+msgid "pago_serie"
+msgstr "Payment series"
+
+msgid "pago_tipo_cambio"
+msgstr "Payment exchange rate"
+
+msgid "pagos"
+msgstr "Payments"
+
+msgid "pais"
+msgstr "Country"
+
+msgid "pais_desc"
+msgstr "Country"
+
+msgid "pais_id"
+msgstr "Country ID"
+
+msgid "pais_id_a2"
+msgstr "Country code (alpha-2)"
+
+msgid "pais_id_a3"
+msgstr "Country code (alpha-3)"
+
+msgid "pais_id_n"
+msgstr "Numeric country code"
+
+msgid "pais_nombre"
+msgstr "Country name"
+
+msgid "pallets"
+msgstr "Pallets"
+
+msgid "partida"
+msgstr "Line item"
+
+msgid "pasillo_id"
+msgstr "Aisle ID"
+
+msgid "pasillo_nombre"
+msgstr "Aisle name"
+
+msgid "pasillo_surtido"
+msgstr "Picking aisle"
+
+msgid "patente"
+msgstr "License number"
+
+msgid "patente_aduanal_id"
+msgstr "Customs license ID"
+
+msgid "ped"
+msgstr "Ordered"
+
+msgid "ped_master"
+msgstr "Master customs declaration"
+
+msgid "pedida,"
+msgstr "Ordered"
+
+msgid "pedimento"
+msgstr "Customs declaration"
+
+msgid "pedimento_clave"
+msgstr "Customs declaration code"
+
+msgid "pendiente"
+msgstr "Pending"
+
+msgid "pendiente_entrega"
+msgstr "Pending delivery"
+
+msgid "periodicidad_desc"
+msgstr "Frequency"
+
+msgid "periodicidad_id"
+msgstr "Frequency ID"
+
+msgid "periodicidad_pago_descripcion"
+msgstr "Pay frequency"
+
+msgid "periodicidad_pago_id"
+msgstr "Pay frequency ID"
+
+msgid "periodo_dias"
+msgstr "Period (days)"
+
+msgid "peso"
+msgstr "Weight"
+
+msgid "peso_kg"
+msgstr "Weight (kg)"
+
+msgid "peso_origen_kg"
+msgstr "Origin weight (kg)"
+
+msgid "peso_salida_kg"
+msgstr "Outbound weight (kg)"
+
+msgid "piezas_embarcadas"
+msgstr "Units shipped"
+
+msgid "piezas_entregadas"
+msgstr "Units delivered"
+
+msgid "placa"
+msgstr "License plate"
+
+msgid "placas"
+msgstr "License plates"
+
+msgid "plaza"
+msgstr "Branch"
+
+msgid "plural"
+msgstr "Plural"
+
+msgid "pool_id"
+msgstr "Listing ID"
+
+msgid "por_defecto"
+msgstr "Default"
+
+msgid "por_pagar"
+msgstr "Payable"
+
+msgid "por_surtir"
+msgstr "To pick"
+
+msgid "porcentajes"
+msgstr "Percentages"
+
+msgid "precio"
+msgstr "Price"
+
+msgid "precio_con_descuento"
+msgstr "Discounted price"
+
+msgid "precio_fin"
+msgstr "Final price"
+
+msgid "precio_sin_iva"
+msgstr "Price excluding VAT"
+
+msgid "precio_sis"
+msgstr "System price"
+
+msgid "precio_unit"
+msgstr "Unit price"
+
+msgid "precio_unitario"
+msgstr "Unit price"
+
+msgid "prefactura_id"
+msgstr "Pro forma invoice ID"
+
+msgid "presentacion_entrega"
+msgstr "Delivery pack"
+
+msgid "presentacion_solicitada"
+msgstr "Requested pack"
+
+msgid "previsto_minutos"
+msgstr "Estimated time (min)"
+
+msgid "primero"
+msgstr "First"
+
+msgid "prioridad"
+msgstr "Priority"
+
+msgid "proc_ent"
+msgstr "Inbound process"
+
+msgid "proc_sal"
+msgstr "Outbound process"
+
+msgid "procedimiento"
+msgstr "Procedure"
+
+msgid "proceso"
+msgstr "Process"
+
+msgid "proceso_id"
+msgstr "Process ID"
+
+msgid "proceso_nombre"
+msgstr "Process name"
+
+msgid "produccion_wms"
+msgstr "WMS production"
+
+msgid "producible"
+msgstr "Producible quantity"
+
+msgid "producto_calcula_costo_bom"
+msgstr "Calculate BOM cost"
+
+msgid "producto_calcula_costo_pt"
+msgstr "Calculate finished product cost"
+
+msgid "producto_calcula_precio_pt"
+msgstr "Calculate finished product price"
+
+msgid "producto_calificacion"
+msgstr "Rating"
+
+msgid "producto_cant_acepta_decimales"
+msgstr "Allow decimals"
+
+msgid "producto_cant_max_compra"
+msgstr "Maximum purchase quantity"
+
+msgid "producto_cant_max_venta"
+msgstr "Maximum sales quantity"
+
+msgid "producto_cant_min_compra"
+msgstr "Minimum purchase quantity"
+
+msgid "producto_cant_min_venta"
+msgstr "Minimum sales quantity"
+
+msgid "producto_clonado"
+msgstr "Cloned"
+
+msgid "producto_color"
+msgstr "Color"
+
+msgid "producto_costo"
+msgstr "Product cost"
+
+msgid "producto_costo_envio"
+msgstr "Shipping cost"
+
+msgid "producto_desc"
+msgstr "Product description"
+
+msgid "producto_desc_sat"
+msgstr "SAT description"
+
+msgid "producto_dias_caducidad"
+msgstr "Expiration days"
+
+msgid "producto_ean13"
+msgstr "EAN-13"
+
+msgid "producto_estado"
+msgstr "Status"
+
+msgid "producto_estado_inventario"
+msgstr "Inventory status"
+
+msgid "producto_extra_0"
+msgstr "Additional field 0"
+
+msgid "producto_extra_1"
+msgstr "Additional field 1"
+
+msgid "producto_extra_2"
+msgstr "Additional field 2"
+
+msgid "producto_extra_3"
+msgstr "Additional field 3"
+
+msgid "producto_extra_4"
+msgstr "Additional field 4"
+
+msgid "producto_extra_5"
+msgstr "Additional field 5"
+
+msgid "producto_extra_6"
+msgstr "Additional field 6"
+
+msgid "producto_extra_7"
+msgstr "Additional field 7"
+
+msgid "producto_fecha_creacion"
+msgstr "Product creation date"
+
+msgid "producto_fecha_modificacion"
+msgstr "Modification date"
+
+msgid "producto_fecha_ultimo_conteo"
+msgstr "Last count date"
+
+msgid "producto_fraccion_arancelaria"
+msgstr "Tariff code"
+
+msgid "producto_ieps"
+msgstr "IEPS"
+
+msgid "producto_ieps_factor"
+msgstr "IEPS factor"
+
+msgid "producto_iva"
+msgstr "VAT"
+
+msgid "producto_iva_factor"
+msgstr "VAT factor"
+
+msgid "producto_maximo"
+msgstr "Maximum"
+
+msgid "producto_minimo"
+msgstr "Minimum"
+
+msgid "producto_modelo"
+msgstr "Model"
+
+msgid "producto_mostrar_en_ecom"
+msgstr "Show in online store"
+
+msgid "producto_no_calificacion"
+msgstr "Number of ratings"
+
+msgid "producto_observaciones"
+msgstr "Notes"
+
+msgid "producto_peso"
+msgstr "Weight"
+
+msgid "producto_peso_fc"
+msgstr "Weight conversion factor"
+
+msgid "producto_precio"
+msgstr "Product price"
+
+msgid "producto_sku"
+msgstr "Product SKU"
+
+msgid "producto_sku_sat"
+msgstr "SAT product code"
+
+msgid "producto_solicita_serie"
+msgstr "Require serial number"
+
+msgid "producto_surte_bom_directo"
+msgstr "Pick BOM components directly"
+
+msgid "producto_talla"
+msgstr "Size"
+
+msgid "producto_terminado"
+msgstr "Finished product"
+
+msgid "producto_tipo"
+msgstr "Product type"
+
+msgid "producto_um"
+msgstr "Unit of measure"
+
+msgid "producto_um_desc_sat"
+msgstr "SAT unit description"
+
+msgid "producto_um_sat"
+msgstr "SAT unit code"
+
+msgid "producto_um_venta"
+msgstr "Sales unit"
+
+msgid "producto_unidad_compra"
+msgstr "Purchase unit"
+
+msgid "producto_unidad_reabasto"
+msgstr "Replenishment unit"
+
+msgid "producto_upc128"
+msgstr "UPC-128"
+
+msgid "producto_valida_caducidad"
+msgstr "Check expiration date"
+
+msgid "producto_valida_merma"
+msgstr "Validate shrinkage"
+
+msgid "producto_volumen"
+msgstr "Volume"
+
+msgid "producto_volumen_fc"
+msgstr "Volume conversion factor"
+
+msgid "productos"
+msgstr "Products"
+
+msgid "proveedor_nombre"
+msgstr "Supplier name"
+
+msgid "proyecto_id"
+msgstr "Project ID"
+
+msgid "pt"
+msgstr "Finished product"
+
+msgid "pt_producto_sku"
+msgstr "Finished product SKU"
+
+msgid "pt_sku"
+msgstr "Finished product SKU"
+
+msgid "query_contenido"
+msgstr "Query text"
+
+msgid "query_formato"
+msgstr "Query format"
+
+msgid "query_id"
+msgstr "Query ID"
+
+msgid "query_tabla_fecha"
+msgstr "Table association date"
+
+msgid "real_minutos"
+msgstr "Actual time (min)"
+
+msgid "rec"
+msgstr "Received"
+
+msgid "referencia_entrada"
+msgstr "Receipt reference"
+
+msgid "referencia_factura"
+msgstr "Invoice reference"
+
+msgid "reg_det_id"
+msgstr "Line item ID"
+
+msgid "reg_enc_id"
+msgstr "Record ID"
+
+msgid "regimen"
+msgstr "Regime"
+
+msgid "regimen_fiscal_desc"
+msgstr "Tax regime"
+
+msgid "regimen_fiscal_id"
+msgstr "Tax regime ID"
+
+msgid "relacion_desc"
+msgstr "Relationship"
+
+msgid "relacion_id"
+msgstr "Relationship ID"
+
+msgid "rendimiento"
+msgstr "Yield"
+
+msgid "repartida_ubicacion"
+msgstr "Quantity distributed by location"
+
+msgid "reporte_id"
+msgstr "Report ID"
+
+msgid "reportó"
+msgstr "Reported by"
+
+msgid "requerido"
+msgstr "Required"
+
+msgid "resumen_entrega"
+msgstr "Delivery summary"
+
+msgid "retiro"
+msgstr "Withdrawal"
+
+msgid "rfc"
+msgstr "Tax ID (RFC)"
+
+msgid "riesgo_puesto_descripcion"
+msgstr "Job risk"
+
+msgid "riesgo_puesto_id"
+msgstr "Job risk ID"
+
+msgid "rollo_id"
+msgstr "Roll ID"
+
+msgid "rollos"
+msgstr "Rolls"
+
+msgid "rowid"
+msgstr "Record ID"
+
+msgid "ruta"
+msgstr "Route"
+
+msgid "saldo"
+msgstr "Balance"
+
+msgid "saldo_fiscal"
+msgstr "Tax balance"
+
+msgid "salida"
+msgstr "Shipment"
+
+msgid "salida_enc_id"
+msgstr "Shipment ID"
+
+msgid "salidas"
+msgstr "Shipments"
+
+msgid "sat_id"
+msgstr "SAT ID"
+
+msgid "screen_id"
+msgstr "Screen ID"
+
+msgid "sector_id"
+msgstr "Sector ID"
+
+msgid "sector_nombre"
+msgstr "Sector name"
+
+msgid "secuencia"
+msgstr "Sequence"
+
+msgid "segundo"
+msgstr "Second"
+
+msgid "semana"
+msgstr "Week"
+
+msgid "serie"
+msgstr "Series"
+
+msgid "serie_id"
+msgstr "Series ID"
+
+msgid "servicio"
+msgstr "Service"
+
+msgid "servidor_id"
+msgstr "Server ID"
+
+msgid "servidor_nombre"
+msgstr "Server name"
+
+msgid "sid"
+msgstr "SID"
+
+msgid "sid_destino"
+msgstr "Destination SID"
+
+msgid "sid_origen"
+msgstr "Source SID"
+
+msgid "sid_surtido"
+msgstr "Picking SID"
+
+msgid "sids"
+msgstr "SIDs"
+
+msgid "simbolo"
+msgstr "Symbol"
+
+msgid "sku_desc"
+msgstr "SKU description"
+
+msgid "sku_descripcion"
+msgstr "SKU description"
+
+msgid "sku_leido"
+msgstr "Scanned SKU"
+
+msgid "sku_sat"
+msgstr "SAT product code"
+
+msgid "solicitado"
+msgstr "Requested"
+
+msgid "solicitante"
+msgstr "Requested by"
+
+msgid "subfalla"
+msgstr "Failure subtype"
+
+msgid "subfalla_id"
+msgstr "Failure subtype ID"
+
+msgid "submenu_id"
+msgstr "Submenu ID"
+
+msgid "submenu_nombre"
+msgstr "Submenu name"
+
+msgid "submenu_tipo"
+msgstr "Submenu type"
+
+msgid "substituto"
+msgstr "Substitute"
+
+msgid "substituto_sku"
+msgstr "Substitute SKU"
+
+msgid "subtipo"
+msgstr "Subtype"
+
+msgid "sum"
+msgstr "Sum"
+
+msgid "suma"
+msgstr "Sum"
+
+msgid "surtida,"
+msgstr "Picked"
+
+msgid "surtido"
+msgstr "Picking"
+
+msgid "surtidor"
+msgstr "Picker"
+
+msgid "tabla_id"
+msgstr "Table ID"
+
+msgid "talla"
+msgstr "Size"
+
+msgid "tara_kg"
+msgstr "Tare (kg)"
+
+msgid "tarea_id"
+msgstr "Task ID"
+
+msgid "tarea_titulo"
+msgstr "Task title"
+
+msgid "tarifa"
+msgstr "Rate"
+
+msgid "tarifa_id"
+msgstr "Rate ID"
+
+msgid "tarimas_embarcadas"
+msgstr "Pallets shipped"
+
+msgid "tarimas_entregadas"
+msgstr "Pallets delivered"
+
+msgid "tasa_de_cumplimiento"
+msgstr "Fulfillment rate"
+
+msgid "tc"
+msgstr "Exchange rate"
+
+msgid "tela"
+msgstr "Fabric"
+
+msgid "telefono"
+msgstr "Phone"
+
+msgid "telefono_principal"
+msgstr "Primary phone"
+
+msgid "temporada"
+msgstr "Season"
+
+msgid "tercero"
+msgstr "Third"
+
+msgid "tiempo_espera_ms"
+msgstr "Wait time (ms)"
+
+msgid "tipo"
+msgstr "Type"
+
+msgid "tipo_ajuste"
+msgstr "Adjustment type"
+
+msgid "tipo_asentamiento_id"
+msgstr "Settlement type ID"
+
+msgid "tipo_cambio_moneda_compra"
+msgstr "Purchase exchange rate"
+
+msgid "tipo_cambio_moneda_venta"
+msgstr "Sales exchange rate"
+
+msgid "tipo_cita"
+msgstr "Appointment type"
+
+msgid "tipo_comprobante"
+msgstr "Voucher type"
+
+msgid "tipo_comprobante_desc"
+msgstr "Voucher type"
+
+msgid "tipo_comprobante_id"
+msgstr "Voucher type ID"
+
+msgid "tipo_contrato_descripcion"
+msgstr "Contract type"
+
+msgid "tipo_contrato_id"
+msgstr "Contract type ID"
+
+msgid "tipo_deduccion_descripcion"
+msgstr "Deduction type"
+
+msgid "tipo_deduccion_id"
+msgstr "Deduction type ID"
+
+msgid "tipo_destino"
+msgstr "Destination type"
+
+msgid "tipo_documento"
+msgstr "Document type"
+
+msgid "tipo_grupo_nombre"
+msgstr "Group type name"
+
+msgid "tipo_grupos"
+msgstr "Group types"
+
+msgid "tipo_horas_descripcion"
+msgstr "Hours type"
+
+msgid "tipo_horas_id"
+msgstr "Hours type ID"
+
+msgid "tipo_id"
+msgstr "Type ID"
+
+msgid "tipo_incapacidad_descripcion"
+msgstr "Disability type"
+
+msgid "tipo_incapacidad_id"
+msgstr "Disability type ID"
+
+msgid "tipo_jornada_descripcion"
+msgstr "Work shift type"
+
+msgid "tipo_jornada_id"
+msgstr "Work shift type ID"
+
+msgid "tipo_localidad_id"
+msgstr "Locality type ID"
+
+msgid "tipo_localidad_nombre"
+msgstr "Locality type name"
+
+msgid "tipo_movimiento"
+msgstr "Transaction type"
+
+msgid "tipo_nomina_descripcion"
+msgstr "Payroll type"
+
+msgid "tipo_nomina_id"
+msgstr "Payroll type ID"
+
+msgid "tipo_otro_pago_descripcion"
+msgstr "Other payment type"
+
+msgid "tipo_otro_pago_id"
+msgstr "Other payment type ID"
+
+msgid "tipo_percepcion_descripcion"
+msgstr "Earnings type"
+
+msgid "tipo_percepcion_id"
+msgstr "Earnings type ID"
+
+msgid "tipo_proceso_nombre"
+msgstr "Process type name"
+
+msgid "tipo_regimen_descripcion"
+msgstr "Regime type"
+
+msgid "tipo_regimen_id"
+msgstr "Regime type ID"
+
+msgid "tipo_traspaso"
+msgstr "Transfer type"
+
+msgid "tipo_ubicacion"
+msgstr "Location type"
+
+msgid "titulo"
+msgstr "Title"
+
+msgid "total"
+msgstr "Total"
+
+msgid "total_detalles"
+msgstr "Total line items"
+
+msgid "total_factura"
+msgstr "Invoice total"
+
+msgid "transaccion"
+msgstr "Transaction"
+
+msgid "transporte"
+msgstr "Transport"
+
+msgid "transportista"
+msgstr "Carrier"
+
+msgid "traspaso"
+msgstr "Transfer"
+
+msgid "traspaso_id"
+msgstr "Transfer ID"
+
+msgid "traspaso_nombre"
+msgstr "Transfer name"
+
+msgid "ubicacion"
+msgstr "Location"
+
+msgid "ubicacion_alerta_cad"
+msgstr "Expiration alert"
+
+msgid "ubicacion_capacidad"
+msgstr "Capacity"
+
+msgid "ubicacion_clasificacion"
+msgstr "Classification"
+
+msgid "ubicacion_consolida"
+msgstr "Consolidate"
+
+msgid "ubicacion_desc"
+msgstr "Location description"
+
+msgid "ubicacion_descripcion"
+msgstr "Location description"
+
+msgid "ubicacion_dst"
+msgstr "Destination location"
+
+msgid "ubicacion_estado"
+msgstr "Status"
+
+msgid "ubicacion_factor_m2"
+msgstr "Area factor (m²)"
+
+msgid "ubicacion_id"
+msgstr "Location ID"
+
+msgid "ubicacion_lado"
+msgstr "Side"
+
+msgid "ubicacion_max_caducidad"
+msgstr "Maximum expiration date"
+
+msgid "ubicacion_max_cant"
+msgstr "Maximum quantity"
+
+msgid "ubicacion_max_lote"
+msgstr "Maximum lots"
+
+msgid "ubicacion_max_peso"
+msgstr "Maximum weight"
+
+msgid "ubicacion_max_sku"
+msgstr "Maximum SKUs"
+
+msgid "ubicacion_nombre"
+msgstr "Location name"
+
+msgid "ubicacion_ori"
+msgstr "Source location"
+
+msgid "ubicacion_posx"
+msgstr "X coordinate"
+
+msgid "ubicacion_posy"
+msgstr "Y coordinate"
+
+msgid "ubicacion_reparto"
+msgstr "Distribution location"
+
+msgid "ubicacion_surtido"
+msgstr "Picking location"
+
+msgid "ubicacion_volumen"
+msgstr "Volume"
+
+msgid "ubicaciones"
+msgstr "Locations"
+
+msgid "ultimo_cobro"
+msgstr "Last collection"
+
+msgid "um_alto"
+msgstr "Height unit"
+
+msgid "um_ancho"
+msgstr "Width unit"
+
+msgid "um_desc"
+msgstr "Unit of measure"
+
+msgid "um_id"
+msgstr "Unit of measure ID"
+
+msgid "um_largo"
+msgstr "Length unit"
+
+msgid "um_master"
+msgstr "Master unit"
+
+msgid "um_peso"
+msgstr "Weight unit"
+
+msgid "um_sat"
+msgstr "SAT unit code"
+
+msgid "um_venta"
+msgstr "Sales unit"
+
+msgid "umt"
+msgstr "UMT"
+
+msgid "unidad"
+msgstr "Unit"
+
+msgid "unidad_base"
+msgstr "Base unit"
+
+msgid "unidad_fiscal"
+msgstr "Fiscal unit"
+
+msgid "unidad_id"
+msgstr "Unit ID"
+
+msgid "unidad_medida"
+msgstr "Unit of measure"
+
+msgid "unidad_medida_venta"
+msgstr "Sales unit of measure"
+
+msgid "unidad_tiempo"
+msgstr "Time unit"
+
+msgid "unidad_transporte_desc"
+msgstr "Transport unit"
+
+msgid "unidad_wms"
+msgstr "WMS unit"
+
+msgid "usuario"
+msgstr "User"
+
+msgid "usuario_id"
+msgstr "User ID"
+
+msgid "usuario_nombre"
+msgstr "User name"
+
+msgid "uuid"
+msgstr "UUID"
+
+msgid "valor"
+msgstr "Value"
+
+msgid "valor_dolares"
+msgstr "Value in US dollars"
+
+msgid "vencido"
+msgstr "Overdue"
+
+msgid "vencimiento"
+msgstr "Due date"
+
+msgid "vencimiento_lic"
+msgstr "License expiration"
+
+msgid "vendedor"
+msgstr "Salesperson"
+
+msgid "vendedor_id"
+msgstr "Salesperson ID"
+
+msgid "volumen"
+msgstr "Volume"
+
+msgid "factura_id"
+msgstr "Invoice ID"
+
+msgid "importe_total"
+msgstr "Total amount"

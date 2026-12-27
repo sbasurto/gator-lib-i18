@@ -60,6 +60,15 @@ public final class MessagesSelfCheck {
         assert "{start}–{end} de {total}".equals(spanish.getString("record chooser\u0004{start}–{end} of {total}"));
         assert "Buscar por SKU, descripción o proveedor".equals(spanish.getString("Search by SKU, description or supplier"));
         ResourceBundle english = ResourceBundle.getBundle("gator.lib.i18.Messages_en");
+        assert "Días para caducar".equals(spanish.getString("Expiration Days"));
+        assert "Permitir decimales".equals(spanish.getString("Accept Decimals"));
+        assert "Agregar grupos".equals(((String[]) ((Messages_es) spanish).lookup("Add Group"))[1]);
+        assert "Sugerencia".equals(spanish.getString("noun2\u0004Tip"));
+        assert "Cambiar".equals(spanish.getString("session selector\u0004Change"));
+        assert "Días para caducar".equals(spanish.getString("producto_dias_caducidad"));
+        assert "Permitir decimales".equals(spanish.getString("producto_cant_acepta_decimales"));
+        assert "Expiration days".equals(english.getString("producto_dias_caducidad"));
+        assert "Allow decimals".equals(english.getString("producto_cant_acepta_decimales"));
         assert "Reporte de costos por proveedor".equals(spanish.getString("Supplier cost list."));
         assert "Esta ingresando una serie(s) duplicada(s) (@0), ¡por favor verifique!".equals(spanish.getString("You are entering duplicate serial number(s) (@0), please verify!"));
         assert "Recalcular".equals(spanish.getString("Recalculate"));

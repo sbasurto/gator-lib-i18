@@ -12,4 +12,9 @@ Requires Java 21. Build and verify with:
 ./gradlew clean check jar
 ```
 
+To check visible list columns in the five local master databases against both
+PO files, run `python3 test/pool_translations.py` with the local PostgreSQL
+connection environment (PGHOST and PGUSER). This read-only test needs
+Python 3, psql and GNU gettext.
+
 Licensed under GPL-3.0-or-later; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
