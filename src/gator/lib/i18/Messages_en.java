@@ -46,6 +46,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[113] = "Receipt";
     t[116] = "cliente_contacto";
     t[117] = "Customer contact";
+    t[118] = "Contact owner";
+    t[119] = "Contact owner";
     t[132] = "This screen has no linked lists yet.";
     t[133] = "This screen has no linked lists yet.";
     t[136] = "The message must match all the fields you fill in.";
@@ -290,6 +292,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[659] = "Contact";
     t[664] = "Add member";
     t[665] = "Add member";
+    t[666] = "Search contacts";
+    t[667] = "Search contacts";
     t[678] = "Adjust its appearance and destination.";
     t[679] = "Adjust its appearance and destination.";
     t[680] = "ubicacion_ori";
@@ -984,6 +988,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2135] = "Finish distribution";
     t[2136] = "Quotations";
     t[2137] = "Quotations";
+    t[2138] = "New contact";
+    t[2139] = "New contact";
     t[2144] = "autor";
     t[2145] = "Author";
     t[2146] = "Lista de costos por proveedor";
@@ -1474,6 +1480,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3417] = "Print customs record";
     t[3420] = "Banco SAT Id";
     t[3421] = "SAT bank ID";
+    t[3424] = "Messages";
+    t[3425] = "Messages";
     t[3426] = "Importe";
     t[3427] = "Amount";
     t[3430] = "Editorials";
@@ -1994,6 +2002,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4647] = "Access";
     t[4656] = "Providers";
     t[4657] = "Providers";
+  }
+  static void clinit_part_1 (java.lang.String[] t) {
     t[4660] = "max_sku";
     t[4661] = "Maximum SKUs";
     t[4662] = "record chooser\u0004\u2191 \u2193 Navigate \u00b7 Enter Choose \u00b7 Esc Close";
@@ -2002,8 +2012,6 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4669] = "Price increase over cost (price groups only) (%)";
     t[4680] = "Pending payment authorization";
     t[4681] = "Pending payment authorization";
-  }
-  static void clinit_part_1 (java.lang.String[] t) {
     t[4688] = "vencimiento";
     t[4689] = "Due date";
     t[4690] = "Allow to manage order totally";
@@ -2252,6 +2260,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5219] = "Short name";
     t[5220] = "Customer Price Groupings";
     t[5221] = "Customer Price Groupings";
+    t[5222] = "Mailbox contacts";
+    t[5223] = "Mailbox contacts";
     t[5228] = "Unable to copy";
     t[5229] = "Unable to copy";
     t[5230] = "forma_pago_id";
@@ -2868,6 +2878,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[6731] = "Allocated inventory";
     t[6736] = "Current weight (kg)";
     t[6737] = "Current weight (kg)";
+    t[6740] = "Delete contact";
+    t[6741] = "Delete contact";
     t[6748] = "Fabric Rolls";
     t[6749] = "Fabric Rolls";
     t[6752] = "Capture mode";
@@ -3546,6 +3558,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8309] = "References and export";
     t[8310] = "Code by email";
     t[8311] = "Code by email";
+    t[8322] = "Write to contact";
+    t[8323] = "Write to contact";
     t[8326] = "tipo_cambio_moneda_venta";
     t[8327] = "Sales exchange rate";
     t[8330] = "contacto_nombre";
@@ -3600,6 +3614,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8441] = "Apply pending items";
     t[8444] = "The allocations exceed the available bank movement balance.";
     t[8445] = "The allocations exceed the available bank movement balance.";
+    t[8446] = "Search activity";
+    t[8447] = "Search activity";
     t[8448] = "cxc_id";
     t[8449] = "Account receivable ID";
     t[8450] = "unidad_id";
@@ -3618,6 +3634,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8479] = "Historical data";
     t[8480] = "Periodicity and export";
     t[8481] = "Periodicity and export";
+    t[8482] = "Search folders";
+    t[8483] = "Search folders";
     t[8486] = "Product attributes";
     t[8487] = "Product attributes";
     t[8490] = "fin_semana";
@@ -3854,6 +3872,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8985] = "Customer Price Grouping";
     t[8988] = "Scrap 1 weight (kg)";
     t[8989] = "Scrap 1 weight (kg)";
+    t[8992] = "Added by";
+    t[8993] = "Added by";
     t[8994] = "cotiza_det_precio_componente";
     t[8995] = "Component price";
     t[9006] = "Predeterminada de surtido";
@@ -3984,6 +4004,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9281] = "No attachments";
     t[9284] = "All statuses";
     t[9285] = "All statuses";
+  }
+  static void clinit_part_2 (java.lang.String[] t) {
     t[9286] = "Acciones";
     t[9287] = "Actions";
     t[9290] = "linea";
@@ -4004,8 +4026,6 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9327] = "Supplier Cost";
     t[9332] = "Archived";
     t[9333] = "Archived";
-  }
-  static void clinit_part_2 (java.lang.String[] t) {
     t[9334] = "State";
     t[9335] = "State";
     t[9340] = "Pa\u00eds SAT Id";
@@ -4536,6 +4556,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[10505] = "Buyer";
     t[10510] = "Operational reports show the current state";
     t[10511] = "Operational reports show the current state";
+    t[10512] = "Delete folder";
+    t[10513] = "Delete folder";
     t[10516] = "impuesto";
     t[10517] = "Tax";
     t[10524] = "cliente_sat_metodo_pago_id";

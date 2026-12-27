@@ -682,6 +682,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1647] = "Para agregar un nuevo contacto de clic en el bot\u00f3n \"+\", para borrarlo en y/o administrar contactos clic en \"...\"";
     t[1650] = "Payment application";
     t[1651] = "Aplicaci\u00f3n de pagos";
+    t[1652] = "Contact owner";
+    t[1653] = "Usuario propietario";
     t[1654] = "Allows the purchase department to send the purchase orders with once click to any provider within the order";
     t[1655] = "Le permite al departamento de compras enviar las ordenes de compra con un clic a cualquier proveedor dentro de la orden";
     t[1658] = "Delivery Days";
@@ -2000,10 +2002,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4677] = "ID del tipo de incapacidad SAT";
     t[4678] = "Changes pending in the central profile";
     t[4679] = "Cambios pendientes de enviar al perfil central";
-    t[4680] = "The specified movement '@0' is not valid, please verify!";
-    t[4681] = "El movimiento especificado '@0' no es v\u00e1lido, \u00a1por favor verifique!";
   }
   static void clinit_part_1 (java.lang.Object[] t) {
+    t[4680] = "The specified movement '@0' is not valid, please verify!";
+    t[4681] = "El movimiento especificado '@0' no es v\u00e1lido, \u00a1por favor verifique!";
     t[4692] = "cliente";
     t[4693] = "Cliente";
     t[4712] = "Progress (%)";
@@ -2318,6 +2320,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5499] = "\u00a1El registro de inventario no pudo ser eliminado, por favor verifique!";
     t[5504] = "Confirm labels: @0";
     t[5505] = "Etiquetas confirmadas: @0";
+    t[5510] = "Search activity";
+    t[5511] = "Buscar en actividad";
     t[5514] = "In Transit";
     t[5515] = "En tr\u00e1nsito";
     t[5516] = "Turnkey Solutions";
@@ -3108,6 +3112,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[7411] = "Desactivar";
     t[7412] = "SAAI Validator File";
     t[7413] = "Archivo validador SAAI";
+    t[7416] = "Search folders";
+    t[7417] = "Buscar en carpetas";
     t[7426] = "entidad_federativa";
     t[7427] = "Entidad federativa";
     t[7436] = "Global Inbounds";
@@ -3998,14 +4004,14 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9565] = "Embarcar";
     t[9568] = "Curtains Use";
     t[9569] = "Uso de Cortinas";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[9570] = "Event";
     t[9571] = new java.lang.String[] { "Evento", "Eventos" };
     t[9574] = "Enter the code emailed to you.";
     t[9575] = "Ingrese el c\u00f3digo que recibi\u00f3 en su correo electr\u00f3nico.";
     t[9578] = "Capture the provider";
     t[9579] = "Capture el proveedor";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[9584] = "Assign Responsible";
     t[9585] = "Asignar Responsable";
     t[9590] = "Table Sum";
@@ -4386,6 +4392,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10481] = "Peso del retazo 3 (kg)";
     t[10484] = "Clear search";
     t[10485] = "Limpiar b\u00fasqueda";
+    t[10490] = "Delete contact";
+    t[10491] = "Eliminar contacto";
     t[10494] = "Adjust";
     t[10495] = "Ajustar";
     t[10502] = "The account cannot be empty, please verify!";
@@ -4502,6 +4510,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10769] = "Tipo de b\u00fasqueda incorrecta, \u00a1por favor verifique!";
     t[10770] = "Current GUI";
     t[10771] = "GUI actual";
+    t[10774] = "Delete folder";
+    t[10775] = "Eliminar carpeta";
     t[10776] = "Customs clearance";
     t[10777] = "Despacho aduanero";
     t[10782] = "Select";
@@ -5240,6 +5250,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12497] = "Administraci\u00f3n de cat\u00e1logo de origen de recursos SAT.";
     t[12504] = "Group";
     t[12505] = new java.lang.String[] { "Grupo", "Grupos" };
+    t[12508] = "Search contacts";
+    t[12509] = "Buscar en contactos";
     t[12510] = "Asterisk configuration to connect with PSTN, analog cards and SIP gateways";
     t[12511] = "Configuraci\u00f3n de Asterisk para conectarse con PSTN, tarjetas anal\u00f3gicas y puertas de enlace SIP";
     t[12512] = "Main section";
@@ -5758,6 +5770,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[13853] = "!La ubicaci\u00f3n no es de estad\u00eda, est\u00e1 deshabilitada o en proceso de conteo, por favor verifique!";
     t[13854] = "@0 - Error Page";
     t[13855] = "P\u00e1gina de Error - @0";
+    t[13870] = "Added by";
+    t[13871] = "Agregado por";
     t[13872] = "Outbound Scan Query";
     t[13873] = new java.lang.String[] { "Escaneo de Salida", "Escaneo de Salidas" };
     t[13874] = "Split";
@@ -5992,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14383] = "B\u00e1sculas";
     t[14384] = "Search Sections";
     t[14385] = "Buscar secciones";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[14386] = "precio_sis";
     t[14387] = "Precio del sistema";
     t[14394] = "Select group to share";
@@ -6006,8 +6022,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14415] = "La ubicaci\u00f3n y la ubicaci\u00f3n confirmada deben de ser iguales";
     t[14418] = "National";
     t[14419] = "Nacional";
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[14426] = "Search sections";
     t[14427] = "Buscar secciones";
     t[14428] = "For general public the invoice must contains global node, please verify!";
@@ -7044,6 +7058,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[16943] = "ID de la salida";
     t[16944] = "Done";
     t[16945] = "Completado";
+    t[16954] = "Mailbox contacts";
+    t[16955] = "Contactos del buz\u00f3n";
     t[16956] = "Shipping Pallets";
     t[16957] = "Tarimas Embarcadas";
     t[16958] = "Product SKU code could not be empty, please verify! - line(@0)";
@@ -7338,6 +7354,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17575] = new java.lang.String[] { "Tarifa", "Tarifas" };
     t[17582] = "Current month";
     t[17583] = "Mes actual";
+    t[17584] = "Write to contact";
+    t[17585] = "Escribir";
     t[17588] = "Payment options";
     t[17589] = "Opciones del pago";
     t[17590] = "cant_empacada";
@@ -7990,6 +8008,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19099] = "ID del tipo de localidad";
     t[19100] = "The document reference cannot be empty, please verify! - line(@0)";
     t[19101] = "La referencia del documento no puede estar vac\u00eda, \u00a1por favor verifique! - l\u00ednea(@0)";
+  }
+  static void clinit_part_4 (java.lang.Object[] t) {
     t[19104] = "destino_fax";
     t[19105] = "Fax";
     t[19110] = "Logistic Invoicing";
@@ -8008,8 +8028,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19129] = "Cuenta Proveedor";
     t[19130] = "The specified corridor for the location does not exists, please verify! - line(@0)";
     t[19131] = "El pasillo especificado para la ubicaci\u00f3n no existe, \u00a1por favor verifique! - l\u00ednea(@0)";
-  }
-  static void clinit_part_4 (java.lang.Object[] t) {
     t[19132] = "fecha_liberacion";
     t[19133] = "Fecha de liberaci\u00f3n";
     t[19142] = "Master Code";
@@ -8900,6 +8918,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21153] = "Caducado";
     t[21156] = "Location X position";
     t[21157] = "Ubicaci\u00f3n Posici\u00f3n X";
+    t[21162] = "Messages";
+    t[21163] = "Mensajes";
     t[21172] = "Create User";
     t[21173] = "Crear Usuario";
     t[21174] = "Monitoring Operation";
@@ -9592,6 +9612,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[22911] = "Confirmar Ubicaci\u00f3n";
     t[22914] = "destino_extra_7";
     t[22915] = "Dato adicional 7";
+    t[22926] = "New contact";
+    t[22927] = "Nuevo contacto";
     t[22928] = "First page";
     t[22929] = "Primera p\u00e1gina";
     t[22932] = "There is not picking documents, please verify!";
@@ -9988,6 +10010,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23857] = "Ubicaci\u00f3n Pasillo";
     t[23860] = "Mail \u00b7 Paused";
     t[23861] = "Pausada";
+  }
+  static void clinit_part_5 (java.lang.Object[] t) {
     t[23862] = "Tables";
     t[23863] = "Tablas";
     t[23864] = "CFDI's version";
@@ -10010,8 +10034,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23891] = "Contrase\u00f1a de base de datos";
     t[23892] = "Close Box";
     t[23893] = "Cerrar Caja";
-  }
-  static void clinit_part_5 (java.lang.Object[] t) {
     t[23900] = "Requisitions management.";
     t[23901] = "Gesti\u00f3n de Pedidos.";
     t[23916] = "Destination Lot";

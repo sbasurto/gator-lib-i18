@@ -7576,3 +7576,36 @@ msgstr "Message text"
 
 msgid "The message must match all the fields you fill in."
 msgstr "The message must match all the fields you fill in."
+
+msgid "Search contacts"
+msgstr "Search contacts"
+
+msgid "Contact owner"
+msgstr "Contact owner"
+
+msgid "Mailbox contacts"
+msgstr "Mailbox contacts"
+
+msgid "Write to contact"
+msgstr "Write to contact"
+
+msgid "New contact"
+msgstr "New contact"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Added by"
+msgstr "Added by"
+
+msgid "Search folders"
+msgstr "Search folders"
+
+msgid "Search activity"
+msgstr "Search activity"
+
+msgid "Delete contact"
+msgstr "Delete contact"
+
+msgid "Delete folder"
+msgstr "Delete folder"

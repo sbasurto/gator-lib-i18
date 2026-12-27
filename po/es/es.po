@@ -16321,3 +16321,36 @@ msgstr "Texto del mensaje"
 
 msgid "The message must match all the fields you fill in."
 msgstr "El correo debe coincidir con todos los campos que completes."
+
+msgid "Search contacts"
+msgstr "Buscar en contactos"
+
+msgid "Contact owner"
+msgstr "Usuario propietario"
+
+msgid "Mailbox contacts"
+msgstr "Contactos del buzón"
+
+msgid "Write to contact"
+msgstr "Escribir"
+
+msgid "New contact"
+msgstr "Nuevo contacto"
+
+msgid "Messages"
+msgstr "Mensajes"
+
+msgid "Added by"
+msgstr "Agregado por"
+
+msgid "Search folders"
+msgstr "Buscar en carpetas"
+
+msgid "Search activity"
+msgstr "Buscar en actividad"
+
+msgid "Delete contact"
+msgstr "Eliminar contacto"
+
+msgid "Delete folder"
+msgstr "Eliminar carpeta"
