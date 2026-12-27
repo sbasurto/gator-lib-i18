@@ -1310,6 +1310,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[3157] = "Vas a trabajar en";
     t[3162] = "Comments and history";
     t[3163] = "Comentarios e historial";
+    t[3164] = "Unavailable at source";
+    t[3165] = "No disponible en el origen";
     t[3166] = "Search presentation, contents or unit";
     t[3167] = "Buscar presentaci\u00f3n, contenido o unidad";
     t[3178] = "Add Groups";
@@ -2000,10 +2002,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4749] = new java.lang.String[] { "Inventario C\u00edclico", "Inventarios C\u00edclicos" };
     t[4752] = "Picking Kind";
     t[4753] = "Tipo de Surtido";
-    t[4764] = "Current operational report";
-    t[4765] = "Consulta operativa actual";
   }
   static void clinit_part_1 (java.lang.Object[] t) {
+    t[4764] = "Current operational report";
+    t[4765] = "Consulta operativa actual";
     t[4766] = "Show Menu";
     t[4767] = "Mostrar Men\u00fa";
     t[4768] = "The invoice data has an incompatible internal format. It was not sent to the stamping provider; please contact support.";
@@ -4002,10 +4004,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9687] = "ID del pago";
     t[9692] = "New";
     t[9693] = "Nuevo";
-    t[9694] = "delegacion";
-    t[9695] = "Delegaci\u00f3n";
   }
   static void clinit_part_2 (java.lang.Object[] t) {
+    t[9694] = "delegacion";
+    t[9695] = "Delegaci\u00f3n";
     t[9700] = "Allow to set Responsible for Support Tickets";
     t[9701] = "Permitir asignar responsables a tickets de soporte";
     t[9702] = "Specify number of SIDs to create";
@@ -6004,10 +6006,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14539] = "Clave, descripci\u00f3n o familia";
     t[14540] = "Credit Days";
     t[14541] = "D\u00edas de Cr\u00e9dito";
-    t[14552] = "How many kinds want to add?";
-    t[14553] = "\u00bfCu\u00e1ntos tipos desea agregar?";
   }
   static void clinit_part_3 (java.lang.Object[] t) {
+    t[14552] = "How many kinds want to add?";
+    t[14553] = "\u00bfCu\u00e1ntos tipos desea agregar?";
     t[14556] = "Checkout";
     t[14557] = "Revisar y Pagar";
     t[14558] = "Quotations";
@@ -8006,10 +8008,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19329] = "Descripci\u00f3n 3";
     t[19330] = "DESCRIPCION_4";
     t[19331] = "Descripci\u00f3n 4";
-    t[19332] = "DESCRIPCION_5";
-    t[19333] = "Descripci\u00f3n 5";
   }
   static void clinit_part_4 (java.lang.Object[] t) {
+    t[19332] = "DESCRIPCION_5";
+    t[19333] = "Descripci\u00f3n 5";
     t[19334] = "DESCRIPCION_6";
     t[19335] = "Descripci\u00f3n 6";
     t[19336] = "Criteria Active";
@@ -10008,10 +10010,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[24261] = "Escriba o escanee el SKU";
     t[24266] = "Conteo Det Det Id";
     t[24267] = "ID del subdetalle del conteo";
-    t[24268] = "destino_fecha_creacion";
-    t[24269] = "Fecha de creaci\u00f3n";
   }
   static void clinit_part_5 (java.lang.Object[] t) {
+    t[24268] = "destino_fecha_creacion";
+    t[24269] = "Fecha de creaci\u00f3n";
     t[24270] = "You cannot close the SID when there is product to pick , please verify!";
     t[24271] = "No puede cerrar el SID cuando hay producto por surtir, \u00a1por favor verifique!";
     t[24274] = "The transaction could not be registered in cash register, please verify!";

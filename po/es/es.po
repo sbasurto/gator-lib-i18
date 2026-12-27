@@ -16117,3 +16117,6 @@ msgstr "ID de la factura"
 
 msgid "importe_total"
 msgstr "Importe total"
+
+msgid "Unavailable at source"
+msgstr "No disponible en el origen"

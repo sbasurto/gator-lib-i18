@@ -61,6 +61,7 @@ public final class MessagesSelfCheck {
         assert "Buscar por SKU, descripción o proveedor".equals(spanish.getString("Search by SKU, description or supplier"));
         ResourceBundle english = ResourceBundle.getBundle("gator.lib.i18.Messages_en");
         assert "Días para caducar".equals(spanish.getString("Expiration Days"));
+        assert "No disponible en el origen".equals(spanish.getString("Unavailable at source"));
         assert "Permitir decimales".equals(spanish.getString("Accept Decimals"));
         assert "Agregar grupos".equals(((String[]) ((Messages_es) spanish).lookup("Add Group"))[1]);
         assert "Sugerencia".equals(spanish.getString("noun2\u0004Tip"));
