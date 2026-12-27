@@ -10596,7 +10596,7 @@ msgid "Your personal information."
 msgstr "Tu información personal."
 
 msgid "Choose your interface and menu color. Preview before saving."
-msgstr "Elige tu interfaz y el color de la barra de menú. Revisa la vista previa antes de guardar."
+msgstr "Elige tu interfaz y la paleta de las pantallas. Revisa la vista previa antes de guardar."
 
 msgid "The printer and scale selected for your working session."
 msgstr "La impresora y la báscula seleccionadas para tu sesión de trabajo."
@@ -10638,7 +10638,7 @@ msgid "Terracotta and sand"
 msgstr "Terracota y arena"
 
 msgid "Menu bar color"
-msgstr "Color de la barra de menú"
+msgstr "Paleta de la interfaz"
 
 msgid "Interface preview"
 msgstr "Vista previa de la interfaz"

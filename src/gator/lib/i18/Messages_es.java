@@ -2557,7 +2557,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6452] = "Undefined error";
     t[6453] = "Error no definido";
     t[6454] = "Menu bar color";
-    t[6455] = "Color de la barra de men\u00fa";
+    t[6455] = "Paleta de la interfaz";
     t[6458] = "Add or Modify Bank's Accounts";
     t[6459] = "Agregar o Modificar Cuentas Bancarias";
     t[6464] = "There is not a default process kind defined, please verify!";
@@ -2951,7 +2951,7 @@ public class Messages_es extends java.util.ResourceBundle {
     t[7358] = "Inventory Information";
     t[7359] = "Informaci\u00f3n de inventario";
     t[7364] = "Choose your interface and menu color. Preview before saving.";
-    t[7365] = "Elige tu interfaz y el color de la barra de men\u00fa. Revisa la vista previa antes de guardar.";
+    t[7365] = "Elige tu interfaz y la paleta de las pantallas. Revisa la vista previa antes de guardar.";
     t[7366] = "Add filter";
     t[7367] = "Agregar filtro";
     t[7368] = "Apply pending items";

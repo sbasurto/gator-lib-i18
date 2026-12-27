@@ -1205,7 +1205,7 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2932] = "Accounts";
     t[2933] = "Accounts";
     t[2936] = "Choose your interface and menu color. Preview before saving.";
-    t[2937] = "Choose your interface and menu color. Preview before saving.";
+    t[2937] = "Choose your interface and work palette. Preview before saving.";
     t[2938] = "Scale";
     t[2939] = "Scale";
     t[2940] = "Location query";
@@ -1317,7 +1317,7 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3152] = "Change";
     t[3153] = "Change";
     t[3154] = "Menu bar color";
-    t[3155] = "Menu bar color";
+    t[3155] = "Interface palette";
     t[3160] = "Manual charges";
     t[3161] = "Manual charges";
     t[3162] = "Enter a positive amount with up to six decimal places.";

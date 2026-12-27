@@ -1677,7 +1677,7 @@ msgid "Your personal information."
 msgstr "Your personal information."
 
 msgid "Choose your interface and menu color. Preview before saving."
-msgstr "Choose your interface and menu color. Preview before saving."
+msgstr "Choose your interface and work palette. Preview before saving."
 
 msgid "The printer and scale selected for your working session."
 msgstr "The printer and scale selected for your working session."
@@ -1719,7 +1719,7 @@ msgid "Terracotta and sand"
 msgstr "Terracotta and sand"
 
 msgid "Menu bar color"
-msgstr "Menu bar color"
+msgstr "Interface palette"
 
 msgid "Interface preview"
 msgstr "Interface preview"
