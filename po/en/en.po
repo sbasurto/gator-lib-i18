@@ -3610,3 +3610,39 @@ msgstr "Pallets"
 
 msgid "Unable to copy"
 msgstr "Unable to copy"
+
+msgid "Destination section"
+msgstr "Destination section"
+
+msgid "Field area"
+msgstr "Field area"
+
+msgid "Move field group"
+msgstr "Move field group"
+
+msgid "Destination parent"
+msgstr "Destination parent"
+
+msgid "Top level"
+msgstr "Top level"
+
+msgid "Move all fields and nested groups together."
+msgstr "Move all fields and nested groups together."
+
+msgid "The destination already contains this field"
+msgstr "The destination already contains this field"
+
+msgid "The destination already contains this group"
+msgstr "The destination already contains this group"
+
+msgid "Select a different section."
+msgstr "Select a different section."
+
+msgid "Move field"
+msgstr "Move field"
+
+msgid "Drag a field to another group or to a section in the index."
+msgstr "Drag a field to another group or to a section in the index."
+
+msgid "Unknown destination group"
+msgstr "Unknown destination group"

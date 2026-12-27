@@ -432,6 +432,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1057] = "Repartir a Documento";
     t[1058] = "Review inbound scan RFId tags by document or scanning.";
     t[1059] = "Revise ingreso de etiquetas RFId por documento o escaneo.";
+    t[1064] = "Select a different section.";
+    t[1065] = "Selecciona otra secci\u00f3n.";
     t[1066] = "The invoice could not be canceled, please verify!";
     t[1067] = "La factura no pudo ser cancelada, \u00a1por favor verifique!";
     t[1068] = "Allow to modify CFDi version at Invoice level.";
@@ -1244,6 +1246,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[3117] = "Pago PP";
     t[3118] = "Additional actions";
     t[3119] = "M\u00e1s acciones";
+    t[3128] = "The destination already contains this group";
+    t[3129] = "Ya existe este agrupador en el destino";
     t[3132] = "Submenu Id";
     t[3133] = "Id de Submen\u00fa";
     t[3134] = "Cancel pending items";
@@ -1268,6 +1272,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[3165] = "Confirmar arrastre";
     t[3182] = "All Sections";
     t[3183] = "Todas las secciones";
+    t[3188] = "The destination already contains this field";
+    t[3189] = "Ya existe este campo en el destino";
     t[3190] = "may store and use certain impersonal details to improve our services to you";
     t[3191] = "podr\u00e1 almacenar y utilizar cierta informaci\u00f3n para mejorar nuestros servicios para usted";
     t[3192] = "Conversion Codes";
@@ -1546,6 +1552,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[3869] = "Cada aplicaci\u00f3n se guarda por separado. Las aplicadas permanecen guardadas si otra falla. Cancelar pendientes nunca revierte pagos.";
     t[3872] = "User Picture";
     t[3873] = "Foto de Usuario";
+    t[3880] = "Move field";
+    t[3881] = "Mover campo";
     t[3882] = "Masculiono\u0004Low";
     t[3883] = "Bajo";
     t[3888] = "Tare (kg)";
@@ -1994,6 +2002,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4969] = "Permitir modificar el costo en la lista de materiales";
     t[4972] = "Could not load your preference. Please try again.";
     t[4973] = "No se pudo consultar tu preferencia. Puedes volver a intentar.";
+  }
+  static void clinit_part_1 (java.lang.Object[] t) {
     t[4976] = "New scale";
     t[4977] = "Nueva b\u00e1scula";
     t[4978] = "Cost";
@@ -2002,10 +2012,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4989] = "Entradas";
     t[4994] = "Add payment method";
     t[4995] = "Agregar forma de pago";
-  }
-  static void clinit_part_1 (java.lang.Object[] t) {
     t[4998] = "Expiration Date";
     t[4999] = "Fecha de Expiraci\u00f3n";
+    t[5002] = "Move field group";
+    t[5003] = "Mover agrupador";
     t[5006] = "All priorities";
     t[5007] = "Todas las prioridades";
     t[5008] = "Install and configure a Gentoo GNU/Linux, one of the most advanced and powerful distributions, learn to do advanced task from user management to kernel compilation";
@@ -2466,6 +2476,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6215] = "Cancelar orden de corte";
     t[6218] = "Serial numbers";
     t[6219] = "N\u00fameros de serie";
+    t[6222] = "Destination parent";
+    t[6223] = "Agrupador padre de destino";
     t[6224] = "Receive roll";
     t[6225] = "Recibir rollo";
     t[6226] = "Executive Authorization";
@@ -3808,6 +3820,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9551] = "Fall\u00f3 la validaci\u00f3n del producto, \u00a1por favor verifique!";
     t[9552] = "Prices and differences";
     t[9553] = "Precios y diferencias";
+    t[9558] = "Field area";
+    t[9559] = "Zona del campo";
     t[9582] = "Send Message";
     t[9583] = "Enviar Mensaje";
     t[9596] = "Audit, shipping, etc.";
@@ -3990,6 +4004,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10039] = "Entregar en L\u00ednea de P.";
     t[10048] = "Driver Licenses";
     t[10049] = "Licencias de Conductor";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[10052] = "This order has been authorized, cannot be modified anymore, please verify!";
     t[10053] = "\u00a1Esta orden ha sido autorizada, ya no puede ser modificada, por favor verifique!";
     t[10066] = "Cash Deposit";
@@ -4004,8 +4020,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10085] = "Habilitado";
     t[10092] = "In order to delivery your package accurately the street address is required.";
     t[10093] = "Con el fin de entregar su paquete de forma precisa el nombre de la calle es indispensable.";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[10094] = "User Administration";
     t[10095] = "Administraci\u00f3n de Usuario";
     t[10096] = "Manual charges";
@@ -4230,6 +4244,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[10575] = new java.lang.String[] { "Tipo de Proceso", "Tipos de Proceso" };
     t[10578] = "Cancel Picking";
     t[10579] = "Cancelar Surtido";
+    t[10580] = "Unknown destination group";
+    t[10581] = "Agrupador de destino inexistente";
     t[10586] = "Product validation error, please verify! - line(@0)";
     t[10587] = "Error de validaci\u00f3n de producto, \u00a1por favor verifique! - l\u00ednea(@0)";
     t[10590] = "Failure";
@@ -4682,6 +4698,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[11799] = "Columnas";
     t[11800] = "Columns management, add, update or delete.";
     t[11801] = "Gesti\u00f3n de columnas, agregar, actualizar o borrar.";
+    t[11802] = "Top level";
+    t[11803] = "Nivel principal";
     t[11804] = "Current balance";
     t[11805] = "Saldo actual";
     t[11810] = "Priority";
@@ -5124,6 +5142,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12927] = "Completa los valores de esta partida.";
     t[12930] = "Enter tax id number";
     t[12931] = "Ingrese RFC";
+    t[12936] = "Destination section";
+    t[12937] = "Secci\u00f3n de destino";
     t[12940] = "Massive download management.";
     t[12941] = "Gesti\u00f3n de descargas masivas.";
     t[12942] = "Verify the accounts assigned to you";
@@ -5986,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14971] = "Solicitar Recolecci\u00f3n";
     t[14972] = "Monitoring Outbound Details";
     t[14973] = "Detalles de Supervisi\u00f3n de Salidas";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[14980] = "Not enough stock for document, movement or sid (@0, @1), please verify!";
     t[14981] = "Existencia insuficiente para el documento, movimiento o sid, \u00a1por favor verifique!";
     t[14988] = "Card: last four digits";
@@ -6006,8 +6028,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15017] = "No puede enviar presentaci\u00f3n cuando la ubicaci\u00f3n consolida, \u00a1por favor verifique!";
     t[15020] = "Petrol and aqua";
     t[15021] = "Petr\u00f3leo y aqua";
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[15024] = "Picking Tag";
     t[15025] = "SID de Surtido";
     t[15030] = "Project portfolio";
@@ -6246,6 +6266,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15531] = "Recuperar";
     t[15532] = "Check our offers.";
     t[15533] = "Revise nuestras ofertas.";
+    t[15540] = "Drag a field to another group or to a section in the index.";
+    t[15541] = "Arrastra un campo a otro agrupador o a una secci\u00f3n del \u00edndice.";
     t[15544] = "Is quantity [@0] ok?";
     t[15545] = "\u00bfLa cantidad [@0] es correcta?";
     t[15550] = "The customer cannot be empty, please verify! - line(@0)";
@@ -6634,6 +6656,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[16501] = "Descripci\u00f3n Amplia";
     t[16502] = "costo";
     t[16503] = "Costo";
+    t[16510] = "Move all fields and nested groups together.";
+    t[16511] = "Se mover\u00e1n todos los campos y subagrupadores.";
     t[16516] = "Feature";
     t[16517] = new java.lang.String[] { "Caracter\u00edstica", "Caracter\u00edsticas" };
     t[16530] = "How many numbers want to add?";

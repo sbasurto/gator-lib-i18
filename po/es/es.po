@@ -12468,3 +12468,39 @@ msgstr "Tarimas"
 
 msgid "Unable to copy"
 msgstr "No se pudo copiar"
+
+msgid "Destination section"
+msgstr "Sección de destino"
+
+msgid "Field area"
+msgstr "Zona del campo"
+
+msgid "Move field group"
+msgstr "Mover agrupador"
+
+msgid "Destination parent"
+msgstr "Agrupador padre de destino"
+
+msgid "Top level"
+msgstr "Nivel principal"
+
+msgid "Move all fields and nested groups together."
+msgstr "Se moverán todos los campos y subagrupadores."
+
+msgid "The destination already contains this field"
+msgstr "Ya existe este campo en el destino"
+
+msgid "The destination already contains this group"
+msgstr "Ya existe este agrupador en el destino"
+
+msgid "Select a different section."
+msgstr "Selecciona otra sección."
+
+msgid "Move field"
+msgstr "Mover campo"
+
+msgid "Drag a field to another group or to a section in the index."
+msgstr "Arrastra un campo a otro agrupador o a una sección del índice."
+
+msgid "Unknown destination group"
+msgstr "Agrupador de destino inexistente"
