@@ -7609,3 +7609,186 @@ msgstr "Delete contact"
 
 msgid "Delete folder"
 msgstr "Delete folder"
+
+msgid "Switch project"
+msgstr "Switch project"
+
+msgid "My profile"
+msgstr "My profile"
+
+msgid "Manage project"
+msgstr "Manage project"
+
+msgid "Filter timeline"
+msgstr "Filter timeline"
+
+msgid "Go to date"
+msgstr "Go to date"
+
+msgid "Catalogs"
+msgstr "Catalogs"
+
+msgid "No matches."
+msgstr "No matches."
+
+msgid "No overdue tasks."
+msgstr "No overdue tasks."
+
+msgid "Unscheduled"
+msgstr "Unscheduled"
+
+msgid "Without dates"
+msgstr "Without dates"
+
+msgid "No phase"
+msgstr "No phase"
+
+msgid "Wk."
+msgstr "Wk."
+
+msgid "Mon"
+msgstr "Mon"
+
+msgid "Sun"
+msgstr "Sun"
+
+msgid "Quarter"
+msgstr "Quarter"
+
+msgid "Owner abbr."
+msgstr "Owner abbr."
+
+msgid "Previous period"
+msgstr "Previous period"
+
+msgid "Next period"
+msgstr "Next period"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Days"
+msgstr "Days"
+
+msgid "Weeks"
+msgstr "Weeks"
+
+msgid "Months"
+msgstr "Months"
+
+msgid "Toggle full screen"
+msgstr "Toggle full screen"
+
+msgid "Results"
+msgstr "Results"
+
+msgid "Milestones"
+msgstr "Milestones"
+
+msgid "Overdue"
+msgstr "Overdue"
+
+msgid "Clear filters"
+msgstr "Clear filters"
+
+msgid "Tasks and dates"
+msgstr "Tasks and dates"
+
+msgid "No tasks for this selection."
+msgstr "No tasks for this selection."
+
+msgid "Completed task"
+msgstr "Completed task"
+
+msgid "In progress"
+msgstr "In progress"
+
+msgid "Overdue task"
+msgstr "Overdue task"
+
+msgid "Milestone"
+msgstr "Milestone"
+
+msgid "Dependency"
+msgstr "Dependency"
+
+msgid "All"
+msgstr "All"
+
+msgid "Phase"
+msgstr "Phase"
+
+msgid "Task or code"
+msgstr "Task or code"
+
+msgid "Milestones only"
+msgstr "Milestones only"
+
+msgid "Unscheduled tasks only"
+msgstr "Unscheduled tasks only"
+
+msgid "Apply filters"
+msgstr "Apply filters"
+
+msgid "Go"
+msgstr "Go"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "More results"
+msgstr "More results"
+
+msgid "Manage team"
+msgstr "Manage team"
+
+msgid "People and access"
+msgstr "People and access"
+
+msgid "Phases"
+msgstr "Phases"
+
+msgid "Priorities"
+msgstr "Priorities"
+
+msgid "Statuses"
+msgstr "Statuses"
+
+msgid "Work types"
+msgstr "Work types"
+
+msgid "Workflow statuses"
+msgstr "Workflow statuses"
+
+msgid "Values shared across projects."
+msgstr "Values shared across projects."
+
+msgid "Assign members and observers by project."
+msgstr "Assign members and observers by project."
+
+msgid "No assigned projects"
+msgstr "No assigned projects"
+
+msgid "Open a project to see its timeline, tasks and team."
+msgstr "Open a project to see its timeline, tasks and team."
+
+msgid "Progress, deadlines and tasks that need attention."
+msgstr "Progress, deadlines and tasks that need attention."
+
+msgid "My tasks"
+msgstr "My tasks"
+
+msgid "Delivery"
+msgstr "Delivery"
+
+msgid "Search tasks, projects or people…"
+msgstr "Search tasks, projects or people…"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Add"
+msgstr "Add"
+
+msgid "Pending tasks"
+msgstr "Pending tasks"

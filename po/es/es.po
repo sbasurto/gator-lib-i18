@@ -16354,3 +16354,165 @@ msgstr "Eliminar contacto"
 
 msgid "Delete folder"
 msgstr "Eliminar carpeta"
+
+msgid "Switch project"
+msgstr "Cambiar proyecto"
+
+msgid "My profile"
+msgstr "Mi perfil"
+
+msgid "Manage project"
+msgstr "Administrar proyecto"
+
+msgid "Filter timeline"
+msgstr "Filtrar cronograma"
+
+msgid "Go to date"
+msgstr "Ir a una fecha"
+
+msgid "Catalogs"
+msgstr "Catálogos"
+
+msgid "No matches."
+msgstr "Sin coincidencias."
+
+msgid "No overdue tasks."
+msgstr "No hay tareas atrasadas."
+
+msgid "Unscheduled"
+msgstr "Sin programar"
+
+msgid "Without dates"
+msgstr "Sin fechas"
+
+msgid "No phase"
+msgstr "Sin fase"
+
+msgid "Wk."
+msgstr "Sem."
+
+msgid "Quarter"
+msgstr "Trimestre"
+
+msgid "Owner abbr."
+msgstr "Resp."
+
+msgid "Previous period"
+msgstr "Periodo anterior"
+
+msgid "Next period"
+msgstr "Periodo siguiente"
+
+msgid "Days"
+msgstr "Días"
+
+msgid "Weeks"
+msgstr "Semanas"
+
+msgid "Months"
+msgstr "Meses"
+
+msgid "Toggle full screen"
+msgstr "Alternar pantalla completa"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Milestones"
+msgstr "Hitos"
+
+msgid "Overdue"
+msgstr "Atrasadas"
+
+msgid "Clear filters"
+msgstr "Limpiar filtros"
+
+msgid "Tasks and dates"
+msgstr "Tareas y fechas"
+
+msgid "No tasks for this selection."
+msgstr "Sin tareas para esta selección."
+
+msgid "Completed task"
+msgstr "Completada"
+
+msgid "In progress"
+msgstr "En curso"
+
+msgid "Overdue task"
+msgstr "Atrasada"
+
+msgid "Milestone"
+msgstr "Hito"
+
+msgid "Dependency"
+msgstr "Dependencia"
+
+msgid "Phase"
+msgstr "Fase"
+
+msgid "Task or code"
+msgstr "Tarea o código"
+
+msgid "Milestones only"
+msgstr "Solo hitos"
+
+msgid "Unscheduled tasks only"
+msgstr "Solo tareas sin programar"
+
+msgid "Apply filters"
+msgstr "Aplicar filtros"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "More results"
+msgstr "Más resultados"
+
+msgid "Manage team"
+msgstr "Administrar equipo"
+
+msgid "People and access"
+msgstr "Personas y accesos"
+
+msgid "Phases"
+msgstr "Fases"
+
+msgid "Priorities"
+msgstr "Prioridades"
+
+msgid "Statuses"
+msgstr "Estados"
+
+msgid "Work types"
+msgstr "Tipos de trabajo"
+
+msgid "Workflow statuses"
+msgstr "Estados del flujo de trabajo"
+
+msgid "Values shared across projects."
+msgstr "Valores compartidos por los proyectos."
+
+msgid "Assign members and observers by project."
+msgstr "Asigna miembros y observadores por proyecto."
+
+msgid "No assigned projects"
+msgstr "Sin proyectos asignados"
+
+msgid "Open a project to see its timeline, tasks and team."
+msgstr "Abre un proyecto para consultar su cronograma, tareas y equipo."
+
+msgid "Progress, deadlines and tasks that need attention."
+msgstr "Avance, entregas y tareas que requieren atención."
+
+msgid "My tasks"
+msgstr "Mis tareas"
+
+msgid "Delivery"
+msgstr "Entrega"
+
+msgid "Search tasks, projects or people…"
+msgstr "Buscar tareas, proyectos o personas…"
+
+msgid "Pending tasks"
+msgstr "Tareas pendientes"
