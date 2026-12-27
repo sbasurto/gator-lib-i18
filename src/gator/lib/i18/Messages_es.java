@@ -182,6 +182,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[451] = "Peso del retazo 6 (kg)";
     t[452] = "Feature";
     t[453] = new java.lang.String[] { "Caracter\u00edstica", "Caracter\u00edsticas" };
+    t[456] = "Bottom";
+    t[457] = "Inferior";
     t[460] = "tipo_nomina_descripcion";
     t[461] = "Tipo de n\u00f3mina";
     t[466] = "Credit";
@@ -358,6 +360,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[861] = "Costo del producto";
     t[862] = "Transportation Provider";
     t[863] = "Proveedor de Transporte";
+    t[864] = "Search my filters";
+    t[865] = "Buscar en mis filtros";
     t[870] = "Availability";
     t[871] = "Disponibilidad";
     t[872] = "Technical Manual";
@@ -488,12 +492,16 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1179] = "Cerrar Recibo";
     t[1180] = "Check differences in picking process.";
     t[1181] = "Verificar diferencias en surtido.";
+    t[1182] = "Settings";
+    t[1183] = "Configuraci\u00f3n";
     t[1184] = "The provider name could not be empty, please verify! - line(@0)";
     t[1185] = "No puede estar vac\u00edo el nombre del proveedor, \u00a1por favor verifique! - l\u00ednea(@0)";
     t[1188] = "usuario_nombre";
     t[1189] = "Nombre del usuario";
     t[1202] = "Jurisdiction Customs Code";
     t[1203] = "Clave de aduana de circunscripci\u00f3n";
+    t[1206] = "Calendar";
+    t[1207] = "Calendario";
     t[1208] = "cotiza_det_id";
     t[1209] = "ID de la partida de cotizaci\u00f3n";
     t[1210] = "UNAUTHORIZED";
@@ -790,6 +798,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[1927] = "Exportar";
     t[1930] = "Bank Movement";
     t[1931] = new java.lang.String[] { "Movimiento Bancario", "Movimientos Bancarios" };
+    t[1942] = "Column selection";
+    t[1943] = "Columnas visibles";
     t[1954] = "Write or scan customs value";
     t[1955] = "Escanee o escriba el valor aduanal";
     t[1958] = "Confirm Pull Location";
@@ -1124,6 +1134,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2735] = "Detecci\u00f3n de Intrusos";
     t[2740] = "First Name";
     t[2741] = "Nombre";
+    t[2742] = "Mark as read";
+    t[2743] = "Marcar como le\u00eddo";
     t[2744] = "Pick and distribute documents automatically";
     t[2745] = "Surtir y repartir documentos autom\u00e1ticamente";
     t[2746] = "A software tool that allows you to optimize the logistics processes in your warehouse. This tool monitors and make suggestions within the operation of any store, warehouse or distribution center";
@@ -1184,6 +1196,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2859] = "Seleccione si desea repetir el evento";
     t[2864] = "Delivered Pallets";
     t[2865] = "Tarimas Entregadas";
+    t[2868] = "Appearance";
+    t[2869] = "Apariencia";
     t[2870] = "Productivity and Performance of Information Technology";
     t[2871] = "Productividad y Desempe\u00f1o de la Tecnolog\u00eda de la Informaci\u00f3n";
     t[2874] = "Call priority";
@@ -1234,6 +1248,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[2967] = "La ubicaci\u00f3n consolida, es necesario confirmarla, \u00a1por favor verifique!";
     t[2972] = "Destination Extra 3";
     t[2973] = "Dato adicional de destino 3";
+    t[2980] = "Inbox total";
+    t[2981] = "Total en Entrada";
     t[2984] = "Sales Administration";
     t[2985] = "Administraci\u00f3n de Ventas";
     t[2988] = "cantidad_cargada";
@@ -1782,6 +1798,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4275] = "Caducidad";
     t[4276] = "The list of products to pull is too long: @0";
     t[4277] = "La lista de productos a acomodar es muy larga: @0";
+    t[4282] = "Subject keywords";
+    t[4283] = "Palabras del asunto";
     t[4284] = "This invoice has been already processed, please verify!";
     t[4285] = "La factura ya ha sido procesada, \u00a1por favor verifique!";
     t[4286] = "Required";
@@ -1888,10 +1906,14 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4489] = "Objeto de Impuestos";
     t[4492] = "alias";
     t[4493] = "Alias";
+    t[4494] = "User signature";
+    t[4495] = "Firma del usuario";
     t[4496] = "bruto_kg";
     t[4497] = "Peso bruto (kg)";
     t[4500] = "A new way to do software";
     t[4501] = "Una nueva forma de hacer software";
+    t[4502] = "Forward";
+    t[4503] = "Reenviar";
     t[4508] = "Document from Missing";
     t[4509] = "Documento de Faltantes";
     t[4512] = "About Soft Gator";
@@ -1900,6 +1922,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4525] = "Dato adicional 4";
     t[4534] = "proceso";
     t[4535] = "Proceso";
+    t[4536] = "Expand reader";
+    t[4537] = "Ampliar lectura";
     t[4542] = "Current text size (100%)";
     t[4543] = "Actual (100 %)";
     t[4548] = "The inventory was not deleted, please verify!";
@@ -1978,6 +2002,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4679] = "Cambios pendientes de enviar al perfil central";
     t[4680] = "The specified movement '@0' is not valid, please verify!";
     t[4681] = "El movimiento especificado '@0' no es v\u00e1lido, \u00a1por favor verifique!";
+  }
+  static void clinit_part_1 (java.lang.Object[] t) {
     t[4692] = "cliente";
     t[4693] = "Cliente";
     t[4712] = "Progress (%)";
@@ -2002,8 +2028,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4749] = new java.lang.String[] { "Inventario C\u00edclico", "Inventarios C\u00edclicos" };
     t[4752] = "Picking Kind";
     t[4753] = "Tipo de Surtido";
-  }
-  static void clinit_part_1 (java.lang.Object[] t) {
     t[4764] = "Current operational report";
     t[4765] = "Consulta operativa actual";
     t[4766] = "Show Menu";
@@ -2058,6 +2082,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[4867] = "CORRECTO";
     t[4868] = "The product's presentation does not exists, please verify!";
     t[4869] = "La presentaci\u00f3n del producto no existe, \u00a1por favor verifique!";
+    t[4874] = "Upcoming events";
+    t[4875] = "Pr\u00f3ximos eventos";
     t[4878] = "Historical closing balances";
     t[4879] = "Saldos hist\u00f3ricos al cierre";
     t[4880] = "Movement Id";
@@ -2210,6 +2236,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5277] = "Su correo electr\u00f3nico";
     t[5278] = "Telefono";
     t[5279] = "Tel\u00e9fono";
+    t[5284] = "Mark as unread";
+    t[5285] = "Marcar sin leer";
     t[5286] = "Drive key";
     t[5287] = "Clave de la unidad";
     t[5288] = "With Custody";
@@ -2264,6 +2292,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[5421] = "Nombre del pa\u00eds";
     t[5424] = "Last four digits";
     t[5425] = "\u00daltimos 4 d\u00edgitos";
+    t[5430] = "To";
+    t[5431] = "Para";
     t[5432] = "Please capture your last name";
     t[5433] = "Por favor capture su apellido";
     t[5434] = "Cut status";
@@ -2576,6 +2606,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6209] = "Debe llenar el nombre del cliente, \u00a1por favor verifique! - l\u00ednea(@0)";
     t[6212] = "Total Inbounds";
     t[6213] = "Entradas Totales";
+    t[6216] = "Reading";
+    t[6217] = "Lectura";
     t[6218] = "Masculiono\u0004Low";
     t[6219] = "Bajo";
     t[6220] = "End date";
@@ -2606,6 +2638,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6261] = "Enviar a Devoluciones";
     t[6262] = "The inbound document state could not be updated, please verify!";
     t[6263] = "\u00a1El estado del documento de entrada no pudo ser actualizado, por favor verifique!";
+    t[6266] = "Mail \u00b7 Side";
+    t[6267] = "Lateral";
     t[6268] = "The movement does not exist, please verify!";
     t[6269] = "\u00a1El movimiento no existe, por favor verifique!";
     t[6272] = "Manage DHL shippings and tracking numbers.";
@@ -2626,6 +2660,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6295] = "La clave temporal de acceso expir\u00f3. Se enviar\u00e1 una nueva.";
     t[6296] = "The payment way could not be empty, please verify!";
     t[6297] = "La forma de pago no puede estar vac\u00eda, \u00a1por favor verifique!";
+    t[6298] = "Show folders";
+    t[6299] = "Mostrar carpetas";
     t[6300] = "cuenta_rfc";
     t[6301] = "RFC de la cuenta";
     t[6308] = "Femenino\u0004Propoused";
@@ -2828,6 +2864,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6757] = "Gesti\u00f3n de pedidos.";
     t[6758] = "To send to picking a production line must be specified";
     t[6759] = "Para enviar a surtido se debe especificar una l\u00ednea de producci\u00f3n";
+    t[6762] = "Message text";
+    t[6763] = "Texto del mensaje";
     t[6766] = "Kind";
     t[6767] = new java.lang.String[] { "Tipo", "Tipos" };
     t[6768] = "Packing consulting.";
@@ -2838,6 +2876,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[6777] = "Guardar y cerrar";
     t[6782] = "Identify what is received or recorded.";
     t[6783] = "Identifica lo que se recibe o registra.";
+    t[6788] = "No access";
+    t[6789] = "Sin acceso";
     t[6802] = "modificado";
     t[6803] = "Modificado";
     t[6804] = "A location in selected range has a picking, refill or production process, please verify!";
@@ -3468,6 +3508,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[8331] = "Seleccione Archivo(s)";
     t[8334] = "the max allowed";
     t[8335] = "el m\u00e1ximo permitido";
+    t[8346] = "The sender and subject are always visible";
+    t[8347] = "Remitente y asunto siempre visibles";
     t[8348] = "System Administrator Name";
     t[8349] = "Nombre del Administrador del Sistema";
     t[8354] = "Femenino\u0004previous";
@@ -3480,6 +3522,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[8373] = "Lun";
     t[8374] = "Apply Payment";
     t[8375] = "Aplicar Pago";
+    t[8378] = "Select a message to read it here.";
+    t[8379] = "Selecciona un mensaje para leerlo aqu\u00ed.";
     t[8380] = "fecha_vencimiento";
     t[8381] = "Fecha de vencimiento";
     t[8382] = "The receipt of this document has not been started, please verify!";
@@ -3624,6 +3668,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[8765] = "Saldo fiscal";
     t[8782] = "Group Id";
     t[8783] = "ID del grupo";
+    t[8786] = "Message excerpt";
+    t[8787] = "Vista previa del texto";
     t[8792] = "Subject of Report";
     t[8793] = "Asunto del Reporte";
     t[8796] = "cuenta_bancaria_saldo";
@@ -3958,6 +4004,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9575] = "Ingrese el c\u00f3digo que recibi\u00f3 en su correo electr\u00f3nico.";
     t[9578] = "Capture the provider";
     t[9579] = "Capture el proveedor";
+  }
+  static void clinit_part_2 (java.lang.Object[] t) {
     t[9584] = "Assign Responsible";
     t[9585] = "Asignar Responsable";
     t[9590] = "Table Sum";
@@ -4004,8 +4052,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9687] = "ID del pago";
     t[9692] = "New";
     t[9693] = "Nuevo";
-  }
-  static void clinit_part_2 (java.lang.Object[] t) {
     t[9694] = "delegacion";
     t[9695] = "Delegaci\u00f3n";
     t[9700] = "Allow to set Responsible for Support Tickets";
@@ -4104,6 +4150,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[9895] = "Transporte";
     t[9898] = "Account / Warehouse";
     t[9899] = "Cuenta / Bodega";
+    t[9900] = "With attachments";
+    t[9901] = "Con adjuntos";
     t[9906] = "This remarks appears at the top of the quotation.";
     t[9907] = "Estas observaciones aparecen en la parte superior de las cotizaci\u00f3n.";
     t[9912] = "folio";
@@ -4602,6 +4650,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[11077] = "Parcialidades";
     t[11082] = "descuento";
     t[11083] = "Descuento";
+    t[11088] = "Choose an image";
+    t[11089] = "Elegir imagen";
     t[11092] = "Family Id";
     t[11093] = "Id de Familia";
     t[11098] = "New SKU";
@@ -4996,6 +5046,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12043] = "Debe especificar el/los archivo(s) que ser\u00e1n cargados";
     t[12044] = "Success";
     t[12045] = "\u00c9xito";
+    t[12046] = "Starred";
+    t[12047] = "Destacados";
     t[12052] = "Cancel Movement";
     t[12053] = "Cancelar Movimiento";
     t[12058] = "Frequency in days, 0 to unique charge";
@@ -5064,6 +5116,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12187] = "Subtarea de";
     t[12190] = "modelo";
     t[12191] = "Modelo";
+    t[12192] = "View headers";
+    t[12193] = "Ver encabezados";
     t[12194] = "Initial Price";
     t[12195] = "Precio inicial";
     t[12212] = "Line with area";
@@ -5092,6 +5146,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12249] = "No hay proveedor para recibir productos terminados, \u00a1por favor verifique!";
     t[12268] = "empleado_rfc";
     t[12269] = "RFC del empleado";
+    t[12270] = "Create filter";
+    t[12271] = "Nuevo filtro";
     t[12272] = "Hide Index";
     t[12273] = "Ocultar \u00edndice";
     t[12276] = "Approve this access from Gator Mobile.";
@@ -5318,6 +5374,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12857] = "Cantidad Recibida";
     t[12860] = "Team and access";
     t[12861] = "Equipo y accesos";
+    t[12868] = "CC";
+    t[12869] = "CC";
     t[12872] = "cuenta_bancaria_nombre";
     t[12873] = "Nombre de la cuenta bancaria";
     t[12874] = "Mail Id";
@@ -5364,6 +5422,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[12959] = "Calidad";
     t[12960] = "factura_fecha";
     t[12961] = "Fecha de factura";
+    t[12962] = "Reply";
+    t[12963] = "Responder";
     t[12970] = "Item data";
     t[12971] = "Datos de la partida";
     t[12978] = "estado_id_var";
@@ -5586,6 +5646,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[13587] = new java.lang.String[] { "Pol\u00edtica de Privacidad", "Pol\u00edticas de Privasidad" };
     t[13588] = "You cannot request an EMAIL of a report without pages, please verify!";
     t[13589] = "\u00a1No puede solicitar un correo electr\u00f3nico de un reporte sin p\u00e1ginas, por favor verifique!";
+    t[13590] = "Change list size";
+    t[13591] = "Cambiar tama\u00f1o del listado";
     t[13596] = "Report Id";
     t[13597] = "ID del reporte";
     t[13598] = "Picking by Return";
@@ -5944,6 +6006,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14415] = "La ubicaci\u00f3n y la ubicaci\u00f3n confirmada deben de ser iguales";
     t[14418] = "National";
     t[14419] = "Nacional";
+  }
+  static void clinit_part_3 (java.lang.Object[] t) {
     t[14426] = "Search sections";
     t[14427] = "Buscar secciones";
     t[14428] = "For general public the invoice must contains global node, please verify!";
@@ -6006,8 +6070,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[14539] = "Clave, descripci\u00f3n o familia";
     t[14540] = "Credit Days";
     t[14541] = "D\u00edas de Cr\u00e9dito";
-  }
-  static void clinit_part_3 (java.lang.Object[] t) {
     t[14552] = "How many kinds want to add?";
     t[14553] = "\u00bfCu\u00e1ntos tipos desea agregar?";
     t[14556] = "Checkout";
@@ -6238,6 +6300,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15077] = "Seleccionar Calidad";
     t[15078] = "Are you sure, want to finish picking for document(s)";
     t[15079] = "Seguro que desea finalizar el surtido para el/los documento(s)";
+    t[15082] = "The message must match all the fields you fill in.";
+    t[15083] = "El correo debe coincidir con todos los campos que completes.";
     t[15086] = "Check which product is not replicated between warehouses and customers.";
     t[15087] = "Verificar que producto no ha sido replicado.";
     t[15088] = "You can invoice from the software with no additional cost, and comply with mexican laws";
@@ -6436,6 +6500,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[15611] = "S\u00ed el sistema est\u00e1 instalado verifique su configuraci\u00f3n o de clic en el v\u00ednculo para instalar";
     t[15612] = "Specify responsible for production line [@0]";
     t[15613] = "Especifique responsable para la l\u00ednea de producci\u00f3n [@0]";
+    t[15616] = "Signature, appearance and security";
+    t[15617] = "Firma, apariencia y seguridad";
     t[15620] = "Evidences";
     t[15621] = "Evidencias";
     t[15622] = "Current Movement";
@@ -6618,6 +6684,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[16001] = "Precios y diferencias";
     t[16006] = "Master Quantity";
     t[16007] = "Cantidad maestra";
+    t[16010] = "Mailbox rules and activity";
+    t[16011] = "Reglas y actividad del buz\u00f3n";
     t[16014] = "Administra los tipo proceso de entradas.";
     t[16015] = "Administra los tipos de proceso de entradas.";
     t[16016] = "Move section down";
@@ -6698,6 +6766,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[16203] = "Costo de cat\u00e1logo";
     t[16206] = "Send Password";
     t[16207] = "Enviar Contrase\u00f1a";
+    t[16210] = "Move";
+    t[16211] = "Mover";
     t[16212] = "Creation Date";
     t[16213] = "Fecha de Creaci\u00f3n";
     t[16218] = "See Development";
@@ -7194,6 +7264,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17421] = "Cancelaci\u00f3n Manual";
     t[17424] = "cargos";
     t[17425] = "Cargos";
+    t[17432] = "Read only messages";
+    t[17433] = "Solo le\u00eddos";
     t[17436] = "tipo_percepcion_descripcion";
     t[17437] = "Tipo de percepci\u00f3n";
     t[17438] = "Refill Order";
@@ -7338,6 +7410,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17751] = "El saldo de cuentas por cobrar no puedo ser actualizado, \u00a1por favor verifique!";
     t[17760] = "Receive your messages in your inbox easily";
     t[17761] = "Reciba sus mensajes en su correo electr\u00f3nico";
+    t[17762] = "BCC";
+    t[17763] = "CCO";
     t[17764] = "destino_sistema";
     t[17765] = "Sistema";
     t[17766] = "Non-Replicated Product";
@@ -7430,6 +7504,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[17939] = "Inventario f\u00edsico WMS";
     t[17940] = "Warning: you are using the provider name to import a file, it is advisable to use the provider id.";
     t[17941] = "Advertencia: est\u00e1 usando el nombre del proveedor para importar un archivo, es recomendable usar el proveedor id.";
+    t[17944] = "Unread only";
+    t[17945] = "Solo sin leer";
     t[17946] = "tipo_movimiento";
     t[17947] = "Tipo de movimiento";
     t[17950] = "Position Y initial";
@@ -7460,6 +7536,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18031] = "Publicado Por";
     t[18034] = "Receipt Differences";
     t[18035] = "Diferencias Recibo";
+    t[18036] = "Compose";
+    t[18037] = "Redactar";
     t[18038] = "Available";
     t[18039] = "Disponibles";
     t[18042] = "factura_det_um";
@@ -7630,6 +7708,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18429] = "Saltar";
     t[18432] = "operacion";
     t[18433] = "Operaci\u00f3n";
+    t[18434] = "Filter service activity";
+    t[18435] = "Actividad del servicio";
     t[18436] = "movimiento_no";
     t[18437] = "N\u00famero de movimiento";
     t[18440] = "Medium text (110%)";
@@ -7780,12 +7860,16 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18773] = "Instalaci\u00f3n y configuraci\u00f3n avanzada de Asterisk, con conexiones IAX, SIP, PSTN, plan de marcaci\u00f3n, cuartos de conferencias, s\u00edgueme, correo de voz, personalizaci\u00f3n, MOH y men\u00fa de bienvenida";
     t[18774] = "cliente_bodega_id";
     t[18775] = "ID de bodega del cliente";
+    t[18784] = "Name or email";
+    t[18785] = "Nombre o correo";
     t[18788] = "The outbound document must exist, please verify!";
     t[18789] = "Debe de existir el documento de salida, \u00a1por favor verifique!";
     t[18796] = "Final Price";
     t[18797] = "Precio Final";
     t[18816] = "The customer already exist, please verify!";
     t[18817] = "El cliente ya existe, \u00a1por favor verifique!";
+    t[18818] = "Preview";
+    t[18819] = "Vista previa";
     t[18820] = "The serial number(@0) is already in other document(@1), please verify!";
     t[18821] = "La serie(@0) ya se encuentra en otro documento(@1), \u00a1por favor verifique!";
     t[18822] = "SAT's Months catalog management.";
@@ -7806,6 +7890,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18869] = "Documentos";
     t[18870] = "cotiza_det_tipo_producto";
     t[18871] = "Tipo de producto";
+    t[18888] = "Mailbox indicators";
+    t[18889] = "Indicadores del buz\u00f3n";
     t[18890] = "autorizaci\u00f3n";
     t[18891] = "Autorizaci\u00f3n";
     t[18894] = "Last modification";
@@ -7856,6 +7942,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[18977] = "Piezas embarcadas";
     t[18982] = "Query Id";
     t[18983] = "ID de la consulta";
+    t[18990] = "Preferences and controls";
+    t[18991] = "Preferencias y control";
     t[19000] = "The mobile phone number must be a valid phone number.";
     t[19001] = "El n\u00famero celular debe de ser un n\u00famero v\u00e1lido.";
     t[19006] = "The value cannot be lesser than the one specified in @0, please verify!";
@@ -7884,6 +7972,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19061] = "Borrador";
     t[19062] = "Dates not fully scheduled";
     t[19063] = "Sin fechas completas programadas";
+    t[19068] = "The operation could not be completed.";
+    t[19069] = "No fue posible completar la operaci\u00f3n.";
     t[19072] = "Generate Shipping";
     t[19073] = "Generar Env\u00edo";
     t[19074] = "chat (noun)\u0004chat";
@@ -7908,6 +7998,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19113] = "CLABE de la cuenta";
     t[19114] = "Inbound Stock in Transit";
     t[19115] = "Inventario Entrante en Tr\u00e1nsito";
+    t[19122] = "Unread";
+    t[19123] = "Sin leer";
     t[19124] = "Administrative actions available with your current permissions.";
     t[19125] = "Funciones de administraci\u00f3n disponibles con tus permisos actuales.";
     t[19126] = "The box is full please close packing to continue";
@@ -7916,6 +8008,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19129] = "Cuenta Proveedor";
     t[19130] = "The specified corridor for the location does not exists, please verify! - line(@0)";
     t[19131] = "El pasillo especificado para la ubicaci\u00f3n no existe, \u00a1por favor verifique! - l\u00ednea(@0)";
+  }
+  static void clinit_part_4 (java.lang.Object[] t) {
     t[19132] = "fecha_liberacion";
     t[19133] = "Fecha de liberaci\u00f3n";
     t[19142] = "Master Code";
@@ -8008,8 +8102,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19329] = "Descripci\u00f3n 3";
     t[19330] = "DESCRIPCION_4";
     t[19331] = "Descripci\u00f3n 4";
-  }
-  static void clinit_part_4 (java.lang.Object[] t) {
     t[19332] = "DESCRIPCION_5";
     t[19333] = "Descripci\u00f3n 5";
     t[19334] = "DESCRIPCION_6";
@@ -8222,6 +8314,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19821] = "Gesti\u00f3n de tipos de proceso, agregar, cambiar o borrar.";
     t[19826] = "Last Month";
     t[19827] = "Mes Pasado";
+    t[19832] = "Delete rule";
+    t[19833] = "Eliminar regla";
     t[19840] = "Hand Held";
     t[19841] = "Computadora de Mano";
     t[19850] = "Driver Licenses";
@@ -8284,6 +8378,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[19997] = "Pagado";
     t[20000] = "Element Kind";
     t[20001] = "Tipo de Elemento";
+    t[20006] = "User directory";
+    t[20007] = "Directorio de usuarios";
     t[20010] = "Clasification";
     t[20011] = "Clasificaci\u00f3n";
     t[20012] = "Extra 0";
@@ -8314,6 +8410,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[20049] = "Conmutadores en la nube, voz sobre IP, aplicaciones administrativas, facturaci\u00f3n electr\u00f3nica, servidores, entrenamiento profesional en TI, programaci\u00f3n en Java, entre muchas otras cosas m\u00e1s";
     t[20050] = "repartida_ubicacion";
     t[20051] = "Cantidad repartida por ubicaci\u00f3n";
+    t[20054] = "Attachment size";
+    t[20055] = "Tama\u00f1o";
     t[20056] = "Brands";
     t[20057] = "Marcas";
     t[20058] = "Passwords are not equal";
@@ -8476,6 +8574,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[20423] = "\u00a1No fue posible obtener informaci\u00f3n del criterio ABC, por favor verifique!";
     t[20428] = "Both";
     t[20429] = "Ambos";
+    t[20430] = "Search global spam";
+    t[20431] = "Buscar en spam global";
     t[20434] = "Marked rows";
     t[20435] = "renglones marcados";
     t[20436] = "The shipping list could not be shown, please verify!";
@@ -8648,6 +8748,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[20791] = "Costo de Env\u00edo";
     t[20792] = "Check out";
     t[20793] = "Registro de salida";
+    t[20798] = "New folder";
+    t[20799] = "Nueva carpeta";
     t[20800] = "tipo_deduccion_id";
     t[20801] = "ID del tipo de deducci\u00f3n";
     t[20802] = "Quality Ok";
@@ -8746,6 +8848,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21009] = "Nivel de reabasto";
     t[21014] = "Add Table";
     t[21015] = "Agregar tabla";
+    t[21020] = "Add user";
+    t[21021] = "Agregar usuario";
     t[21026] = "Cash received";
     t[21027] = "Efectivo recibido";
     t[21028] = "pool_id";
@@ -8826,6 +8930,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21237] = "podr\u00e1 almacenar y utilizar cierta informaci\u00f3n para mejorar nuestros servicios para usted";
     t[21240] = "Do you want to print label?";
     t[21241] = "\u00bfDesea imprimir etiqueta?";
+    t[21242] = "Hidden";
+    t[21243] = "Oculta";
     t[21248] = "The password must contains at least 2 uppercase letters.";
     t[21249] = "La contrase\u00f1a debe contener al menos 2 letras may\u00fasculas.";
     t[21252] = "tiempo_espera_ms";
@@ -8888,6 +8994,10 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21373] = "Fecha de registro hist\u00f3rico";
     t[21382] = "Origin Due Date";
     t[21383] = "Caducidad Origen";
+    t[21388] = "Drag to resize";
+    t[21389] = "Arrastra para ajustar";
+    t[21392] = "Has access";
+    t[21393] = "Con acceso";
     t[21396] = "Database for Security";
     t[21397] = "Base de datos para Seguridad";
     t[21398] = "Designation";
@@ -8898,6 +9008,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21405] = "S\u00edgueme.";
     t[21406] = "Thu";
     t[21407] = "Jue";
+    t[21410] = "Cancel selection";
+    t[21411] = "Cancelar selecci\u00f3n";
     t[21414] = "Add or Modify Cash Register's Users";
     t[21415] = "Agregar o Modificar Cajeros";
     t[21416] = "inventario";
@@ -8910,6 +9022,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21433] = "Administraci\u00f3n de Mi Perfil";
     t[21438] = "Enterprise formed by a team of professionals with more than 17 years of experience in design, development, implementation and support of information technology solutions, we have satisfied customer base in Mexico and United States";
     t[21439] = "Empresa conformada por un equipo de profesionales especializados con m\u00e1s de 15 a\u00f1os de experiencia en el desarrollo, implantaci\u00f3n, soporte y dise\u00f1o de soluciones de tecnolog\u00eda de la informaci\u00f3n, contamos con una base de clientes satisfechos en M\u00e9xico y Estados Unidos";
+    t[21442] = "Back to mail";
+    t[21443] = "Volver al correo";
     t[21464] = "diferencia";
     t[21465] = "Diferencia";
     t[21466] = "Clear Search";
@@ -9084,6 +9198,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[21953] = new java.lang.String[] { "Falla", "Fallas" };
     t[21958] = "DB to FTP Process";
     t[21959] = "Proceso de BD a FTP";
+    t[21974] = "Search directory";
+    t[21975] = "Buscar en el directorio";
     t[21976] = "Reports management, add, update or delete.";
     t[21977] = "Gesti\u00f3n de reportes, agregar, cambiar o borrar.";
     t[21978] = "Go to page";
@@ -9182,6 +9298,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[22235] = "ID del proceso";
     t[22236] = "Phone";
     t[22237] = new java.lang.String[] { "Tel\u00e9fono", "Tel\u00e9fonos" };
+    t[22242] = "Mail \u00b7 Archived";
+    t[22243] = "Archivados";
     t[22244] = "imagen_id";
     t[22245] = "ID de la imagen";
     t[22248] = "producto_color";
@@ -9220,6 +9338,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[22315] = "Nombre del cajero";
     t[22318] = "Account Temporarily Suspended";
     t[22319] = "Cuenta Temporalmente Suspendida";
+    t[22322] = "Mail \u00b7 From";
+    t[22323] = "Remitente";
     t[22324] = "Location validation fails! - line(@0)";
     t[22325] = "\u00a1Fall\u00f3 la validaci\u00f3n de la ubicaci\u00f3n! - l\u00ednea(@0)";
     t[22330] = "The movement audit could not be registered; the operation was not applied. Please try again.";
@@ -9594,6 +9714,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23203] = "El producto no est\u00e1 confirmado a\u00fan, no puede realizar un ajuste, \u00a1por favor verifique!";
     t[23212] = "Create new SID labels.";
     t[23213] = "Creaci\u00f3n de nuevas etiquetas de SID.";
+    t[23214] = "Preview position";
+    t[23215] = "Posici\u00f3n de la vista previa";
     t[23218] = "The accounts payable balance could not be updated, please try again!";
     t[23219] = "No se actualiz\u00f3 el saldo de cuentas por pagar, \u00a1intente nuevamente!";
     t[23220] = "Verify the stock by inbound document.";
@@ -9654,6 +9776,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23335] = "Gesti\u00f3n de tablas, agregar, actualizar o borrar.";
     t[23340] = "Scrap 2 name";
     t[23341] = "Nombre del retazo 2";
+    t[23344] = "Inbox filters";
+    t[23345] = "Filtros de la bandeja";
     t[23346] = "RF Access";
     t[23347] = "Acceso RF";
     t[23352] = "Name";
@@ -9676,6 +9800,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23399] = "ID del tipo de contrato SAT";
     t[23400] = "producto_costo_envio";
     t[23401] = "Costo de env\u00edo";
+    t[23404] = "Personal folders";
+    t[23405] = "Mis carpetas";
     t[23410] = "This remarks appears at footer.";
     t[23411] = "Estas observaciones aparecen en el pie de p\u00e1gina.";
     t[23412] = "If Due Date column exist must be a valid date, please verify! - line(@0)";
@@ -9710,6 +9836,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23471] = "Devoluci\u00f3n a Proveedor";
     t[23472] = "Report of invoiced sales orders.";
     t[23473] = "Reporte de \u00f3rdenes de venta facturadas.";
+    t[23476] = "Mail filters";
+    t[23477] = "Filtros de correo";
     t[23484] = "licencia_fecha_vencimiento";
     t[23485] = "Vencimiento de la licencia";
     t[23488] = "Alias Count";
@@ -9778,6 +9906,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23671] = "ID del origen del recurso";
     t[23672] = "You could have numbers on 70 countries and 5000 cities in a few minutes.";
     t[23673] = "Puede tener n\u00fameros en 70 pa\u00edses y 5000 ciudades en pocos minutos.";
+    t[23678] = "Junk mail";
+    t[23679] = "Correo no deseado";
     t[23680] = "Soon to Happen";
     t[23681] = "Pronto Suceder\u00e1";
     t[23684] = "Printers management, add, update or delete.";
@@ -9856,6 +9986,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23849] = new java.lang.String[] { "Tipo de Proceso", "Tipos de Proceso" };
     t[23856] = "Location Corridor";
     t[23857] = "Ubicaci\u00f3n Pasillo";
+    t[23860] = "Mail \u00b7 Paused";
+    t[23861] = "Pausada";
     t[23862] = "Tables";
     t[23863] = "Tablas";
     t[23864] = "CFDI's version";
@@ -9878,6 +10010,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[23891] = "Contrase\u00f1a de base de datos";
     t[23892] = "Close Box";
     t[23893] = "Cerrar Caja";
+  }
+  static void clinit_part_5 (java.lang.Object[] t) {
     t[23900] = "Requisitions management.";
     t[23901] = "Gesti\u00f3n de Pedidos.";
     t[23916] = "Destination Lot";
@@ -9912,6 +10046,8 @@ public class Messages_es extends java.util.ResourceBundle {
     t[24011] = "Guarda los cambios del documento antes de cerrar.";
     t[24012] = "etiqueta_tipo";
     t[24013] = "Tipo de etiqueta";
+    t[24014] = "Select all";
+    t[24015] = "Seleccionar todos";
     t[24018] = "Soft Gator Support Team";
     t[24019] = "Equipo de soporte de Soft Gator";
     t[24020] = "capacidad";
@@ -10010,8 +10146,6 @@ public class Messages_es extends java.util.ResourceBundle {
     t[24261] = "Escriba o escanee el SKU";
     t[24266] = "Conteo Det Det Id";
     t[24267] = "ID del subdetalle del conteo";
-  }
-  static void clinit_part_5 (java.lang.Object[] t) {
     t[24268] = "destino_fecha_creacion";
     t[24269] = "Fecha de creaci\u00f3n";
     t[24270] = "You cannot close the SID when there is product to pick , please verify!";

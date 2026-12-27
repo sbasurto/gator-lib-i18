@@ -30,6 +30,10 @@ public class Messages_en extends java.util.ResourceBundle {
     t[73] = "Members and access";
     t[74] = "Customs agent";
     t[75] = "Customs agent";
+    t[76] = "BCC";
+    t[77] = "BCC";
+    t[82] = "With attachments";
+    t[83] = "With attachments";
     t[84] = "constante_valor";
     t[85] = "Constant value";
     t[90] = "Clave del pedimento de salida";
@@ -44,6 +48,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[117] = "Customer contact";
     t[132] = "This screen has no linked lists yet.";
     t[133] = "This screen has no linked lists yet.";
+    t[136] = "The message must match all the fields you fill in.";
+    t[137] = "The message must match all the fields you fill in.";
     t[138] = "icono";
     t[139] = "Icon";
     t[142] = "pedida,";
@@ -88,6 +94,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[223] = "Job risk ID";
     t[232] = "cantidad_producida";
     t[233] = "Produced quantity";
+    t[240] = "The operation could not be completed.";
+    t[241] = "The operation could not be completed.";
     t[242] = "General Data";
     t[243] = "General Data";
     t[246] = "temporada";
@@ -160,6 +168,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[381] = "WMS production";
     t[390] = "Cutting";
     t[391] = "Cutting";
+    t[392] = "Forward";
+    t[393] = "Forward";
     t[394] = "colonia_id";
     t[395] = "Neighborhood ID";
     t[396] = "Horas Extras";
@@ -252,6 +262,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[593] = "SAT other payments ID";
     t[600] = "M\u00e9todo de c\u00e1lculo del precio";
     t[601] = "Price calculation method";
+    t[602] = "User signature";
+    t[603] = "User signature";
     t[608] = "cant_asignada";
     t[609] = "Allocated quantity";
     t[612] = "Saving";
@@ -268,6 +280,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[633] = "Country";
     t[642] = "fraccion_arancelaria";
     t[643] = "Tariff code";
+    t[648] = "Unread";
+    t[649] = "Unread";
     t[652] = "Order outbound weight (kg)";
     t[653] = "Order outbound weight (kg)";
     t[656] = "banco_sat_nombre";
@@ -322,6 +336,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[779] = "Shipping date";
     t[780] = "Create cut order";
     t[781] = "Create cut order";
+    t[784] = "Read only messages";
+    t[785] = "Read only messages";
     t[792] = "componente_sku";
     t[793] = "Component SKU";
     t[798] = "Retirar";
@@ -434,6 +450,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1031] = "ZZMy Profile";
     t[1044] = "tipo_grupo_nombre";
     t[1045] = "Group type name";
+    t[1046] = "Personal folders";
+    t[1047] = "Personal folders";
     t[1050] = "Justification and remarks";
     t[1051] = "Justification and remarks";
     t[1052] = "The access request was rejected from Gator Mobile.";
@@ -458,6 +476,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1095] = "Record payment";
     t[1096] = "Archivo de evidencia";
     t[1097] = "Evidence file";
+    t[1100] = "Column selection";
+    t[1101] = "Column selection";
     t[1102] = "Allows for the authorization of purchases.";
     t[1103] = "Allows for the authorization of purchases.";
     t[1104] = "proyecto_id";
@@ -592,6 +612,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1361] = "Agent CURP";
     t[1366] = "Ordena por";
     t[1367] = "Sort by";
+    t[1372] = "Preview position";
+    t[1373] = "Preview position";
     t[1378] = "Use outstanding balance";
     t[1379] = "Use outstanding balance";
     t[1382] = "RFC del importador";
@@ -634,6 +656,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1451] = "Credit must cover the full outstanding invoice balance.";
     t[1454] = "Weight of cut pieces (kg)";
     t[1455] = "Weight of cut pieces (kg)";
+    t[1462] = "Mail \u00b7 Archived";
+    t[1463] = "Archived";
     t[1466] = "Fabric Roll Control";
     t[1467] = "Fabric Roll Control";
     t[1484] = "Go to page";
@@ -762,6 +786,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1729] = "Camera";
     t[1730] = "Aqui";
     t[1731] = "Here";
+    t[1732] = "Search directory";
+    t[1733] = "Search directory";
     t[1736] = "RF field";
     t[1737] = "RF field";
     t[1740] = "Change currency in the authorized invoice detail before reviewing, then refresh the catalog.";
@@ -876,6 +902,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[1947] = "SAT's Tax catalog management.";
     t[1952] = "captura_master";
     t[1953] = "Main entry";
+    t[1954] = "New folder";
+    t[1955] = "New folder";
     t[1956] = "max_cantidad";
     t[1957] = "Maximum quantity";
     t[1960] = "max_caducidad";
@@ -944,6 +972,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2107] = "Stage";
     t[2110] = "estado_id_var";
     t[2111] = "Variable status";
+    t[2112] = "Starred";
+    t[2113] = "Starred";
     t[2126] = "Available";
     t[2127] = "Available";
     t[2130] = "Observer";
@@ -980,6 +1010,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2199] = "File column";
     t[2200] = "mail_host";
     t[2201] = "Mail server";
+    t[2204] = "Mail filters";
+    t[2205] = "Mail filters";
     t[2206] = "edo_calidad_origen";
     t[2207] = "Source quality";
     t[2214] = "cuenta_id";
@@ -1118,6 +1150,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2595] = "VAT";
     t[2600] = "Item";
     t[2601] = "Item";
+    t[2608] = "Security";
+    t[2609] = "Security";
     t[2614] = "Sales Details";
     t[2615] = "Sales Details";
     t[2622] = "Proveedor";
@@ -1154,6 +1188,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2679] = "The destination already contains this group";
     t[2686] = "unidad_presentacion";
     t[2687] = "Presentation unit";
+    t[2696] = "Filter service activity";
+    t[2697] = "Filter service activity";
     t[2698] = "record chooser\u0004Maximize";
     t[2699] = "Maximize";
     t[2702] = "Payments / allocations";
@@ -1200,6 +1236,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2799] = "Delete section";
     t[2802] = "Moneda ISO 4217";
     t[2803] = "ISO 4217 currency";
+    t[2810] = "Drag to resize";
+    t[2811] = "Drag to resize";
     t[2818] = "Clonar";
     t[2819] = "Clone";
     t[2822] = "ubicacion_dst";
@@ -1244,12 +1282,18 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2919] = "Progress (%)";
     t[2936] = "RF receipt field configuration is incomplete or invalid";
     t[2937] = "RF receipt field configuration is incomplete or invalid";
+    t[2938] = "Settings";
+    t[2939] = "Settings";
     t[2946] = "minutos_por_lote";
     t[2947] = "Minutes per lot";
     t[2948] = "CRM";
     t[2949] = "CRM";
+    t[2952] = "Inbox filters";
+    t[2953] = "Inbox filters";
     t[2954] = "Save changes";
     t[2955] = "Save changes";
+    t[2956] = "Show folders";
+    t[2957] = "Show folders";
     t[2964] = "cliente_clasificacion_n";
     t[2965] = "Classification level";
     t[2968] = "Estado y seguimiento";
@@ -1262,6 +1306,10 @@ public class Messages_en extends java.util.ResourceBundle {
     t[2987] = "Confirmed quantity";
     t[2988] = "record chooser\u0004Choose Customer";
     t[2989] = "Choose Customer";
+    t[2992] = "Delete rule";
+    t[2993] = "Delete rule";
+    t[2994] = "Move";
+    t[2995] = "Move";
     t[3004] = "record chooser\u0004Choose";
     t[3005] = "Choose";
     t[3006] = "grupo_dia_tipo";
@@ -1524,6 +1572,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3635] = "Selling price per package";
     t[3638] = "neto_kg";
     t[3639] = "Net weight (kg)";
+    t[3652] = "Message text";
+    t[3653] = "Message text";
     t[3660] = "query_contenido";
     t[3661] = "Query text";
     t[3668] = "Loading document items";
@@ -1574,6 +1624,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3763] = "Fabric";
     t[3764] = "creado";
     t[3765] = "Created";
+    t[3766] = "Signature, appearance and security";
+    t[3767] = "Signature, appearance and security";
     t[3768] = "Cash transactions.";
     t[3769] = "Cash transactions.";
     t[3776] = "Compare with canonical";
@@ -1654,6 +1706,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[3957] = "Product type";
     t[3974] = "Previous payments";
     t[3975] = "Previous payments";
+    t[3984] = "Change list size";
+    t[3985] = "Change list size";
     t[3986] = "Update canonical";
     t[3987] = "Update canonical";
     t[3992] = "placa";
@@ -1684,6 +1738,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4073] = "Concept";
     t[4076] = "tipo_jornada_descripcion";
     t[4077] = "Work shift type";
+    t[4078] = "Choose an image";
+    t[4079] = "Choose an image";
     t[4086] = "Determinaci\u00f3n de contribuciones origen";
     t[4087] = "Original duty and tax assessment";
     t[4094] = "lote";
@@ -1704,6 +1760,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4123] = "Re-entered";
     t[4126] = "Annual";
     t[4127] = "Annual";
+    t[4128] = "Upcoming events";
+    t[4129] = "Upcoming events";
     t[4136] = "Impuesto";
     t[4137] = "Tax";
     t[4138] = "Sending to supplier";
@@ -1772,6 +1830,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4285] = "Credit days";
     t[4286] = "operador_id";
     t[4287] = "Operator ID";
+    t[4288] = "CC";
+    t[4289] = "CC";
     t[4292] = "usuario_nombre";
     t[4293] = "User name";
     t[4300] = "Due this week";
@@ -1786,6 +1846,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4327] = "Validate withdrawal";
     t[4332] = "edo_cal";
     t[4333] = "Quality status";
+    t[4334] = "Junk mail";
+    t[4335] = "Junk mail";
     t[4338] = "SAT's Tax object catalog management.";
     t[4339] = "SAT's Tax object catalog management.";
     t[4340] = "Open native invoice detail";
@@ -1854,6 +1916,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4457] = "Components";
     t[4458] = "producto_um_sat";
     t[4459] = "SAT unit code";
+    t[4462] = "Select all";
+    t[4463] = "Select all";
     t[4470] = "columna_nombre";
     t[4471] = "Column name";
     t[4472] = "Review the details before applying the payment.";
@@ -1938,6 +2002,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4669] = "Price increase over cost (price groups only) (%)";
     t[4680] = "Pending payment authorization";
     t[4681] = "Pending payment authorization";
+  }
+  static void clinit_part_1 (java.lang.String[] t) {
     t[4688] = "vencimiento";
     t[4689] = "Due date";
     t[4690] = "Allow to manage order totally";
@@ -1946,6 +2012,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4699] = "Token (leave blank to keep current)";
     t[4700] = "deposito";
     t[4701] = "Deposit";
+    t[4702] = "Mail \u00b7 From";
+    t[4703] = "From";
     t[4704] = "No unique canonical version is available for this screen.";
     t[4705] = "No unique canonical version is available for this screen.";
     t[4710] = "View tax details";
@@ -2002,8 +2070,6 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4829] = "Price Type";
     t[4830] = "Currencies";
     t[4831] = "Currencies";
-  }
-  static void clinit_part_1 (java.lang.String[] t) {
     t[4844] = "salida_enc_id";
     t[4845] = "Shipment ID";
     t[4848] = "SAT's Kind of voucher catalog management.";
@@ -2044,6 +2110,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[4917] = "Missing date";
     t[4920] = "Data sections";
     t[4921] = "Data sections";
+    t[4928] = "Add user";
+    t[4929] = "Add user";
     t[4934] = "Tolerance (kg)";
     t[4935] = "Tolerance (kg)";
     t[4936] = "precio_catalogo";
@@ -2190,10 +2258,14 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5231] = "Payment form ID";
     t[5234] = "Post comment";
     t[5235] = "Post comment";
+    t[5242] = "Reading";
+    t[5243] = "Reading";
     t[5244] = "fecha_asignado";
     t[5245] = "Assignment date";
     t[5252] = "D\u00edas Vencidos";
     t[5253] = "Days overdue";
+    t[5258] = "Back to mail";
+    t[5259] = "Back to mail";
     t[5264] = "tipo_nomina_descripcion";
     t[5265] = "Payroll type";
     t[5274] = "Value";
@@ -2250,6 +2322,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5425] = "Unit of measure";
     t[5426] = "Refresh catalog";
     t[5427] = "Refresh catalog";
+    t[5430] = "To";
+    t[5431] = "To";
     t[5434] = "Tipo Nomina SAT Id";
     t[5435] = "SAT payroll type ID";
     t[5436] = "Your personal information.";
@@ -2276,6 +2350,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5501] = "Authorized unit";
     t[5502] = "SAT's Tax regime catalog management.";
     t[5503] = "SAT's Tax regime catalog management.";
+    t[5504] = "Preferences and controls";
+    t[5505] = "Preferences and controls";
     t[5506] = "producto_costo_envio";
     t[5507] = "Shipping cost";
     t[5508] = "css_id";
@@ -2298,6 +2374,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5545] = "Provider and references";
     t[5554] = "monto_aplicado";
     t[5555] = "Applied amount";
+    t[5558] = "Appearance";
+    t[5559] = "Appearance";
     t[5562] = "Cuenta destino";
     t[5563] = "Destination account";
     t[5564] = "criterio_abc_id";
@@ -2312,6 +2390,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[5587] = "Cause";
     t[5588] = "Pruchase management.";
     t[5589] = "Pruchase management.";
+    t[5592] = "Reply";
+    t[5593] = "Reply";
     t[5598] = "pago_forma_pago";
     t[5599] = "Payment form";
     t[5602] = "criterio_abc_nombre";
@@ -2522,6 +2602,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[6101] = "Ordered quantity";
     t[6106] = "et_surt";
     t[6107] = "Picking label";
+    t[6108] = "Bottom";
+    t[6109] = "Bottom";
     t[6110] = "Folio";
     t[6111] = "Reference number";
     t[6112] = "destino_zona";
@@ -2720,6 +2802,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[6593] = "Percentages";
     t[6596] = "Its field groups, fields, buttons and rules will also be removed from the draft.";
     t[6597] = "Its field groups, fields, buttons and rules will also be removed from the draft.";
+    t[6598] = "No access";
+    t[6599] = "No access";
     t[6602] = "consolida";
     t[6603] = "Consolidate";
     t[6616] = "Medium text (110%)";
@@ -2764,6 +2848,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[6697] = "Weight (kg)";
     t[6702] = "equipo_id";
     t[6703] = "Equipment ID";
+    t[6704] = "Hidden";
+    t[6705] = "Hidden";
     t[6710] = "Apply";
     t[6711] = "Apply";
     t[6714] = "Nombre de Jornada";
@@ -2882,6 +2968,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[6981] = "Add roll to cut order";
     t[6982] = "tarifa";
     t[6983] = "Rate";
+    t[6986] = "Mark as read";
+    t[6987] = "Mark as read";
     t[6990] = "cantidad_reingresada";
     t[6991] = "Restocked quantity";
     t[6996] = "query_tabla_fecha";
@@ -2902,6 +2990,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7041] = "Process ID";
     t[7044] = "Request {id} registered for local review. Check its status under Compare with canonical.";
     t[7045] = "Request {id} registered for local review. Check its status under Compare with canonical.";
+    t[7048] = "Mailbox rules and activity";
+    t[7049] = "Mailbox rules and activity";
     t[7050] = "rollo_id";
     t[7051] = "Roll ID";
     t[7066] = "Extra information";
@@ -2910,6 +3000,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7071] = "Customer ID";
     t[7080] = "conteo_enc_id";
     t[7081] = "Count ID";
+    t[7082] = "Has access";
+    t[7083] = "Has access";
     t[7084] = "menu_nombre";
     t[7085] = "Menu name";
     t[7086] = "of";
@@ -3004,6 +3096,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7305] = "Select an available list.";
     t[7306] = "Void this fabric roll?";
     t[7307] = "Void this fabric roll?";
+    t[7312] = "Name or email";
+    t[7313] = "Name or email";
     t[7314] = "Could not load indicator";
     t[7315] = "Could not load indicator";
     t[7324] = "cedula_id";
@@ -3068,12 +3162,16 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7461] = "Account CLABE";
     t[7464] = "menu_id";
     t[7465] = "Menu ID";
+    t[7466] = "The sender and subject are always visible";
+    t[7467] = "The sender and subject are always visible";
     t[7472] = "grupo";
     t[7473] = "Group";
     t[7482] = "Descripcion";
     t[7483] = "Description";
     t[7484] = "Project administrator";
     t[7485] = "Project administrator";
+    t[7486] = "Message excerpt";
+    t[7487] = "Message excerpt";
     t[7490] = "M\u00e9todo de determinaci\u00f3n";
     t[7491] = "Assessment method";
     t[7496] = "All Sections";
@@ -3082,6 +3180,10 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7503] = "Products";
     t[7508] = "ubicaciones";
     t[7509] = "Locations";
+    t[7514] = "User directory";
+    t[7515] = "User directory";
+    t[7524] = "Mail \u00b7 Paused";
+    t[7525] = "Paused";
     t[7530] = "max_ppeso";
     t[7531] = "Maximum weight";
     t[7532] = "Patente";
@@ -3100,6 +3202,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7573] = "Inventory ID";
     t[7574] = "Resultado de prueba";
     t[7575] = "Test result";
+    t[7576] = "Attachment size";
+    t[7577] = "Attachment size";
     t[7584] = "Amounts and taxes";
     t[7585] = "Amounts and taxes";
     t[7586] = "Allow to set accept solutions even if is not the ticket owner.";
@@ -3136,6 +3240,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7649] = "Cashier name";
     t[7652] = "Inventario fiscal";
     t[7653] = "Bonded inventory";
+    t[7654] = "Mail \u00b7 Side";
+    t[7655] = "Side";
     t[7656] = "periodo_dias";
     t[7657] = "Period (days)";
     t[7660] = "Data";
@@ -3164,10 +3270,16 @@ public class Messages_en extends java.util.ResourceBundle {
     t[7723] = "Pagination";
     t[7728] = "Accumulated";
     t[7729] = "Accumulated";
+    t[7736] = "View headers";
+    t[7737] = "View headers";
+    t[7740] = "Subject keywords";
+    t[7741] = "Subject keywords";
     t[7744] = "Maximize";
     t[7745] = "Maximize";
     t[7746] = "Autom\u00e1tico";
     t[7747] = "Automatic";
+    t[7750] = "Search my filters";
+    t[7751] = "Search my filters";
     t[7758] = "grupo_color";
     t[7759] = "Group color";
     t[7764] = "inv_final";
@@ -3474,6 +3586,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8405] = "Tax certificate PDF";
     t[8420] = "Equivalente de inventario";
     t[8421] = "Inventory equivalent";
+    t[8422] = "Mailbox indicators";
+    t[8423] = "Mailbox indicators";
     t[8424] = "Inicio";
     t[8425] = "Start";
     t[8432] = "estado_descripcion";
@@ -3498,6 +3612,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8461] = "Inventory status";
     t[8468] = "tarea_titulo";
     t[8469] = "Task title";
+    t[8474] = "Select a message to read it here.";
+    t[8475] = "Select a message to read it here.";
     t[8478] = "Historical data";
     t[8479] = "Historical data";
     t[8480] = "Periodicity and export";
@@ -3564,6 +3680,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8589] = "Type";
     t[8590] = "Label folio";
     t[8591] = "Label folio";
+    t[8598] = "Create filter";
+    t[8599] = "Create filter";
     t[8600] = "Project";
     t[8601] = "Project";
     t[8602] = "tipo_localidad_nombre";
@@ -3642,6 +3760,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8775] = "Select invoices and adjust amounts for partial payments.";
     t[8776] = "Prioridad en la ruta";
     t[8777] = "Route priority";
+    t[8778] = "Compose";
+    t[8779] = "Compose";
     t[8780] = "Search the index";
     t[8781] = "Search the index";
     t[8784] = "Restore canonical";
@@ -3660,6 +3780,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8813] = "Execution";
     t[8814] = "importe_precio";
     t[8815] = "Sales amount";
+    t[8818] = "Cancel selection";
+    t[8819] = "Cancel selection";
     t[8820] = "Add section";
     t[8821] = "Add section";
     t[8824] = "Estatus";
@@ -3712,6 +3834,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[8925] = "Remove access";
     t[8934] = "Permite ingresar un segundo lote en un documento de recibo.";
     t[8935] = "Allow entering a second lot in a receipt document.";
+    t[8940] = "Search global spam";
+    t[8941] = "Search global spam";
     t[8946] = "cotiza_det_cant_cargada";
     t[8947] = "Loaded quantity";
     t[8950] = "Sobreescribir Cuenta";
@@ -3804,6 +3928,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9171] = "Tax ID (RFC)";
     t[9174] = "Use an existing movement with available balance.";
     t[9175] = "Use an existing movement with available balance.";
+    t[9176] = "Inbox total";
+    t[9177] = "Inbox total";
     t[9178] = "For your security, sign in again to continue.";
     t[9179] = "For your security, sign in again to continue.";
     t[9180] = "proceso_id";
@@ -3824,10 +3950,14 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9219] = "Number of components";
     t[9222] = "licencia_tipo";
     t[9223] = "License type";
+    t[9232] = "Preview";
+    t[9233] = "Preview";
     t[9234] = "materia_prima_sku";
     t[9235] = "Raw material SKU";
     t[9240] = "nombre_real";
     t[9241] = "Real name";
+    t[9242] = "Calendar";
+    t[9243] = "Calendar";
     t[9244] = "Sales Detail";
     t[9245] = "Sales Detail";
     t[9246] = "Presentaci\u00f3n de venta";
@@ -3874,6 +4004,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9327] = "Supplier Cost";
     t[9332] = "Archived";
     t[9333] = "Archived";
+  }
+  static void clinit_part_2 (java.lang.String[] t) {
     t[9334] = "State";
     t[9335] = "State";
     t[9340] = "Pa\u00eds SAT Id";
@@ -3948,6 +4080,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9501] = "Start another operation";
     t[9510] = "Amount to apply";
     t[9511] = "Amount to apply";
+    t[9512] = "Unread only";
+    t[9513] = "Unread only";
     t[9520] = "Scan or type the value";
     t[9521] = "Scan or type the value";
     t[9528] = "Scrap 1 name";
@@ -4004,8 +4138,6 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9641] = "Active";
     t[9642] = "Confirm payment";
     t[9643] = "Confirm payment";
-  }
-  static void clinit_part_2 (java.lang.String[] t) {
     t[9646] = "Nombre del Vendedor";
     t[9647] = "Salesperson name";
     t[9648] = "ubicacion_desc";
@@ -4114,6 +4246,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[9875] = "Calculate BOM cost";
     t[9880] = "Tables";
     t[9881] = "Tables";
+    t[9884] = "Mark as unread";
+    t[9885] = "Mark as unread";
     t[9896] = "precio_fin";
     t[9897] = "Final price";
     t[9898] = "conversion_um";
@@ -4352,6 +4486,8 @@ public class Messages_en extends java.util.ResourceBundle {
     t[10389] = "Timeout (ms)";
     t[10390] = "Capacity and dimensions";
     t[10391] = "Capacity and dimensions";
+    t[10396] = "Expand reader";
+    t[10397] = "Expand reader";
     t[10400] = "Arribos";
     t[10401] = "Arrivals";
     t[10402] = "Yes on receipt";

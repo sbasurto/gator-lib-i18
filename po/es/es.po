@@ -16120,3 +16120,204 @@ msgstr "Importe total"
 
 msgid "Unavailable at source"
 msgstr "No disponible en el origen"
+
+msgid "Preferences and controls"
+msgstr "Preferencias y control"
+
+msgid "Mailbox rules and activity"
+msgstr "Reglas y actividad del buzón"
+
+msgid "Signature, appearance and security"
+msgstr "Firma, apariencia y seguridad"
+
+msgid "User directory"
+msgstr "Directorio de usuarios"
+
+msgid "Mail filters"
+msgstr "Filtros de correo"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Column selection"
+msgstr "Columnas visibles"
+
+msgid "Inbox total"
+msgstr "Total en Entrada"
+
+msgid "Unread"
+msgstr "Sin leer"
+
+msgid "Upcoming events"
+msgstr "Próximos eventos"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Hidden"
+msgstr "Oculta"
+
+msgid "Mail · Side"
+msgstr "Lateral"
+
+msgid "Bottom"
+msgstr "Inferior"
+
+msgid "Back to mail"
+msgstr "Volver al correo"
+
+msgid "Compose"
+msgstr "Redactar"
+
+msgid "Show folders"
+msgstr "Mostrar carpetas"
+
+msgid "New folder"
+msgstr "Nueva carpeta"
+
+msgid "Starred"
+msgstr "Destacados"
+
+msgid "Mail · Archived"
+msgstr "Archivados"
+
+msgid "Junk mail"
+msgstr "Correo no deseado"
+
+msgid "Attachment size"
+msgstr "Tamaño"
+
+msgid "Mail · From"
+msgstr "Remitente"
+
+msgid "To"
+msgstr "Para"
+
+msgid "Choose an image"
+msgstr "Elegir imagen"
+
+msgid "Appearance"
+msgstr "Apariencia"
+
+msgid "User signature"
+msgstr "Firma del usuario"
+
+msgid "Create filter"
+msgstr "Nuevo filtro"
+
+msgid "Add user"
+msgstr "Agregar usuario"
+
+msgid "Reading"
+msgstr "Lectura"
+
+msgid "Unread only"
+msgstr "Solo sin leer"
+
+msgid "Read only messages"
+msgstr "Solo leídos"
+
+msgid "With attachments"
+msgstr "Con adjuntos"
+
+msgid "Message excerpt"
+msgstr "Vista previa del texto"
+
+msgid "Move"
+msgstr "Mover"
+
+msgid "Mark as unread"
+msgstr "Marcar sin leer"
+
+msgid "Expand reader"
+msgstr "Ampliar lectura"
+
+msgid "Change list size"
+msgstr "Cambiar tamaño del listado"
+
+msgid "Inbox filters"
+msgstr "Filtros de la bandeja"
+
+msgid "Reply"
+msgstr "Responder"
+
+msgid "Forward"
+msgstr "Reenviar"
+
+msgid "Search directory"
+msgstr "Buscar en el directorio"
+
+msgid "Search my filters"
+msgstr "Buscar en mis filtros"
+
+msgid "Search global spam"
+msgstr "Buscar en spam global"
+
+msgid "Mail · Paused"
+msgstr "Pausada"
+
+msgid "Has access"
+msgstr "Con acceso"
+
+msgid "No access"
+msgstr "Sin acceso"
+
+msgid "Delete rule"
+msgstr "Eliminar regla"
+
+msgid "Cancel selection"
+msgstr "Cancelar selección"
+
+msgid "Filter service activity"
+msgstr "Actividad del servicio"
+
+msgid "View headers"
+msgstr "Ver encabezados"
+
+msgid "Select a message to read it here."
+msgstr "Selecciona un mensaje para leerlo aquí."
+
+msgid "The sender and subject are always visible"
+msgstr "Remitente y asunto siempre visibles"
+
+msgid "The operation could not be completed."
+msgstr "No fue posible completar la operación."
+
+msgid "Select all"
+msgstr "Seleccionar todos"
+
+msgid "Drag to resize"
+msgstr "Arrastra para ajustar"
+
+msgid "Calendar"
+msgstr "Calendario"
+
+msgid "Personal folders"
+msgstr "Mis carpetas"
+
+msgid "Preview position"
+msgstr "Posición de la vista previa"
+
+msgid "Mailbox indicators"
+msgstr "Indicadores del buzón"
+
+msgid "Mark as read"
+msgstr "Marcar como leído"
+
+msgid "CC"
+msgstr "CC"
+
+msgid "BCC"
+msgstr "CCO"
+
+msgid "Name or email"
+msgstr "Nombre o correo"
+
+msgid "Subject keywords"
+msgstr "Palabras del asunto"
+
+msgid "Message text"
+msgstr "Texto del mensaje"
+
+msgid "The message must match all the fields you fill in."
+msgstr "El correo debe coincidir con todos los campos que completes."

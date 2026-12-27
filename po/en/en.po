@@ -7372,3 +7372,207 @@ msgstr "Invoice ID"
 
 msgid "importe_total"
 msgstr "Total amount"
+
+msgid "Preferences and controls"
+msgstr "Preferences and controls"
+
+msgid "Mailbox rules and activity"
+msgstr "Mailbox rules and activity"
+
+msgid "Signature, appearance and security"
+msgstr "Signature, appearance and security"
+
+msgid "User directory"
+msgstr "User directory"
+
+msgid "Mail filters"
+msgstr "Mail filters"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Column selection"
+msgstr "Column selection"
+
+msgid "Inbox total"
+msgstr "Inbox total"
+
+msgid "Unread"
+msgstr "Unread"
+
+msgid "Upcoming events"
+msgstr "Upcoming events"
+
+msgid "Preview"
+msgstr "Preview"
+
+msgid "Hidden"
+msgstr "Hidden"
+
+msgid "Mail · Side"
+msgstr "Side"
+
+msgid "Bottom"
+msgstr "Bottom"
+
+msgid "Back to mail"
+msgstr "Back to mail"
+
+msgid "Compose"
+msgstr "Compose"
+
+msgid "Show folders"
+msgstr "Show folders"
+
+msgid "New folder"
+msgstr "New folder"
+
+msgid "Starred"
+msgstr "Starred"
+
+msgid "Mail · Archived"
+msgstr "Archived"
+
+msgid "Junk mail"
+msgstr "Junk mail"
+
+msgid "Attachment size"
+msgstr "Attachment size"
+
+msgid "Mail · From"
+msgstr "From"
+
+msgid "To"
+msgstr "To"
+
+msgid "Choose an image"
+msgstr "Choose an image"
+
+msgid "Appearance"
+msgstr "Appearance"
+
+msgid "User signature"
+msgstr "User signature"
+
+msgid "Security"
+msgstr "Security"
+
+msgid "Create filter"
+msgstr "Create filter"
+
+msgid "Add user"
+msgstr "Add user"
+
+msgid "Reading"
+msgstr "Reading"
+
+msgid "Unread only"
+msgstr "Unread only"
+
+msgid "Read only messages"
+msgstr "Read only messages"
+
+msgid "With attachments"
+msgstr "With attachments"
+
+msgid "Message excerpt"
+msgstr "Message excerpt"
+
+msgid "Move"
+msgstr "Move"
+
+msgid "Mark as unread"
+msgstr "Mark as unread"
+
+msgid "Expand reader"
+msgstr "Expand reader"
+
+msgid "Change list size"
+msgstr "Change list size"
+
+msgid "Inbox filters"
+msgstr "Inbox filters"
+
+msgid "Reply"
+msgstr "Reply"
+
+msgid "Forward"
+msgstr "Forward"
+
+msgid "Search directory"
+msgstr "Search directory"
+
+msgid "Search my filters"
+msgstr "Search my filters"
+
+msgid "Search global spam"
+msgstr "Search global spam"
+
+msgid "Mail · Paused"
+msgstr "Paused"
+
+msgid "Has access"
+msgstr "Has access"
+
+msgid "No access"
+msgstr "No access"
+
+msgid "Delete rule"
+msgstr "Delete rule"
+
+msgid "Cancel selection"
+msgstr "Cancel selection"
+
+msgid "Filter service activity"
+msgstr "Filter service activity"
+
+msgid "View headers"
+msgstr "View headers"
+
+msgid "Select a message to read it here."
+msgstr "Select a message to read it here."
+
+msgid "The sender and subject are always visible"
+msgstr "The sender and subject are always visible"
+
+msgid "The operation could not be completed."
+msgstr "The operation could not be completed."
+
+msgid "Select all"
+msgstr "Select all"
+
+msgid "Drag to resize"
+msgstr "Drag to resize"
+
+msgid "Calendar"
+msgstr "Calendar"
+
+msgid "Personal folders"
+msgstr "Personal folders"
+
+msgid "Preview position"
+msgstr "Preview position"
+
+msgid "Mailbox indicators"
+msgstr "Mailbox indicators"
+
+msgid "Mark as read"
+msgstr "Mark as read"
+
+msgid "CC"
+msgstr "CC"
+
+msgid "BCC"
+msgstr "BCC"
+
+msgid "Name or email"
+msgstr "Name or email"
+
+msgid "Subject keywords"
+msgstr "Subject keywords"
+
+msgid "Message text"
+msgstr "Message text"
+
+msgid "The message must match all the fields you fill in."
+msgstr "The message must match all the fields you fill in."
