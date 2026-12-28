@@ -7792,3 +7792,195 @@ msgstr "Add"
 
 msgid "Pending tasks"
 msgstr "Pending tasks"
+
+msgid "Minutes"
+msgstr "Minutes"
+
+msgid "New minutes"
+msgstr "New minutes"
+
+msgid "Edit minutes"
+msgstr "Edit minutes"
+
+msgid "Finalize minutes"
+msgstr "Finalize minutes"
+
+msgid "Publish minutes"
+msgstr "Publish minutes"
+
+msgid "Only assigned staff will see it."
+msgstr "Only assigned staff will see it."
+
+msgid "All project members, including the client, will see it."
+msgstr "All project members, including the client, will see it."
+
+msgid "Only assigned Soft Gator staff can read it. Finalizing creates the tasks."
+msgstr "Only assigned Soft Gator staff can read it. Finalizing creates the tasks."
+
+msgid "Only the assigned Soft Gator team can see this draft. Publishing shares the minutes and tasks with project members."
+msgstr "Only the assigned Soft Gator team can see this draft. Publishing shares the minutes and tasks with project members."
+
+msgid "Finalized"
+msgstr "Finalized"
+
+msgid "Published"
+msgstr "Published"
+
+msgid "Internal draft"
+msgstr "Internal draft"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "In person"
+msgstr "In person"
+
+msgid "Pending classification"
+msgstr "Pending classification"
+
+msgid "Internal project"
+msgstr "Internal project"
+
+msgid "Client"
+msgstr "Client"
+
+msgid "Press New minutes to record the first meeting."
+msgstr "Press New minutes to record the first meeting."
+
+msgid "No minutes available yet."
+msgstr "No minutes available yet."
+
+msgid "Text imported. Review it before saving."
+msgstr "Text imported. Review it before saving."
+
+msgid "Could not read the text. Check the file format."
+msgstr "Could not read the text. Check the file format."
+
+msgid "Use a TXT, VTT or SRT file up to 2 MiB."
+msgstr "Use a TXT, VTT or SRT file up to 2 MiB."
+
+msgid "The transcript exceeds 8 MiB."
+msgstr "The transcript exceeds 8 MiB."
+
+msgid "Only Soft Gator staff assigned to this project."
+msgstr "Only Soft Gator staff assigned to this project."
+
+msgid "Assigned staff and participants from the selected client only."
+msgstr "Assigned staff and participants from the selected client only."
+
+msgid "Tasks to create"
+msgstr "Tasks to create"
+
+msgid "Private notes, Zoom link and transcript will stay internal. The minutes will be locked. Continue?"
+msgstr "Private notes, Zoom link and transcript will stay internal. The minutes will be locked. Continue?"
+
+msgid "Zoom link · Internal"
+msgstr "Zoom link · Internal"
+
+msgid "Location"
+msgstr "Location"
+
+msgid "Minutes closed. Tasks created"
+msgstr "Minutes closed. Tasks created"
+
+msgid "Draft saved"
+msgstr "Draft saved"
+
+msgid "Publish"
+msgstr "Publish"
+
+msgid "Finalize"
+msgstr "Finalize"
+
+msgid "All projects filter"
+msgstr "All"
+
+msgid "Internal projects"
+msgstr "Internal projects"
+
+msgid "Client projects"
+msgstr "Client projects"
+
+msgid "Project type"
+msgstr "Project type"
+
+msgid "Organization"
+msgstr "Organization"
+
+msgid "Internal · Soft Gator"
+msgstr "Internal · Soft Gator"
+
+msgid "Client project"
+msgstr "Client project"
+
+msgid "Select a client"
+msgstr "Select a client"
+
+msgid "All organizations"
+msgstr "All organizations"
+
+msgid "Topics and decisions"
+msgstr "Topics and decisions"
+
+msgid "Agreements and follow-up"
+msgstr "Agreements and follow-up"
+
+msgid "Pending creation"
+msgstr "Pending creation"
+
+msgid "No tasks agreed."
+msgstr "No tasks agreed."
+
+msgid "Internal material · Soft Gator only"
+msgstr "Internal material · Soft Gator only"
+
+msgid "Internal notes"
+msgstr "Internal notes"
+
+msgid "Zoom link"
+msgstr "Zoom link"
+
+msgid "Transcript"
+msgstr "Transcript"
+
+msgid "Save draft"
+msgstr "Save draft"
+
+msgid "Meeting title"
+msgstr "Meeting title"
+
+msgid "Date and time"
+msgstr "Date and time"
+
+msgid "Meeting mode"
+msgstr "Meeting mode"
+
+msgid "Attendees · Typing names does not grant access"
+msgstr "Attendees · Typing names does not grant access"
+
+msgid "Agreements"
+msgstr "Agreements"
+
+msgid "+ Add agreement"
+msgstr "+ Add agreement"
+
+msgid "Agreement"
+msgstr "Agreement"
+
+msgid "Agreed task"
+msgstr "Agreed task"
+
+msgid "Responsible"
+msgstr "Responsible"
+
+msgid "Remove agreement"
+msgstr "Remove agreement"
+
+msgid "Private notes"
+msgstr "Private notes"
+
+msgid "Import Zoom transcript (.vtt, .txt or .srt)"
+msgstr "Import Zoom transcript (.vtt, .txt or .srt)"
+
+msgid "Editable transcript"
+msgstr "Editable transcript"
