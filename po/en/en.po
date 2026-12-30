@@ -7984,3 +7984,180 @@ msgstr "Import Zoom transcript (.vtt, .txt or .srt)"
 
 msgid "Editable transcript"
 msgstr "Editable transcript"
+
+msgid "Daily detail"
+msgstr "Daily detail"
+
+msgid "All charts"
+msgstr "All charts"
+
+msgid "One chart"
+msgstr "One chart"
+
+msgid "Inventory composition"
+msgstr "Inventory composition"
+
+msgid "Warehouse capacity"
+msgstr "Warehouse capacity"
+
+msgid "Outbound fulfillment"
+msgstr "Outbound fulfillment"
+
+msgid "Receipts status"
+msgstr "Receipts status"
+
+msgid "No records"
+msgstr "No records"
+
+msgid "No inventory records"
+msgstr "No inventory records"
+
+msgid "There are no closing balances for this warehouse in this period."
+msgstr "There are no closing balances for this warehouse in this period."
+
+msgid "View previous period"
+msgstr "View previous period"
+
+msgid "View current period"
+msgstr "View current period"
+
+msgid "Capacity undefined"
+msgstr "Capacity undefined"
+
+msgid "Warehouse capacity is missing"
+msgstr "Warehouse capacity is missing"
+
+msgid "Ask the administrator to register the total number of locations to calculate occupancy."
+msgstr "Ask the administrator to register the total number of locations to calculate occupancy."
+
+msgid "Change warehouse"
+msgstr "Change warehouse"
+
+msgid "Query failed"
+msgstr "Query failed"
+
+msgid "Retry"
+msgstr "Retry"
+
+msgid "The server did not respond in time."
+msgstr "The server did not respond in time."
+
+msgid "Check your connection and try again."
+msgstr "Check your connection and try again."
+
+msgid "Access restricted"
+msgstr "Access restricted"
+
+msgid "No permission"
+msgstr "No permission"
+
+msgid "Your profile does not have permission to view this indicator."
+msgstr "Your profile does not have permission to view this indicator."
+
+msgid "Closing balance is 0 units. There is no inventory to break down."
+msgstr "Closing balance is 0 units. There is no inventory to break down."
+
+msgid "There are no movements in the selected period."
+msgstr "There are no movements in the selected period."
+
+msgid "No quantities were requested in this period."
+msgstr "No quantities were requested in this period."
+
+msgid "No comparison available"
+msgstr "No comparison available"
+
+msgid "vs. previous period"
+msgstr "vs. previous period"
+
+msgid "Only indicators for the selected period"
+msgstr "Only indicators for the selected period"
+
+msgid "Different periods"
+msgstr "Different periods"
+
+msgid "No data available for daily detail."
+msgstr "No data available for daily detail."
+
+msgid "Indicator analysis"
+msgstr "Indicator analysis"
+
+msgid "Choose what to see"
+msgstr "Choose what to see"
+
+msgid "Add indicators to your dashboard from settings."
+msgstr "Add indicators to your dashboard from settings."
+
+msgid "Current"
+msgstr "Current"
+
+msgid "Change in value"
+msgstr "Change in value"
+
+msgid "Inventory at close · Units"
+msgstr "Inventory at close · Units"
+
+msgid "Locations occupied at close · %"
+msgstr "Locations occupied at close · %"
+
+msgid "Units received per day"
+msgstr "Units received per day"
+
+msgid "Units picked per day"
+msgstr "Units picked per day"
+
+msgid "Picked"
+msgstr "Picked"
+
+msgid "Received"
+msgstr "Received"
+
+msgid "Remaining"
+msgstr "Remaining"
+
+msgid "Requested"
+msgstr "Requested"
+
+msgid "units (abbr.)"
+msgstr "units (abbr.)"
+
+msgid "No breakdown available"
+msgstr "No breakdown available"
+
+msgid "This indicator only provides an accumulated value."
+msgstr "This indicator only provides an accumulated value."
+
+msgid "There are no records to calculate this indicator."
+msgstr "There are no records to calculate this indicator."
+
+msgid "Indicators"
+msgstr "Indicators"
+
+msgid "Indicator"
+msgstr "Indicator"
+
+msgid "Not configured"
+msgstr "Not configured"
+
+msgid "Ask the administrator to configure the target."
+msgstr "Ask the administrator to configure the target."
+
+msgid "This indicator has no data series."
+msgstr "This indicator has no data series."
+
+msgid "No daily breakdown"
+msgstr "No daily breakdown"
+
+msgid "Current state only"
+msgstr "Current state only"
+
+msgid "Only indicators with daily data are shown."
+msgstr "Only indicators with daily data are shown."
+
+msgid "No occupancy records"
+msgstr "No occupancy records"
+
+msgid "No inbound records"
+msgstr "No inbound records"
+
+msgid "No outbound records"
+msgstr "No outbound records"
